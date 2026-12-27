@@ -2,12 +2,7 @@
 --author: yuanlan	
 --date: 2003/4/28
 -- Update: Dan_Deng(2003-08-16)
-Include ("\\script\\event\\springfestival08\\allbrother\\findnpctask.lua")
 function main()
-	if allbrother_0801_CheckIsDialog(205) == 1 then
-		allbrother_0801_FindNpcTaskDialog(205)
-		return 0;
-	end
 	UTask_tw = GetTask(3)
 	if (UTask_tw == 40*256+50) then 		--40级任务
 		UTask_tw40sub = GetTask(14)

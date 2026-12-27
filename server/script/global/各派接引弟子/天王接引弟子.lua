@@ -88,7 +88,7 @@ function go()
 --	nt_setTask(3,80*256)
 --	SetRank(69)
 --	Msg2Player("欢迎你加入天王帮，测试中直接学会本门所有技能。")
-	add_tw(GetLevel())			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
+	add_tw(10)			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
 -- 结束
 	Msg2Player("Hoan nghênh bạn gia nhập Thiên Vương bang! Hãy khởi đầu từ một người Thị vệ!")
 	Msg2Player("Học được võ công Kinh Lôi Trảm, Hồi Phong Lạc Nhạn, Trảm Long Quyết")

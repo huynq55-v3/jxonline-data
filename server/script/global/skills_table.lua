@@ -525,10 +525,6 @@ function add_tw(lvl)			-- 根据任务等级加相应的天王技能
 		if (HaveMagic(322) <= 0) then AddMagic(322,20) end		--破天斩  [322]（90级）
 		if (HaveMagic(323) <= 0) then AddMagic(323,20) end		--追星逐月[323]（90级）
 		if (HaveMagic(325) <= 0) then AddMagic(325,20) end		--追风诀  [325]（90级）
-		if (HaveMagic(708) <= 0) then AddMagic(708,20) end		--门派120技能
-		if (HaveMagic(1058) <= 0) then AddMagic(1058,20) end		--门派150技能
-		if (HaveMagic(1059) <= 0) then AddMagic(1059,20) end		--门派150技能
-		if (HaveMagic(1060) <= 0) then AddMagic(1060,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -592,10 +588,6 @@ function add_sl(lvl)			-- 根据任务等级加相应的少林技能
 		if (HaveMagic(318) <= 0) then AddMagic(318,20) end		--达摩渡江[318]
 		if (HaveMagic(319) <= 0) then AddMagic(319,20) end		--横扫千军[319]（90级）
 		if (HaveMagic(321) <= 0) then AddMagic(321,20) end		--无相斩  [321]（90级）
-		if (HaveMagic(709) <= 0) then AddMagic(709,20) end		--门派120技能
-		if (HaveMagic(1055) <= 0) then AddMagic(1055,20) end		--门派150技能
-		if (HaveMagic(1056) <= 0) then AddMagic(1056,20) end		--门派150技能
-		if (HaveMagic(1057) <= 0) then AddMagic(1057,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -668,11 +660,6 @@ function add_tm(lvl)			-- 根据任务等级加相应的唐门技能
 ---			end
 ---		end
 		if (HaveMagic(351) <= 0) then AddMagic(351) end		--90诅咒辅助技能
-		if (HaveMagic(710) <= 0) then AddMagic(710,20) end		--门派120技能
-		if (HaveMagic(1069) <= 0) then AddMagic(1069,20) end		--门派150技能
-		if (HaveMagic(1070) <= 0) then AddMagic(1070,20) end		--门派150技能
-		if (HaveMagic(1071) <= 0) then AddMagic(1071,20) end		--门派150技能
-		if (HaveMagic(1110) <= 0) then AddMagic(1110) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -753,9 +740,6 @@ function add_wu(lvl)			-- 根据任务等级加相应的五毒技能
 ---			end
 ---		end
 		if (HaveMagic(390) <= 0) then AddMagic(390) end		--90诅咒辅助技能
-		if (HaveMagic(711) <= 0) then AddMagic(711,20) end		--门派120技能
-		if (HaveMagic(1066) <= 0) then AddMagic(1066,20) end		--门派150技能
-		if (HaveMagic(1067) <= 0) then AddMagic(1067,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -957,8 +941,6 @@ function add_tr(lvl)			-- 根据任务等级加相应的天忍技能
 ---			end
 ---		end
 		if (HaveMagic(391) <= 0) then AddMagic(391) end		--90诅咒辅助技能
-		if (HaveMagic(1075) <= 0) then AddMagic(1075,20) end		--门派150技能
-		if (HaveMagic(1076) <= 0) then AddMagic(1076,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -1018,9 +1000,6 @@ function add_gb(lvl)			-- 根据任务等级加相应的丐帮技能
 	if (lvl >= 90) then		-- 90级任务（加90级技能）
 		if (HaveMagic(357) <= 0) then AddMagic(357,20) end		--飞龙在天[357]（90级）
 		if (HaveMagic(359) <= 0) then AddMagic(359,20) end		--天下无狗[359]（90级）
-		if (HaveMagic(714) <= 0) then AddMagic(714,20) end		--门派120技能
-		if (HaveMagic(1073) <= 0) then AddMagic(1073,20) end		--门派150技能
-		if (HaveMagic(1074) <= 0) then AddMagic(1074,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -1163,9 +1142,6 @@ function add_kl(lvl)			-- 根据任务等级加相应的昆仑技能
 ---			end
 ---		end
 		if (HaveMagic(394) <= 0) then AddMagic(394) end		--90诅咒辅助技能
-		if (HaveMagic(717) <= 0) then AddMagic(717,20) end		--门派120技能
-		if (HaveMagic(1080) <= 0) then AddMagic(1080,20) end		--门派150技能
-		if (HaveMagic(1081) <= 0) then AddMagic(1081,20) end		--门派150技能
 		--AddItem(6,1,2841,1,0,0)
 	end
 end
@@ -1640,7 +1616,7 @@ tbAllSkill = {
 		[5] = {20},
 		[6] = {11,19,271},
 		[7] = {21,273},
-		[9] = {318,319,321,709},
+		[9] = {318,319,321},
 	},
 	tianwang = {
 		[1] = {29,30,34},
@@ -1650,7 +1626,7 @@ tbAllSkill = {
 		[5] = {40},
 		[6] = {42},
 		[7] = {32,36,41,324},
-		[9] = {322,323,325,708},
+		[9] = {322,323,325},
 	},
 	tangmen = {
 		[1] = {45},
@@ -1660,7 +1636,7 @@ tbAllSkill = {
 		[5] = {345},
 		[6] = {349},
 		[7] = {48,58,249,341},
-		[9] = {302,339,342,351,710},
+		[9] = {302,339,342,351},
 	},
 	wudu = {
 		[1] = {63,65},
@@ -1670,7 +1646,7 @@ tbAllSkill = {
 		[5] = {73,356},
 		[6] = {72},
 		[7] = {71,74,75},
-		[9] = {353,355,390,711},
+		[9] = {353,355,390},
 	},
 	emei = {
 		[1] = {80,85},
@@ -1700,7 +1676,7 @@ tbAllSkill = {
 		[5] = {277},
 		[6] = {125,128},
 		[7] = {130,360},
-		[9] = {357,359,714},
+		[9] = {357,359},
 	},
 	tianren = {
 		[1] = {135,145},
@@ -1730,7 +1706,7 @@ tbAllSkill = {
 		[5] = {175,181},
 		[6] = {90,176},
 		[7] = {182,275,630},
-		[9] = {372,375,394,717},
+		[9] = {372,375,394},
 	},
 	huashan = {
             [10] = {1347, 1372,},

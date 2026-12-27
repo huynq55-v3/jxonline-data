@@ -1,27 +1,28 @@
-﻿--Boss杀手任务接引npc脚本
+--Boss杀手任务接引npc脚本
 --By LiuKuo 2005.3.25
 Include ("\\script\\class\\ktabfile.lua")
 Include ("\\script\\task\\newtask\\newtask_head.lua")
 Include("\\script\\missions\\challengeoftime\\npc\\dragonboat_main.lua")
-Include("\\script\\event\\birthday_jieri\\200905\\chuangguan\\chuangguan.lua");
-Include("\\script\\event\\birthday_jieri\\200905\\class.lua");
+-- [stripped post-SHXT] Include("\\script\\event\\birthday_jieri\\200905\\chuangguan\\chuangguan.lua");
+-- [stripped post-SHXT] Include("\\script\\event\\birthday_jieri\\200905\\class.lua");
 Include("\\script\\lib\\common.lua");
-Include("\\script\\lib\\log.lua")
-Include("\\script\\global\\pgaming\\configserver\\configall.lua")
+-- [stripped post-SHXT] Include("\\script\\lib\\log.lua")
+-- [stripped post-SHXT] Include("\\script\\global\\pgaming\\configserver\\configall.lua")
 -- 闯关活动每日排行榜
-Include("\\script\\missions\\challengeoftime\\rank_perday.lua");
+-- [stripped post-SHXT] Include("\\script\\missions\\challengeoftime\\rank_perday.lua");
 ---- Describ图片描述
 --DescLink_NieShiChen = "<#><link=image[147,167]:\\spr\\npcres\\enemy\\enemy154\\enemy154_pst.spr>聂弑尘：<link>";
 --TSKID_KILLTASKID = 1082;	-- 接受的哪个任务
 --TSKID_KILLERDATE	= 1192;	--接任务时的日期
 --TSKID_KILLERMAXCOUNT	= 1193;	--每天杀人次数
 --KILLER_MAXCOUNT		= 8;	--每天杀人上限8人
+KILLER_MAXCOUNT = 8
 
 --Thêm dòng kiểm tra điều kiện tham gia khiêu chiến của tổ đội - Modified by DinhHQ - 20110504
 -- [stripped post-SHXT] Include("\\script\\vng_feature\\challengeoftime\\npcNhiepThiTran.lua")
 
 ContentList = {
-	"<#>Nếu ai có đủ 160  sát thủ giản trong tay thì giấc mộng trở thành đệ nhất sát thủ đã xem như hoàn thành. Mỗi ngày chỉ cần hoàn thành <color=yellow>"..SoLuongBossSatThuTrongNgay.." nhiệm vụ<color>là được. <enter>Hãy tiếp nhận nhiệm vụ “thách thức thời gian” để thể nghiệm sức mạnh đồng độivà khả năng sát thủ của mình.",
+	"<#>Nếu ai có đủ 160  sát thủ giản trong tay thì giấc mộng trở thành đệ nhất sát thủ đã xem như hoàn thành. Mỗi ngày chỉ cần hoàn thành <color=yellow>"..KILLER_MAXCOUNT.." nhiệm vụ<color>là được. <enter>Hãy tiếp nhận nhiệm vụ “thách thức thời gian” để thể nghiệm sức mạnh đồng độivà khả năng sát thủ của mình.",
 	"<#> Nhiệm vụ sát thủ cấp 20/killer20",
 	"<#> Nhiệm vụ sát thủ cấp 30/killer30",
 	"<#> Nhiệm vụ sát thủ cấp 40/killer40",
@@ -57,21 +58,15 @@ ContentList = {
 killertabfile = new(KTabFile,"/settings/task/tollgate/killer/killer.txt","KILLER")
 
 function main()
-	if NPCNhipThiTran ~= 1 then
-		return Talk(1, "", "<color=Orange>Nhíp Thí Trần: <color>Tính năng này tạm đóng, hãy quay lại sau!")	
-	end
 	UWorld1082 = nt_getTask(1082);
 	local tbDialog = {ContentList[24],ContentList[17],ContentList[2],ContentList[3],ContentList[4],ContentList[5],ContentList[6],ContentList[7],ContentList[8],ContentList[9],ContentList[10],ContentList[15]};
-	if (tbBirthday0905:IsActDate() == 1) then
-		tinsert(tbDialog, 12, ContentList[29]);
-	end
 	Describe(DescLink_NieShiChen..ContentList[1], getn(tbDialog), unpack(tbDialog));
 end
 
 function annealofkiller()
 --Thêm dòng kiểm tra điều kiện tham gia khiêu chiến của tổ đội - Modified by DinhHQ - 20110504
 	--Describe(DescLink_NieShiChen..ContentList[26], 3, ContentList[25],ContentList[27],ContentList[11]);
-	Describe(DescLink_NieShiChen..ContentList[26], 4, ContentList[25], "<#> Kiểm tra điều kiện tổ đội/#tbCOT_Party:CheckCondition()",ContentList[27],ContentList[11]);
+	Describe(DescLink_NieShiChen..ContentList[26], 3, ContentList[25],ContentList[27],ContentList[11]);
 end
 
 function aboutchallenge()
@@ -132,7 +127,7 @@ function killer90()
 		return 0;
 	end;
 	showboss( 140 );
-	tbLog:PlayerActionLog("TinhNangKey","NhanNhiemVuBossSatThu")
+	-- [stripped post-SHXT] tbLog:PlayerActionLog("TinhNangKey","NhanNhiemVuBossSatThu")
 end
 
 function cancel()
@@ -232,8 +227,8 @@ function killerCoundTakedTask(nLowLevel, nHighLevel)
 	end;
 	local nDate = tonumber(GetLocalDate("%y%m%d"));
 	local myDate = nt_getTask(TSKID_KILLERDATE);
-	if (myDate == nDate and nt_getTask(TSKID_KILLERMAXCOUNT) >= SoLuongBossSatThuTrongNgay) then
-		Describe(DescLink_NieShiChen.."Sát thủ có một tố chất rất quan trọng gọi là khinh kẻ bại trận.  Hôm nay ngươi đã bị hạ"..SoLuongBossSatThuTrongNgay.."  người rồi, ngày mai hãy quay lại.", 1, ContentList[15]);
+	if (myDate == nDate and nt_getTask(TSKID_KILLERMAXCOUNT) >= KILLER_MAXCOUNT) then
+		Describe(DescLink_NieShiChen.."Sát thủ có một tố chất rất quan trọng gọi là khinh kẻ bại trận.  Hôm nay ngươi đã bị hạ"..KILLER_MAXCOUNT.."  người rồi, ngày mai hãy quay lại.", 1, ContentList[15]);
 		return 0;
 	elseif (myDate ~= nDate) then
 		nt_setTask(TSKID_KILLERMAXCOUNT, 0);

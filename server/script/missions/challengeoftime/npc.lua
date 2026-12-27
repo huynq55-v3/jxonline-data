@@ -1,8 +1,8 @@
-﻿
+
 Include("\\script\\battles\\battlehead.lua")
 Include("\\script\\missions\\challengeoftime\\include.lua")
-Include("\\script\\missions\\basemission\\lib.lua")
-Include("\\script\\activitysys\\config\\32\\talkdailytask.lua")
+-- [stripped post-SHXT] Include("\\script\\missions\\basemission\\lib.lua")
+-- [stripped post-SHXT] Include("\\script\\activitysys\\config\\32\\talkdailytask.lua")
 
 map_posfiles = {
 	[8] = {"\\settings\\maps\\challengeoftime\\lineup8.txt", 1},	
@@ -446,19 +446,12 @@ function create_batch_npc(batch)
 	npc = map[batch]
 
 	local npc_count = create_all_npc(npc);	
-	if batch == GetMissionV(VARV_XIAONIESHICHEN_BATCH) and GetMissionV(VARV_BATCH_MODEL) == 1 then
-		add_npc(map_new_Ncp[1])
-		SetMissionV(VARV_NPC_COUNT, npc_count + 1);
-		WriteLog("Tiểu Nhiếp Thí Trần đã tham gia chiến cuộc!")
-		Msg2MSAll(MISSION_MATCH, "Tiểu Nhiếp Thí Trần đã tham gia chiến cuộc!");
-	end
+	-- [stripped post-SHXT] VARV_XIAONIESHICHEN_BATCH spawn removed
 
 	local msg = "<color=metal>Tầng thứ "..batch.." xuất hiện " .. npc_count .. " con quái!<color>";
 	Msg2MSAll(MISSION_MATCH, msg);
 
-	if (batch == 11) then
-		%tbTalkDailyTask:AddTalkNpc(SubWorldIdx2ID(SubWorld), SubWorldIdx2ID(SubWorld))
-	elseif (batch == 21) then
+	if (batch == 21) then
 		local nOldPlayerIdx = PlayerIndex
 		local tbPlayerList = GetMapPlayerList( -1, 1)
 		for i=1,getn(tbPlayerList) do
@@ -478,6 +471,5 @@ function create_batch_npc(batch)
 end
 
 function add_transfer_npc()
-	local nX,nY, nMapIndex = GetPos()
-	basemission_CallNpc(map_transfer_npc[1], SubWorldIdx2ID(nMapIndex),1568*32, 3227*32)
+	-- [stripped post-SHXT] chuangguang30 transfer NPC removed
 end

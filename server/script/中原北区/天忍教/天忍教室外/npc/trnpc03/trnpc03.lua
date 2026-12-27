@@ -33,7 +33,7 @@ function main()
 		else
 			Talk(4, "", "Biết ta là ai không? Ta chính là Thiên hạ đệ tứ cao thủ oai phong lẫm liệt Ô Hợp Tát!", "Thiên hạ đệ tứ thôi sao?", "Đúng, đệ nhất chính là Giáo chủ, ngoài Giáo chủ, Gia Luật Tị Ly và Đoan Mộc Duệ ra, võ công của ta là lợi hại nhất! Thế nào? Ngươi có phục không? Nếu không phục ta sẽ cho ngươi nếm sự lợi hại của Nhật Nguyệt Song Luân!", "Được rồi! Được rồi!")
 		end
-	elseif (GetTask(30) == 5) then		--接到禹王剑任务，要直接切换到华山
+	elseif (GetByte(GetTask(30),1) == 5) then		--接到禹王剑任务，要直接切换到华山
 		Say("Muốn ta đưa ngươi đến lăng Tần Thủy Hoàng không? Không vấn đề gì, chỉ cần 500 lượng thôi!", 2, "Làm phiền đưa ta đi /W30_deliver_yes", "Ta sẽ tự đi! /W30_deliver_no")
 	elseif (UTask_tr >= 70*256) then							--已经出师
 		Talk(1,"","Ngươi muốn đi à? Ta sẽ nhớ ngươi đấy, huhuhu.")

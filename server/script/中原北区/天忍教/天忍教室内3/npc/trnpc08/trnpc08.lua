@@ -59,16 +59,8 @@ local myCamp = nt_getCamp()
 end;
 
 function Skill150Dialog(szTitle)
-	local nNpcIndex = GetLastDiagNpc();
-	local nCurDate = tonumber(GetLocalDate("%Y%m%d%H%M"))
-	local szNpcName = GetNpcName(nNpcIndex)
-	if NpcName2Replace then
-		szNpcName = NpcName2Replace(szNpcName)
-	end
-	local tbDailog = DailogClass:new(szNpcName)
-	tbDailog.szTitleMsg = format("<npc>%s", szTitle)
-	G_TASK:OnMessage("Thiên Nhẫn", tbDailog, "DialogWithNpc")
-	tbDailog:Show()
+	-- SHXT #571: chi giu loi thoai, khong mo nhiem vu 150.
+	Talk(1, "", szTitle)
 end
 
 function yes()
@@ -107,7 +99,6 @@ function Uworld123_step4a()
 	if (HaveMagic(351) == -1) then		-- 必须没有技能的才给技能
 		AddMagic(351)
 	end
-	CheckIsCanGet150SkillTask()
 	Msg2Player("Bạn học được Nhiếp Hồn Nguyệt ảnh, Bạo Vũ Lê Hoa, Cửu Cung Phi Tinh, Loạn Hoàn Kích!")
 	Msg2Player("Đoan Mộc Duệ tiếp tục mời bạn về báo tin cho Đường Bất Nhiễm.")
 	SetTask(123,75)

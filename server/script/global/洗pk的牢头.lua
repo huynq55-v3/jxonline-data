@@ -3,7 +3,6 @@
 
 Include("\\script\\global\\timerhead.lua")
 Include("\\Script\\Global\\FuYuan.lua")
-Include("\\script\\nationalwar\\head.lua")
 
 function main(sel)
 	local Uworld96 = GetTask(96)
@@ -15,30 +14,14 @@ function main(sel)
 	elseif (PK_value <= 0) then		-- 洗清了PK的
 		Talk(2,"PKclear","Mau thu xếp hành lý đi!  Ngươi có thể ra khỏi đây rồi! ","Đa tạ đai ca, vậy ta đi đây! ")
 	else									-- 洗PK的
-		-- 天子系统：大赦天下
-		local absolve_time = NW_GetTask(NW_TASKNO_ABSOLVE)
-		local current_time = GetCurServerTime()
-		if (absolve_time ~= 0 and current_time < absolve_time + SECONDS_ONEHOUR) then
-			Say("Thiên tử nhân từ, đại xá thiên hạ. Ngươi sau này đừng phạm tội nữa nha.",
-				2,
-				"Trở về nhà/nw_absolve",
-				"Ta muốn ở lại tù/Cancel")
-		else
-			local n_timerid = GetTimerId();
-			if (n_timerid ~= 9) then
-				SetTask(96,100 + PK_value);
-				SetTimer(12 * CTime * FramePerSec, 9)
-				return
-			end
-			Say("Đại ngục thiên lao, không được tùy ý đi lại! ",3,"Hỏi thời gian /ask_timer","Nộp tiền để tại ngoại/pay_money","Dạ! Dạ! Nếu vậy ta sẽ trở vào trong đó /no")
+		local n_timerid = GetTimerId();
+		if (n_timerid ~= 9) then
+			SetTask(96,100 + PK_value);
+			SetTimer(12 * CTime * FramePerSec, 9)
+			return
 		end
+		Say("Đại ngục thiên lao, không được tùy ý đi lại! ",3,"Hỏi thời gian /ask_timer","Nộp tiền để tại ngoại/pay_money","Dạ! Dạ! Nếu vậy ta sẽ trở vào trong đó /no")
 	end
-end
-
--- 天子系统：大赦天下
-function nw_absolve()
-	SetPK(0)
-	leave_prison()
 end
 
 function ask_timer()

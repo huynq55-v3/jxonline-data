@@ -4,28 +4,11 @@
 
 Include("\\script\\global\\skills_table.lua")
 Include("\\script\\global\\repute_head.lua")
-Include("\\script\\task\\lv120skill\\head.lua")
-Include("\\script\\misc\\daiyitoushi\\toushi_function.lua")	-- 带艺投师
 
--- [stripped post-SHXT] Include("\\script\\task\\150skilltask\\g_task.lua")
-Include("\\script\\dailogsys\\g_dialog.lua")
 
 function main()
-	
-	local nNpcIndex = GetLastDiagNpc();
-	local nCurDate = tonumber(GetLocalDate("%Y%m%d%H%M"))
-	local szNpcName = GetNpcName(nNpcIndex)
-	if NpcName2Replace then
-		szNpcName = NpcName2Replace(szNpcName)
-	end
-	local tbDailog = DailogClass:new(szNpcName)
-	tbDailog.szTitleMsg = "<npc>Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì."
-	G_TASK:OnMessage("Côn Lôn", tbDailog, "DialogWithNpc")
-	if (GetLevel() >= 120 and GetTask(LV120_SKILL_STATE) ~= 19 and GetLastFactionNumber() == 9) then
-		tbDailog:AddOptEntry("Học kỹ năng cấp 120.", lvl120skill_learn)
-	end
-	tbDailog:AddOptEntry("Muốn thỉnh giáo việc khác", oldentence)
-	tbDailog:Show() 
+	-- SHXT #564: di thang vao common_talk().
+	common_talk()
 end
 
 function oldentence()

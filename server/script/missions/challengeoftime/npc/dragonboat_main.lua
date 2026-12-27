@@ -1,8 +1,10 @@
-﻿Include("\\script\\missions\\challengeoftime\\include.lua")
-Include("\\script\\lib\\log.lua")
-Include("\\script\\global\\pgaming\\configserver\\configall.lua")
-Include("\\script\\activitysys\\g_activity.lua")
-Include("\\script\\activitysys\\playerfunlib.lua")
+Include("\\script\\missions\\challengeoftime\\include.lua")
+COT_MIN_TEAM_SIZE = 4
+COT_DAILY_LIMIT = 2
+-- [stripped post-SHXT] Include("\\script\\lib\\log.lua")
+-- [stripped post-SHXT] Include("\\script\\global\\pgaming\\configserver\\configall.lua")
+-- [stripped post-SHXT] Include("\\script\\activitysys\\g_activity.lua")
+-- [stripped post-SHXT] Include("\\script\\activitysys\\playerfunlib.lua")
 
 
 
@@ -17,8 +19,8 @@ function want_playboat()
 		Say("Xin lỗi! Cần phải là Đội trưởng mới có tư cách báo danh tham gia 'Nhiệm vụ Thách thức thời gian'",0)
 		return
 	end
-	if (GetTeamSize() < SoNguoiThapNhatThamGiaVuotAi) then
-		Say("Xin lỗi! Đội tham gia 'Nhiệm vụ Thách thức thời gian' cần phải có ít nhất <color=red>"..SoNguoiThapNhatThamGiaVuotAi.."<color> người!",0)
+	if (GetTeamSize() < COT_MIN_TEAM_SIZE) then
+		Say("Xin lỗi! Đội tham gia 'Nhiệm vụ Thách thức thời gian' cần phải có ít nhất <color=red>"..COT_MIN_TEAM_SIZE.."<color> người!",0)
 		return
 	end
 	if(GetLevel() < 50) then
@@ -114,8 +116,8 @@ function dragon_join()
 		Say("Xin lỗi! Đẳng cấp dưới 50 không thể tham gia 'Nhiệm vụ Thách thức thời gian'.",0);
 		return
 	end
-	if (GetTeamSize() < SoNguoiThapNhatThamGiaVuotAi) then
-		Say("Xin lỗi! Đội tham gia 'Nhiệm vụ Thách thức thời gian' cần phải có ít nhất <color=red>"..SoNguoiThapNhatThamGiaVuotAi.."<color> người!",0)
+	if (GetTeamSize() < COT_MIN_TEAM_SIZE) then
+		Say("Xin lỗi! Đội tham gia 'Nhiệm vụ Thách thức thời gian' cần phải có ít nhất <color=red>"..COT_MIN_TEAM_SIZE.."<color> người!",0)
 		return
 	end
 	
@@ -229,31 +231,21 @@ function dragon_join()
 					else
 						local MemberNowDate = tonumber(GetLocalDate("%y%m%d"));
 						if(GetTask(1551) ~= MemberNowDate) then
-							SetTask(1550,SoLanVuotAiTrongNgay);  
+							SetTask(1550,COT_DAILY_LIMIT);  
 							SetTask(1551,MemberNowDate);					
 						end
 						SetTask(1550,GetTask(1550)-1);
 						JoinMission(MISSION_MATCH, 1)
 					end
 					
-					G_ACTIVITY:OnMessage("SignUpChuangguan", tabplayer[i], blevel + 1)
+					-- [stripped post-SHXT] G_ACTIVITY:OnMessage("SignUpChuangguan", tabplayer[i], blevel + 1)
 					--Ghi log các tính năng key - Modified By DinhHQ - 20120410
-					PlayerFunLib:AddTaskDaily(3079, 1)
-					if PlayerFunLib:GetTaskDailyCount(3079) > 1 then
-						tbLog:PlayerActionLog("TinhNangKey","BaoDanhVuotAiThuPhi")
-					else
-						tbLog:PlayerActionLog("TinhNangKey","BaoDanhVuotAiMienPhi")
-					end
+					-- [stripped post-SHXT] PlayerFunLib:AddTaskDaily(3079, 1)
 				end
 				
-				local ndate = tonumber(GetLocalDate("%H"))
-				if ndate <= 22 and ndate >= 10 and blevel == 1 then
-					SetMissionV(VARV_BATCH_MODEL,1)
-				else
-					SetMissionV(VARV_BATCH_MODEL,0)
-				end
+				-- [stripped post-SHXT] VARV_BATCH_MODEL block removed
 				
-				tbLog:PlayerActionLog("EventChienThang042011","BaoDanhVuotAi")				
+				-- [stripped post-SHXT] tbLog:PlayerActionLog("EventChienThang042011","BaoDanhVuotAi")				
 				return
 			end
 		end

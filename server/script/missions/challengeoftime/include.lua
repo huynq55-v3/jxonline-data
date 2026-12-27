@@ -1,7 +1,7 @@
-﻿IncludeLib("RELAYLADDER")
-Include("\\script\\tong\\tong_award_head.lua")
-Include("\\script\\missions\\boss\\bigboss.lua")
-Include("\\script\\task\\task_addplayerexp.lua")
+-- [stripped post-SHXT] IncludeLib("RELAYLADDER")
+-- [stripped post-SHXT] Include("\\script\\tong\\tong_award_head.lua")
+-- [stripped post-SHXT] Include("\\script\\missions\\boss\\bigboss.lua")
+-- [stripped post-SHXT] Include("\\script\\task\\task_addplayerexp.lua")
 
 MISSION_MATCH			= 22
 TIMER_MATCH				= 41
@@ -9,7 +9,7 @@ TIMER_BOARD				= 42
 TIMER_CLOSE				= 43
 INTERVAL_BOARD			= 1
 INTERVAL_MATCH			= 3600
-TIME_SIGNUP				= 10
+TIME_SIGNUP				= 5
 LIMIT_SIGNUP			= TIME_SIGNUP * 60
 LIMIT_FINISH 			= 30 * 60
 BOAT_POSX				= 1559
@@ -21,12 +21,12 @@ SEX_BOY					= 0
 SEX_GIRL				= 1
 SEX_RENYAO				= 2
 
-CHUANGGUAN30_MAP_ID		= 957
-CHUANGGUAN30_TIME_LIMIT = 13*60
-CHUANGGUAN30_START_TIME = 10
-CHUANGGUAN30_END_TIME	= 22
-PLAYER_MAP_TASK			= 2852
-COUNT_LIMIT 		= 1
+-- [stripped post-SHXT] CHUANGGUAN30_MAP_ID		= 957
+-- [stripped post-SHXT] CHUANGGUAN30_TIME_LIMIT = 13*60
+-- [stripped post-SHXT] CHUANGGUAN30_START_TIME = 10
+-- [stripped post-SHXT] CHUANGGUAN30_END_TIME	= 22
+-- [stripped post-SHXT] PLAYER_MAP_TASK			= 2852
+-- [stripped post-SHXT] COUNT_LIMIT 		= 1
 
 NPC_ATTRIDX_PROCEED		= 1
 NPC_ATTRIDX_ID			= 2
@@ -63,8 +63,8 @@ VARV_PLAYER_SEX			= 13
 VARV_PLAYER_SERIES		= VARV_PLAYER_SEX + LIMIT_PLAYER_COUNT + 1		-- 22
 
 
-VARV_XIAONIESHICHEN_BATCH = 31		-- 小聂弑尘出现的关
-VARV_BATCH_MODEL		= 32			-- 当前闯关的模式，0为正常模式，1为调整之后的模式
+-- [stripped post-SHXT] VARV_XIAONIESHICHEN_BATCH = 31		-- 小聂弑尘出现的关
+-- [stripped post-SHXT] VARV_BATCH_MODEL		= 32			-- 当前闯关的模式，0为正常模式，1为调整之后的模式
 
 
 -- 以下变量从(VARV_PLAYER_SERIES + 1)到(VARV_PLAYER_SERIES + LIMIT_PLAYER_COUNT)分别保存不同玩家的五行
@@ -193,7 +193,7 @@ function kickout()
 		local EXP = 1000000
 		--Msg2Player("<color=green>Hoàn thành Thách Thức Thời Gian nhận được <color=red>"..nTL.." Tinh Lực<color>.")
 		--AddEnergy(nTL)
-		tl_addPlayerExp(EXP)
+		AddOwnExp(EXP)
 				
 		DelMSPlayer(MISSION_MATCH,1)
 		SetLogoutRV(0)
@@ -384,10 +384,7 @@ function func_ladder_getname(item, index)
 		return nil;
 	end
 	
-	local name, data = Ladder_GetLadderInfo(map[2], random(1, 10));
-	if (name ~= nil and name ~= "") then
-		return name;
-	end
+	-- [stripped post-SHXT] Ladder_GetLadderInfo removed
 	
 	local pos = random(1, getn(map_npcname_candidates));
 	return map_npcname_candidates[pos];

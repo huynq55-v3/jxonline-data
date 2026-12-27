@@ -88,7 +88,7 @@ function go()
 --	nt_setTask(9,80*256)
 --	SetRank(75)
 --	Msg2Player("欢迎你加入武当派，测试中直接学会本门所有技能。")
-	add_kl(GetLevel())			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
+	add_kl(10)			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
 -- 结束
 	Msg2Player("Hoan nghênh bạn gia nhập Côn Lôn phái. Trở thành Phất trần đệ tử! Học được Hô Phong Pháp, Cuồng Lôi Chấn Địa")
 	AddNote("Gia nhập Côn Lôn phái, trở thành Phất Trần đệ tử.")
@@ -101,28 +101,8 @@ function return_yes()
 	NewWorld(131, 1582, 3175)			--把玩家传送到门派入口
 end;
 
-function kl_check_yes()			-- 按技能确定任务变量的检查。。。尚未相应更新
-	if (GetSeries() ~= 2) then
-		Talk(1,"","Ngũ hành của ngươi khác với bọn ta!  Đến đây làm gì? Hãy lên diễn đàn học hỏi thêm!")
-	elseif (HaveMagic(91) >= 0) then		-- 做完了50级任务,佛光普照
-		nt_setTask(1,60*256)
-		Talk(1,"","Ta đã phục hồi lại trạng thái nhiệm vụ của ngươi! Bây giờ ngươi có thể đi nhận nhiệm vụ xuất sư ")
-	elseif (HaveMagic(88) >= 0) then		-- 做完了40级任务,不灭不绝
-		nt_setTask(1,50*256)
-		Talk(1,"","Ta đã chỉnh lý lại trạng thái nhiệm vụ của ngươi. Ngươi đã hoàn thành nhiệm vụ cấp 40.")
-	elseif (HaveMagic(85) >= 0) then		-- 做完了30级任务,一叶知秋
-		nt_setTask(1,40*256)
-		Talk(1,"","Ta đã chỉnh lý lại trạng thái nhiệm vụ của ngươi. Ngươi đã hoàn thành nhiệm vụ cấp 30.")
-	elseif (HaveMagic(82) >= 0) then		-- 做完了20级任务,四象同归
-		nt_setTask(1,30*256)
-		Talk(1,"","Ta đã chỉnh lý lại trạng thái nhiệm vụ của ngươi. Ngươi đã hoàn thành nhiệm vụ cấp 20.")
-	elseif (HaveMagic(77) >= 0) then		-- 做完了10级任务,峨眉剑法
-		nt_setTask(1,20*256)
-		Talk(1,"","Ta đã chỉnh lý lại trạng thái nhiệm vụ của ngươi. Ngươi đã hoàn thành nhiệm vụ cấp 10.")
-	else
-		nt_setTask(1,10*256)
-		Talk(1,"","Ta đã chỉnh lý lại trạng thái nhiệm vụ của ngươi. Ngươi đã có thể nhận nhiệm vụ cấp 10.")
-	end
+function kl_check_yes()
+	-- SHXT #563: da vo hieu hoa ma sao chep sai tu Nga My.
 end;
 
 function em_check_no()

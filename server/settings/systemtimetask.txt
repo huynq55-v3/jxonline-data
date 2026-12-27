@@ -10,7 +10,7 @@ HOUR	MIN	SCRIPT	d	DESC
 8	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 9	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 10	0	\script\missions\fengling_ferry\fldmap_boat1.lua
-11	1	\script\missions\fengling_ferry\fldmap_boat1.lua
+11	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 12	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 13	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 14	0	\script\missions\fengling_ferry\fldmap_boat1.lua
@@ -20,6 +20,6 @@ HOUR	MIN	SCRIPT	d	DESC
 18	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 19	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 20	0	\script\missions\fengling_ferry\fldmap_boat1.lua
-21	2	\script\missions\fengling_ferry\fldmap_boat1.lua
+21	0	\script\missions\fengling_ferry\fldmap_boat1.lua
 22	0	\script\missions\fengling_ferry\fldmap_boat1.lua
-23	7	\script\missions\fengling_ferry\fldmap_boat1.lua
+23	0	\script\missions\fengling_ferry\fldmap_boat1.lua

@@ -1,17 +1,17 @@
-﻿-------------------------------------------------------------------------
+-------------------------------------------------------------------------
 -- FileName		:	kill_level.lua
 -- Author		:	xiaoyang
 -- CreateTime	:	2005-03-31 10:56:14
 -- Desc			:	boss杀手任务怪物死亡脚本
 -------------------------------------------------------------------------
-IncludeLib("RELAYLADDER");	--排行榜
+-- [stripped post-SHXT] IncludeLib("RELAYLADDER");	--排行榜
 IncludeLib("ITEM")
 IncludeLib("NPCINFO")
 Include("\\script\\task\\newtask\\newtask_head.lua")
 Include("\\script\\task\\tollgate\\killer\\lib_killlevel.lua")
 Include( "\\script\\task\\tollgate\\killbosshead.lua" )
-Include("\\script\\event\\change_destiny\\mission.lua");	-- 逆天改命
-Include( "\\script\\tong\\contribution_entry.lua" )
+-- [stripped post-SHXT] Include("\\script\\event\\change_destiny\\mission.lua");	-- 逆天改命
+-- [stripped post-SHXT] Include( "\\script\\tong\\contribution_entry.lua" )
 
 -- TSKID_KILLERDATE	= 1192;	--接任务时的日期
 -- TSKID_KILLERMAXCOUNT	= 1193;	--每天杀人次数
@@ -39,7 +39,7 @@ function kill_level20(nNpcIndex)
 		nt_setTask(1217,Uworld1217+1);
 		
 		-- 设置任务完成次数排名
-		Ladder_NewLadder(10119, GetName(),Uworld1217+1,1);
+		-- [stripped post-SHXT] Ladder_NewLadder(10119, GetName(),Uworld1217+1,1);
 		
 		if ( Uworld1082 >= 1 and Uworld1082 <= 20 ) then
 			ITEM_DropRateItem(nNpcIndex, 8,"\\settings\\droprate\\boss\\bosstask_lev20.ini", 0, 4, nseries);
@@ -63,10 +63,10 @@ function kill_level20(nNpcIndex)
 			ITEM_DropRateItem(nNpcIndex, 8,"\\settings\\droprate\\boss\\bosstask_lev80.ini", 0, 10, nseries);
 		end
 		if ( Uworld1082 >= 141 and Uworld1082 <= 160 ) then
-			tbChangeDestiny:completeMission_Killer();	-- 逆天改命
+			-- [stripped post-SHXT] tbChangeDestiny:completeMission_Killer();	-- 逆天改命
 			ITEM_DropRateItem(nNpcIndex, 8,"\\settings\\droprate\\boss\\bosstask_lev90.ini", 0, 10, nseries);
 		end		
-		G_ACTIVITY:OnMessage("FinishKillerBoss", PlayerIndex, TSKID_KILLTASKID, Uworld1082, 0)
+		-- [stripped post-SHXT] G_ACTIVITY:OnMessage("FinishKillerBoss", PlayerIndex, TSKID_KILLTASKID, Uworld1082, 0)
 		SetMemberTask(TSKID_KILLTASKID,Uworld1082,0,killbossall, nseries)
 	end
 end

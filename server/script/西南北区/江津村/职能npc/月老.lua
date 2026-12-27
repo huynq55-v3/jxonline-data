@@ -12,11 +12,6 @@
 -- Update: 子非鱼 (2007-10-12) 修改修复婚状态
 
 Include("\\script\\global\\teamhead.lua");
-Include("\\script\\event\\valentine2007\\event.lua");
-Include("\\script\\activitysys\\g_activity.lua")
-Include("\\script\\dailogsys\\g_dialog.lua")
-Include("\\script\\activitysys\\playerfunlib.lua")
-Include("\\script\\activitysys\\answer.lua")
 
 TK_DATE_APPLYDIV = 1779; --单方离婚任务号
 TOTALSEC_OF_DAY = 60 * 60 * 24; -- 1天等于多少秒，用于把天数转成秒
@@ -36,7 +31,6 @@ function main(sel)
 
 	local tbDailog = DailogClass:new(szNpcName)
 	
-	G_ACTIVITY:OnMessage("ClickNpc", tbDailog)
 	
 	if (GetSex() == 0) and (GetTaskTemp(5) == 1) then	
 		tbDailog.szTitleMsg = "<#><npc>ý trung nhân của ngươi vẫn chưa trả lời ngươi, có cần mời cô ta nhanh nhanh một chút không?"

@@ -3,7 +3,7 @@
 
 function OnDeath()
 	UTask_kl = GetTask(9);
-	if (UTask_kl == 30*256+10) and (GetItemCount("Dạ Minh Châu") < 3) and (random(0,99) < 60) then
+	if (UTask_kl == 30*256+10) and (GetItemCount(111) < 3) and (random(0,99) < 60) then
 			AddEventItem(111) 
 			Msg2Player("Lấy được Dạ Minh châu ")
 			AddNote("Tìm thấy Dạ Minh châu ")

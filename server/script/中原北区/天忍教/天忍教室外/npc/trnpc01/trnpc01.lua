@@ -18,7 +18,7 @@ function main()
 	elseif ((UTask_world30 > 0) and (UTask_world30 < 10)) then
 		Talk(1,"","<color=Red>Vũ Vương Kiếm<color> được giấu trên <color=Red>Hoa Sơn<color>, từ đây đến Hoa Sơn xa xôi hiểm trở, ngươi phải cẩn thận!")
 	elseif (UTask_world30 == 10) then		-- 以前完成任务的人转换变量值
-		Utask_world30 = SetByte(GetTask(30),1,127)
+		Uworld30 = SetByte(GetTask(30),1,127)
 		SetTask(30,Uworld30)
 		if (GetFaction() == "tianren") then
 			Talk(1,"","Công lao ngươi tìm được Vũ Vương Kiếm, bổn giáo sẽ ghi nhớ, sẽ không bạc đãi ngươi!")
