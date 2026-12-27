@@ -1,0 +1,2 @@
+\system\spr\RegionTileDefault.spr
+\游戏资源\美术图素\沙漠区\中原崖壁雕刻.spr
