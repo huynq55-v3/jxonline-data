@@ -14,7 +14,7 @@ function main()
 			AddNote("Phái lấy Ngũ Sắc Thạch ")
 			Msg2Player("Bạn dùng 5 chiếc chìa khóa treo phía trên để mở rương lấy Ngũ Sắc Thạch ")
 		else
-			Talk("Không có 5 chiếc chìa khóa kia, bạn không thể mở được rương để lấy đá ")
+			Talk(1,"","Không có 5 chiếc chìa khóa kia, bạn không thể mở được rương để lấy đá ")
 		end
 	else
 		Talk(1,"","Bảo rương này đã khóa rồi")

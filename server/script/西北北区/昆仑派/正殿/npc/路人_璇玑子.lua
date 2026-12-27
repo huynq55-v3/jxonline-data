@@ -48,9 +48,7 @@ function oldentence()
 		end
 	end
 
-	local tbDes = {"Đái nghệ đầu sư/#daiyitoushi_main(9)", "Muốn thỉnh giáo việc khác/common_talk"};
-	
-	Say("Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì.", getn(tbDes), tbDes);
+	common_talk()
 end
 
 function common_talk()
@@ -87,13 +85,7 @@ function common_talk()
 end;
 ---------------------- 技能调整相关 ------------------------
 function check_skill()
---	if (HaveMagic(275) == -1) then
---		AddMagic(275)					-- 霜傲昆仑
---		Msg2Player("你学会了“霜傲昆仑”")
---		Say("璇玑子：为师这次闭关苦思数日，新创了一招“霜傲昆仑”，现在传授于你。你学完后先回去好好休息一番，以免伤到经脉。",1,"多谢师父/KickOutSelf")
---	else
-		Say("Có vẻ như võ nghệ của ngươi cũng không kém, có thích xuống núi thực tiễn một phen?",2,"Dạ! Đệ tử đi liền /goff_yes","Đệ tử tập luyện vẫn chưa đủ /no")
---	end
+	-- SHXT #572: tranh goi Say trung voi common_talk() khi task 9 == 80*256.
 end
 --------------------- 转门派相关 ------------------------
 function defection_complete()
