@@ -19,7 +19,7 @@ function main()
 			Talk(1,"","Thiên hạ ngày nay rất hỗn độn, nhưng ý trời đã phù hộ bổn bang ")
 		end
 	elseif (UTask_tw >= 70*256) then							--已经出师
-		Talk("Một ngày làm huynh đệ thì suốt đời là huynh đệ, ngươi nên bảo trọng ")
+		Talk(1,"","Một ngày làm huynh đệ thì suốt đời là huynh đệ, ngươi nên bảo trọng ")
 	else
 		Talk(1,"","Ta mấy ngày nay thường nhìn thấy ngũ sắc xuất hiện trên mặt hồ! Không biết đây là điềm lành hay dữ!")
 	end

@@ -8,35 +8,12 @@
 -- Update：Dan_Deng(2003-10-27)为重返师门任务加入取消任务功能，以及与新门派对应
 
 Include("\\script\\global\\skills_table.lua")
-Include([[\script\event\teachersday06_v\prize_qingyika.lua]]);
-Include("\\script\\task\\lv120skill\\head.lua")
-Include("\\script\\misc\\daiyitoushi\\toushi_function.lua")	-- 带艺投师
 
--- [stripped post-SHXT] Include("\\script\\task\\150skilltask\\g_task.lua")
-Include("\\script\\dailogsys\\g_dialog.lua")
 
 
 function main()
-	if (vt06_isactive() ~= 0) then
-		Say("Tìm ta có việc gì?", 2, "Muốn thỉnh giáo đại sư!/oldentence", "Mừng lễ Ân Sư, tại hạ đã tìm đủ “Thẻ Ân Sư” và “Thẻ Cao Đồ”./vt06_prizeenter");
-		return
-	end;
-	
-	local nNpcIndex = GetLastDiagNpc();
-	local nCurDate = tonumber(GetLocalDate("%Y%m%d%H%M"))
-	local szNpcName = GetNpcName(nNpcIndex)
-	if NpcName2Replace then
-		szNpcName = NpcName2Replace(szNpcName)
-	end
-	local tbDailog = DailogClass:new(szNpcName)
-	tbDailog.szTitleMsg = "<npc>Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì."
-	G_TASK:OnMessage("Thiên Vương", tbDailog, "DialogWithNpc")
-	if (GetLevel() >= 120 and GetTask(LV120_SKILL_STATE) ~= 19 and GetLastFactionNumber() == 1) then
-		tbDailog:AddOptEntry("Học kỹ năng cấp 120.", lvl120skill_learn)
-	end
-	tbDailog:AddOptEntry("Muốn thỉnh giáo việc khác", oldentence)
-	tbDailog:Show() 
-	
+	-- SHXT #573: giu sua du lieu cu, sau do vao common_talk().
+	oldentence()
 end
 
 function oldentence()
@@ -75,9 +52,7 @@ function oldentence()
 			return
 		end
 	end
-	local tbDes = {"Đái nghệ đầu sư/#daiyitoushi_main(1)", "Muốn thỉnh giáo việc khác/common_talk"};
-	
-	Say("Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì.", getn(tbDes), tbDes);
+	common_talk()
 end
 
 function common_talk()
