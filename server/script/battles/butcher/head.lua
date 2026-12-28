@@ -2,10 +2,10 @@
 Include("\\script\\task\\newtask\\branch\\branch_bwsj.lua")
 Include("\\script\\tong\\tong_award_head.lua")		--By Liao Zhishan 周目标
 Include("\\script\\battles\\battles_award_head.lua")		--By 小浪多多
-Include("\\script\\event\\change_destiny\\mission.lua");	-- 逆天改命
-Include("\\script\\lib\\log.lua")
-Include("\\script\\activitysys\\g_activity.lua")
-Include("\\script\\activitysys\\playerfunlib.lua")
+-- [stripped post-SHXT] Include("\\script\\event\\change_destiny\\mission.lua");	-- 逆天改命
+-- [stripped post-SHXT] Include("\\script\\lib\\log.lua")
+-- [stripped post-SHXT] Include("\\script\\activitysys\\g_activity.lua")
+-- [stripped post-SHXT] Include("\\script\\activitysys\\playerfunlib.lua")
 
 IncludeLib("SETTING");
 
@@ -154,15 +154,15 @@ function sf_winbouns(n_camp)
 			break
 		end;
 	end
-	battle_finish_activity(BT_GetGameData(GAME_LEVEL), All_Players_Table, Win_Players_Table, Los_Players_Table, n_camp)
-	tbChangeDestiny:completeMission_Battle(All_Players_Table)
-	TB_QIANQIU_YINGLIE0904:add_lucky_award(All_Players_Table)
+	-- [stripped post-SHXT] battle_finish_activity(BT_GetGameData(GAME_LEVEL), All_Players_Table, Win_Players_Table, Los_Players_Table, n_camp)
+	-- [stripped post-SHXT] tbChangeDestiny:completeMission_Battle(All_Players_Table)
+	-- [stripped post-SHXT] TB_QIANQIU_YINGLIE0904:add_lucky_award(All_Players_Table)
 	
 	if (n_camp ~= 0) then
-		TB_QIANQIU_YINGLIE0904:add_end_award(Win_Players_Table, 2);
-		TB_QIANQIU_YINGLIE0904:add_end_award(Los_Players_Table, 0);
+		-- [stripped post-SHXT] TB_QIANQIU_YINGLIE0904:add_end_award(Win_Players_Table, 2);
+		-- [stripped post-SHXT] TB_QIANQIU_YINGLIE0904:add_end_award(Los_Players_Table, 0);
 	else
-		TB_QIANQIU_YINGLIE0904:add_end_award(All_Players_Table, 1);
+		-- [stripped post-SHXT] TB_QIANQIU_YINGLIE0904:add_end_award(All_Players_Table, 1);
 	end
 	
 	--end 
@@ -308,8 +308,8 @@ function GameOver()
 	end
 	--edit by zero 根据排名给奖励
 	
-	battle_rank_award0808(game_level)
-	battle_rank_activity(game_level)
+	-- [stripped post-SHXT] battle_rank_award0808(game_level)
+	-- [stripped post-SHXT] battle_rank_activity(game_level)
 	
 	WriteLog("[Battle Log] Awarding Single Player");
 	
@@ -344,7 +344,7 @@ function GameOver()
 	
 	tb_storm_winner = {}	--Storm	清空获胜者
 	
-	TB_QIANQIU_YINGLIE0904:sorter_award(game_level)
+	-- [stripped post-SHXT] TB_QIANQIU_YINGLIE0904:sorter_award(game_level)
 	
 
 	WriteLog("[Battle Log] Awarding by Result");
@@ -423,7 +423,7 @@ function GameOver()
 		SetPKFlag(0)
 		
 		-- Big Boss Remove bonus state
-		BigBoss:RemoveSongJinBonus();
+		-- [stripped post-SHXT] BigBoss:RemoveSongJinBonus();
 		
 		--Storm 给获胜者以外的结束挑战
 		if (tb_storm_winner[PlayerIndex] == nil) then
@@ -473,10 +473,10 @@ if (result == 0) then
 		SetTask(2435, 0);--本场宋金已经领取的帮会贡献度清零--by 廖志山
 		Msg2Player("Nhắc nhở: có thể ấn phím ~ ở góc trái phía trên bàn phím để xem tin tức chiến sự!");
 		BT_SetData(PL_ROUND,BT_GetGameData(GAME_ROUND))
-		tbLog:PlayerActionLog("EventChienThang042011","BaoDanhTongKim")	-- 报名日志
+		-- [stripped post-SHXT] tbLog:PlayerActionLog("EventChienThang042011","BaoDanhTongKim")	-- 报名日志
 		local nlevel = BT_GetGameData(GAME_LEVEL)
-		G_ACTIVITY:OnMessage("SignUpSongJin", PlayerIndex, nlevel)
-		tbLog:PlayerActionLog("TinhNangKey","BaoDanhTongKim")
+		-- [stripped post-SHXT] G_ACTIVITY:OnMessage("SignUpSongJin", PlayerIndex, nlevel)
+		-- [stripped post-SHXT] tbLog:PlayerActionLog("TinhNangKey","BaoDanhTongKim")
 
 end
 -- if (result == 0) then

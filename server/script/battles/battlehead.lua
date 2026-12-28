@@ -3,16 +3,16 @@
 		IncludeLib("SETTING");
 Include("\\script\\event\\storm\\function.lua")	--Storm
 Include("\\script\\event\\great_night\\huangzhizhang\\event.lua")	--HUANGZHIZHANG
-Include("\\script\\missions\\boss\\bigboss.lua")	-- big boss
+-- [stripped post-SHXT] Include("\\script\\missions\\boss\\bigboss.lua")	-- big boss
 Include("\\script\\battles\\lang.lua")
 Include("\\script\\lib\\common.lua");
-Include("\\script\\battles\\battle_rank_award.lua")
-Include("\\script\\global\\pgaming\\configserver\\configall.lua")
+-- [stripped post-SHXT] Include("\\script\\battles\\battle_rank_award.lua")
+-- [stripped post-SHXT] Include("\\script\\global\\pgaming\\configserver\\configall.lua")
 -- [stripped post-SHXT] Include("\\script\\bonusvlmc\\head.lua");
-Include("\\script\\misc\\vngpromotion\\ipbonus\\ipbonus_2_head.lua")
-Include("\\script\\event\\jiefang_jieri\\200904\\qianqiu_yinglie\\head.lua");
+-- [stripped post-SHXT] Include("\\script\\misc\\vngpromotion\\ipbonus\\ipbonus_2_head.lua")
+-- [stripped post-SHXT] Include("\\script\\event\\jiefang_jieri\\200904\\qianqiu_yinglie\\head.lua");
 
-Include("\\script\\battles\\doubleexp.lua")
+-- [stripped post-SHXT] Include("\\script\\battles\\doubleexp.lua")
 
 
 FRAME2TIME = 18;	--18帧游戏时间相当于1秒钟
@@ -690,17 +690,17 @@ function bt_addtotalpoint(point)
 
 	local nWeekDay = tonumber(GetLocalDate("%w"));
 	if nWeekDay ~= 2 and nWeekDay ~= 4 and nWeekDay ~= 6 then
-		point = BigBoss:AddSongJinPoint(point);	
-		point = TB_QIANQIU_YINGLIE0904:add_sj_point(point);
-		point = TB_QIANQIU_YINGLIE0904:add_sj_point_ex(point);
+		-- [stripped post-SHXT] point = BigBoss:AddSongJinPoint(point);	
+		-- [stripped post-SHXT] point = TB_QIANQIU_YINGLIE0904:add_sj_point(point);
+		-- [stripped post-SHXT] point = TB_QIANQIU_YINGLIE0904:add_sj_point_ex(point);
 	else
 		local nHour = tonumber(GetLocalDate("%H%M"))
 		--DinhHQ
 		--20110406: không kích hoạt hiệu ứng x2 x3 điểm khi sử dụng mặt nạ  trong TK  Thiên tử 
 		if( nHour < 2045 or nHour >= 2250)then
-			point = BigBoss:AddSongJinPoint(point);	
-			point = TB_QIANQIU_YINGLIE0904:add_sj_point(point);
-			point = TB_QIANQIU_YINGLIE0904:add_sj_point_ex(point);
+			-- [stripped post-SHXT] point = BigBoss:AddSongJinPoint(point);	
+			-- [stripped post-SHXT] point = TB_QIANQIU_YINGLIE0904:add_sj_point(point);
+			-- [stripped post-SHXT] point = TB_QIANQIU_YINGLIE0904:add_sj_point_ex(point);
 		end
 	end
 	-- 调整战场英雄面具
@@ -712,22 +712,12 @@ function bt_addtotalpoint(point)
 	--tinhpn 20100706: Vo Lam Minh Chu
 	local nHour = tonumber(date("%H%M"))
 	local nDate = tonumber(GetLocalDate("%y%m%d"))	
-	if (GetTask(TSK_Get2ExpTK) == nDate) then
-		if (nHour >= 2100 and nHour <= 2300) then
-			if nWeekDay ~= 2 and nWeekDay ~= 4 and nWeekDay ~= 6 then
-				point = point*2
-			end
-		end
-	end
+	-- [stripped post-SHXT] VLMC 2010 x2 block
 	
 	--tinhpn 20100804: IPBonus
 	local nDay = tonumber(date("%w"))
-	if nDay == 0 or nDay == 5 or nDay == 6  then
-		if (GetTask(TASKID_RECIEVE_BONUS_TK) == 1) then
-			point = floor(point*1.5)
-		end
-	end
-	point = Songjin_checkdoubleexp(point)
+	-- [stripped post-SHXT] IPBonus 2010 x1.5 block
+	-- [stripped post-SHXT] point = Songjin_checkdoubleexp(point)
 	
 	-- 积分检查
 	if BT_GetData(PL_BATTLEPOINT) > 1000000 then
@@ -1009,18 +999,7 @@ function bt_pop2signmap()	--不允许玩家在后营停留5分钟，在夺旗模
 end
 
 function bt_getgn_awardtimes()
-	local nWeekDay = tonumber(GetLocalDate("%w"))
-	if nWeekDay == 0 or nWeekDay == 1 or nWeekDay == 2 or nWeekDay == 3 or nWeekDay == 4 or nWeekDay == 5 or nWeekDay == 6  then
-		local nHour = tonumber(GetLocalDate("%H%M"))
-		--DinhHQ
-		--20110409: không kích hoạt hiệu ứng x4 điểm tích lũy của TK Thiên Tử trong các giờ TK thường
-		if( nHour >= 1245 and nHour <= 1405) and ( nHour >= 1645 and nHour <= 1805) then
-			return 2
-		end
-		if( nHour >= 2045 and nHour <= 2205) then
-			return 4
-		end
-	end
+	-- [stripped post-SHXT] DinhHQ 2011 x2/x4 window
 	if (GetMissionV(MS_HUANGZHIZHANG) == 0 or GetMissionV(MS_HAUNGZHIZHANG) == 1) then
 		return 1
 	else
@@ -1192,21 +1171,11 @@ function mar_addmissionpoint(totalpoint, nCurCamp)
 	--tinhpn 20100706: Vo Lam Minh Chu
 	local nHour = tonumber(date("%H%M"))
 	local nDate = tonumber(GetLocalDate("%y%m%d"))	
-	if (GetTask(TSK_Get2ExpTK) == nDate) then
-		if (nHour >= 2100 and nHour <= 2300) then
-			if nWeekDay ~= 2 and nWeekDay ~= 4 and nWeekDay ~= 6 then	
-				totalpoint = totalpoint*2
-			end
-		end
-	end
+	-- [stripped post-SHXT] VLMC 2010 x2 block
 	
 	--tinhpn 20100804: IPBonus
 	local nDay = tonumber(date("%w"))
-	if nDay == 0 or nDay == 5 or nDay == 6  then
-		if (GetTask(TASKID_RECIEVE_BONUS_TK) == 1) then
-			totalpoint = floor(totalpoint*1.5)
-		end
-	end
+	-- [stripped post-SHXT] IPBonus 2010 x1.5 block
 		
 	
 	if (not nCurCamp) then

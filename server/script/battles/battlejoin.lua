@@ -5,14 +5,12 @@ IncludeLib("BATTLE")
 Include("\\script\\battles\\battlehead.lua")
 Include("\\script\\battles\\battleinfo.lua")
 
-Include("\\script\\battles\\vngbattlesign.lua")
-Include("\\script\\battles\\check_ip_songjin.lua")
-Include("\\script\\global\\pgaming\\configserver\\configall.lua")
+-- [stripped post-SHXT] Include("\\script\\battles\\vngbattlesign.lua")
+-- [stripped post-SHXT] Include("\\script\\battles\\check_ip_songjin.lua")
+-- [stripped post-SHXT] Include("\\script\\global\\pgaming\\configserver\\configall.lua")
 
 function main()
-	if ThamGiaTongKim ~= 1 then
-		return Talk(1, "", "<color=Orange>Mộ Binh Quan: <color>Tống Kim đã tạm đóng, các hạ hãy quay lại sau")	
-	end
+	-- [stripped post-SHXT] PGaming ThamGiaTongKim gate
 
 	local nWorld, _, _ = GetWorldPos() --***
 	local nOldSubWorld = SubWorld
@@ -151,7 +149,7 @@ function storm_goon_start()
 end
 
 function bt_enterbattle()
-	if battlesSongJinCheck:FuncCheckIP(bt_ncamp) then return end ---chặn trùng ip
+	-- [stripped post-SHXT] if battlesSongJinCheck:FuncCheckIP(bt_ncamp) then return end ---chặn trùng ip
 	local nWorld,_,_ = GetWorldPos(); --***
 	local nOldSubWorld = SubWorld
 	SubWorld = SubWorldID2Idx(nWorld)
@@ -209,22 +207,11 @@ function bt_enterbattle()
 			return
 		end
 		--tinhpn20100804: IPBonus
-		if (GetTask(TASKID_COUNT_X2TONGKIM) == 1) then
-			SetTask(TASKID_COUNT_X2TONGKIM, 0)
-			SetTask(TASKID_RECIEVE_BONUS_TK, 1)
-		else
-			SetTask(TASKID_RECIEVE_BONUS_TK, 0)
-		end
+		-- [stripped post-SHXT] IPBonus TASKID_COUNT_X2TONGKIM
 		
 		--By: NgaVN
 		--Kiem tra nguoi choi truoc khi join vao mission
-		local nRet = tbVNG2011_ChangeSign:CheckChangeSign();
-		local nTimeNow = tbVNG2011_ChangeSign:GetTimeNow()
-		if ( nRet ~= 1 ) then
-			Say(format("Chiến trường còn <color=red>%d <color=red>phút nữa có thể báo danh", nTimeNow));
-			SubWorld = nOldSubWorld
-			return
-		end
+		-- [stripped post-SHXT] tbVNG2011_ChangeSign (trùng sinh 2011)
 
 		SubWorld = idx;
 		BT_SetData(PL_SERIESKILL, 0)

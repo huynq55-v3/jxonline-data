@@ -1,10 +1,10 @@
 ﻿IncludeLib("BATTLE");
 Include("\\script\\battles\\battlehead.lua")
 Include("\\script\\battles\\butcher\\head.lua")
-Include("\\script\\event\\jiefang_jieri\\200904\\qianqiu_yinglie\\sj_announce.lua")		-- 解放活动之千秋英烈
+-- [stripped post-SHXT] Include("\\script\\event\\jiefang_jieri\\200904\\qianqiu_yinglie\\sj_announce.lua")		-- 解放活动之千秋英烈
 Include("\\script\\missions\\basemission\\lib.lua")
 Include("\\script\\battles\\songjingtetan_position.lua")
-Include("\\script\\activitysys\\config\\32\\talkdailytask.lua")
+-- [stripped post-SHXT] Include("\\script\\activitysys\\config\\32\\talkdailytask.lua")
 
 
 tbIndex = {}	-- 选中的坐标的Index
@@ -110,7 +110,7 @@ function OnTimer()
 		Msg2MSAll(MISSIONID, "Tống Kim chính thức khai chiến! Các chiến sĩ! Xông lên!");
 		WriteLog("butcher battle is entering fight state. now member count="..GetMSPlayerCount(MISSIONID, 1)..":"..GetMSPlayerCount(MISSIONID, 2))
 		-- 日常任务刷新对话NPC
-		%tbTalkDailyTask:AddTalkNpc(BT_GetGameData(GAME_MAPID), BT_GetGameData(GAME_MAPID));
+		-- [stripped post-SHXT] %tbTalkDailyTask:AddTalkNpc(BT_GetGameData(GAME_MAPID), BT_GetGameData(GAME_MAPID));
 	end
 
 	if (t < RUNGAME_TIME and mod(t, 18) == 0) then
@@ -156,8 +156,8 @@ function OnTimer()
 			but_pop2home( 1 )
 			but_pop2home( 2 )
 			
-			bt_announce(lsf_level, t);
-			TB_QIANQIU_YINGLIE0904:announce(lsf_level, t);
+			-- [stripped post-SHXT] bt_announce(lsf_level, t);
+			-- [stripped post-SHXT] TB_QIANQIU_YINGLIE0904:announce(lsf_level, t);
 		end
 	--end
 
