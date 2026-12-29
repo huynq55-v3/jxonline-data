@@ -92,6 +92,6 @@ function Uworld121_yanghu2()
 	end
 	add_repute = ReturnRepute(30,95,4)			-- 声望奖励：最大30点，从100级起每级递减4%
 	AddRepute(add_repute)
-	Msg2Player("Nhiệm vụ hoàn thành, danh vọng của bạn được tăng lên "..add_repute.."<<ẻ´ãưềở>>")
+	Msg2Player("Nhiệm vụ hoàn thành, danh vọng của bạn được tăng lên "..add_repute.." điểm.")
 	AddNote("Nhiệm vụ Bi Luyến Mộ Tuyết: Nói cho Dương Hồ biết kế hoạch xâm chiếm của Côn Lôn phái nhưng vẫn không có cách nào hàn gắn lại quan hệ giữa Hà Mộ Tuyết và Dương Hồ, nhiệm vụ hoàn thành. ")
 end

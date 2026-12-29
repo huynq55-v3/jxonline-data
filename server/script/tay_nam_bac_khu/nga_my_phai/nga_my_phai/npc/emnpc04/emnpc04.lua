@@ -9,7 +9,7 @@ function main()
 	if (Uworld36 == 40) then		--入门任务
 		Msg2Player("Thử thách thứ ba của Hà Linh Phiêu là đối 3 câu đối. ")
 		Say("Muội đã vượt qua 2 thử thách, cũng có chút bản lĩnh! Nhưng nếu đối được 3 vế đối của ta, ta mới phục muội. Vế đối thứ nhất là: Nhất đạn lưu thủy tái đạn nguyệt.", 3, "Bán nhập giang phong bán nhập vân /True7", "Nhất thốn tương tư nhất thốn khôi /False7", "Bán hào xuân thủy nhất thành hoa /False7")
-	elseif (Uworld == 60) then 					--完成前三关
+	elseif (Uworld36 == 60) then 					--完成前三关
 		Talk(1,"","Chúc mừng muội đã qua 3 cửa thử thách, hãy đi tìm Sư muội <color=Red>Tạ Vân Lâu<color>! Cô ta đang ở <color=Red>lối vào Toàn Thiên Phá<color>.")
 --	elseif ((UTask_em > 5*256) and (UTask_em < 10*256)) then 					--尚未入门
 --		Talk(1,"","何怜飘：要想加入本派，必须先通过茶琴书的考验，然后再闯钻天坡得到白玉如意，你都做到了吗？")

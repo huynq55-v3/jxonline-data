@@ -8,41 +8,11 @@
 -- Update：Dan_Deng(2003-10-27)为重返师门任务加入取消任务功能，以及与新门派对应
 
 Include("\\script\\global\\skills_table.lua")
-Include([[\script\event\teachersday06_v\prize_qingyika.lua]]);
-Include("\\script\\task\\lv120skill\\head.lua")
-Include("\\script\\misc\\daiyitoushi\\toushi_function.lua")	-- 带艺投师
---dinhhq: new lunar year 2011
--- [stripped post-SHXT] Include("\\script\\vng_event\\LunarYear2011\\npc\\mastergift.lua")
 
 function main()
-	if tbVNG_LY2011:isActive() == 1 then
-		local tbSay = 
-			{
-				"Tặng bánh ngày xuân/#tbMasterGift:getGift('tianren')",
-				"Muốn thỉnh giáo việc khác/oldMain"
-			}
-		Say("Năm mới an khang thịnh vượng", getn(tbSay), tbSay)
-		return
-	end
-	oldMain()
-end
-function oldMain()
-	if (vt06_isactive() ~= 0) then
-		Say("Tìm ta có việc gì?", 2, "Muốn thỉnh giáo đại sư!/oldentence", "Mừng lễ Ân Sư, tại hạ đã tìm đủ “Thẻ Ân Sư” và “Thẻ Cao Đồ”./vt06_prizeenter");
-		return
-	end;
-	
-	if (GetLevel() >= 120 and GetTask(LV120_SKILL_STATE) ~= 19 and GetLastFactionNumber() == 7) then
-		Describe("Tìm ta có việc gì?", 2,
-			"Học kỹ năng cấp 120./lvl120skill_learn",
-			"Muốn thỉnh giáo việc khác/oldentence"
-			);
-		return
-	end;
-	
+	-- SHXT #574: giu sua du lieu cu, sau do di thang vao common_talk().
 	oldentence()
-end;
-
+end
 function oldentence()
 	local UTask_tr = GetTask(4);
 	local nFactID = GetLastFactionNumber();
@@ -76,9 +46,7 @@ function oldentence()
 		end
 	end
 
-	local tbDes = {"Đái nghệ đầu sư/#daiyitoushi_main(7)", "Muốn thỉnh giáo việc khác/common_talk"};
-	
-	Say("Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì.", getn(tbDes), tbDes);
+	common_talk()
 end
 
 function common_talk()

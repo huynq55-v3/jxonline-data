@@ -4,12 +4,7 @@
 -- update by xiaoyang (2004\4\20)
 
 Include("\\script\\global\\skills_table.lua")
-Include ("\\script\\event\\springfestival08\\allbrother\\findnpctask.lua")
 function main()
-	if allbrother_0801_CheckIsDialog(5) == 1 then
-		allbrother_0801_FindNpcTaskDialog(5)
-		return 0;
-	end
 	UTask_cy = GetTask(6)
    Uworld121 = GetTask(121)
 	if (GetSeries() == 2) and (GetFaction() == "cuiyan") then

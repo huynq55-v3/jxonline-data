@@ -7,7 +7,6 @@
 
 Include("\\script\\global\\skills_table.lua")
 
-Include("\\script\\item\\skillbook.lua")
 
 function main()
 	UTask_tr = GetTask(4);
@@ -92,7 +91,6 @@ function Uworld127_over()
 		if (HaveMagic(391) == -1) then		-- 必须没有技能的才给技能
 	      AddMagic(391)
 		end
-		CheckIsCanGet150SkillTask()
 		Msg2Player("Đưa Đại điêu cho Hoàn Nhan Tuyết Y, học được kỹ năng Vân Long Kích, Thiên Ngoại Lưu Tinh, Nhiếp Hồn Loạn Tâm. Quay lại báo tin cho Lưu lão gia. ")
 		SetTask(127,110)
 	else

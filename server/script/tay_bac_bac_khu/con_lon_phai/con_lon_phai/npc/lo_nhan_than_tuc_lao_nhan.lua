@@ -5,7 +5,6 @@
 Include("\\script\\global\\skills_table.lua")
 Include("\\script\\global\\repute_head.lua")
 
-Include("\\script\\item\\skillbook.lua")
 
 function main()
 	UTask_kl = GetTask(9)
@@ -92,7 +91,6 @@ function Uworld130_finish()
 		if (HaveMagic(394) == -1) then		-- 必须没有技能的才给技能
 			AddMagic(394)
 		end
-		CheckIsCanGet150SkillTask()
 		Msg2Player("Học được kỹ năng Côn Lôn Ngạo Tuyết Tiếu Phong, Lôi Động Cửu Thiên, Túy Tiên Tá Cốt ")
  		SetTask(130,255)
 	else
