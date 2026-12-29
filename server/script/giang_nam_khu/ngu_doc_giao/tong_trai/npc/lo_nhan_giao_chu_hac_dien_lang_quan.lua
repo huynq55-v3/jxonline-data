@@ -3,46 +3,15 @@
 -- Update：Dan_Deng(2003-10-27)重写重返师门任务，并重新整理脚本
 
 Include("\\script\\global\\skills_table.lua")
-Include([[\script\event\teachersday06_v\prize_qingyika.lua]]);
-Include("\\script\\task\\lv120skill\\head.lua")
-Include ("\\script\\event\\springfestival08\\allbrother\\findnpctask.lua")
-Include("\\script\\misc\\daiyitoushi\\toushi_function.lua")	-- 带艺投师
 --dinhhq: new lunar year 2011
 -- [stripped post-SHXT] Include("\\script\\vng_event\\LunarYear2011\\npc\\mastergift.lua")
 
 function main()
-	if tbVNG_LY2011:isActive() == 1 then
-		local tbSay = 
-			{
-				"Tặng bánh ngày xuân/#tbMasterGift:getGift('wudu')",
-				"Muốn thỉnh giáo việc khác/oldMain"
-			}
-		Say("Năm mới an khang thịnh vượng", getn(tbSay), tbSay)
-		return
-	end
 	oldMain()
 end
 function oldMain()
-	if allbrother_0801_CheckIsDialog(4) == 1 then
-		allbrother_0801_FindNpcTaskDialog(4)
-		return 0;
-	end
-	if (vt06_isactive() ~= 0) then
-		Say("Tìm ta có việc gì?", 2, "Muốn thỉnh giáo đại sư!/oldentence", "Mừng lễ Ân Sư, tại hạ đã tìm đủ “Thẻ Ân Sư” và “Thẻ Cao Đồ”./vt06_prizeenter");
-		return
-	end;
-	
-	if (GetLevel() >= 120 and GetTask(LV120_SKILL_STATE) ~= 19 and GetLastFactionNumber() == 3) then
-		Describe("Tìm ta có việc gì?", 2,
-			"Học kỹ năng cấp 120./lvl120skill_learn",
-			"Muốn thỉnh giáo việc khác/oldentence"
-			);
-		return
-	end;
-	
 	oldentence()
 end;
-
 function oldentence()
 	local UTask_wu = GetTask(10)
 	local nFactID = GetLastFactionNumber();
@@ -80,10 +49,7 @@ function oldentence()
 		end
 	end
 	
-	local tbDes = {"Đái nghệ đầu sư/#daiyitoushi_main(3)", "Muốn thỉnh giáo việc khác/common_talk"};
-	
-	
-	Say("Gần đây ta có rất nhiều việc giải quyết, ngươi đến đây có việc gì.", getn(tbDes), tbDes);
+	common_talk()
 end
 
 function common_talk()

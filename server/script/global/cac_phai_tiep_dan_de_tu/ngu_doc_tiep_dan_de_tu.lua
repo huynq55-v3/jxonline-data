@@ -88,7 +88,7 @@ function go()
 --	nt_setTask(10,80*256)
 --	SetRank(80)
 --	Msg2Player("欢迎你加入五毒教，测试中直接学会本门所有技能。")
-	add_wu(GetLevel())			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
+	add_wu(10)			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
 -- 结束
 	Msg2Player("Hoan nghênh bạn Gia nhập Ngũ Độc giáo, trở thành Ngũ Độc Đồng Tử! Học được Độc Sa Chưởng, Huyết Đao Độc Sát.")
 	AddNote("Gia nhập Ngũ Độc giáo, trở thành Ngũ Độc Đồng Tử.")
