@@ -80,7 +80,7 @@ function go()
 --	nt_setTask(1,80*256)
 --	SetRank(63)
 --	Msg2Player("欢迎你加入峨嵋派，测试中直接学会本门所有技能。")
-	add_em(GetLevel())			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
+	add_em(10)			-- 调用skills_table.lua中的函数，参数为学到多少级技能。
 -- 结束
 	Msg2Player("Hoan nghênh bạn gia nhập Nga Mi phái, trở thành Bố Y Ni. Học được Nhất Diệp Tri Thu, Phiêu Tuyết Xuyên Vân")
 	AddNote("gia nhập Nga Mi Phái, trở thành Bố Y Ni")
