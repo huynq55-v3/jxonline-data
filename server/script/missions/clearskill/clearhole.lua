@@ -30,13 +30,9 @@ function CSP_EnterClearMap(nCityIndex)
 		strNoFree = 
 		{
 			"Xa phu: Ngươi đã hết lần tẩy tủy miễn phí rồi",		
---			"<#>Xa phu: Lần dùng miễn phí đã dùng hết, nhưng các hạ có thể sử dụng <color=blue>Thủy Tinh (hoặc Bạch Ngọc)<color> hoặc <color=blue>Tinh Hồng Bảo Thạch (hoặc Tử Ngọc) <color> để có thể đi vào đảo tẩy tủy. Ngươi có đồng ý như vậy không?",
 			"Chỉ tẩy điểm kỹ năng [3 viên Thủy Tinh]/CSP_JEnterClearMap_Skill",
-			--"Chỉ tẩy điểm kỹ năng [Bạch Ngọc]/CSP_JEnterClearMap_Skill2",
 			"Chỉ tẩy điểm tiềm năng [6 viên Tinh Hồng Bảo Thạch]/CSP_JEnterClearMap_Prop",
-			--"Chỉ tẩy điểm tiềm năng [Tử Ngọc]/CSP_JEnterClearMap_Prop2",
 			"Tẩy cả điểm tiềm năng và kỹ năng [3 viên Thủy Tinh + 6 viên Tinh Hồng Bảo Thạch]/CSP_JEnterClearMap_All",
-			--"Tẩy điểm kỹ năng tiềm năng [Bạch Ngọc + Tử Ngọc]/CSP_JEnterClearMap_All2",
 			"Để ra nghĩ lại/CSP_Cancel"
 		};
 		-- Say(strNoFree[1], 7, strNoFree[2], strNoFree[3], strNoFree[4], strNoFree[5], strNoFree[6], strNoFree[7], strNoFree[8]);
@@ -230,66 +226,7 @@ function CSP_LeaveClearMap(nClearMapID)
 		Msg2Player("Hệ thống xuất hiện sự cố! Vui lòng tìm nhân viên phục vụ xác nhận giải quyết vấn đề. ");
 	end	
 end;
-
-
-function CSP_JEnterClearMap_Skill2()
-	if (CalcItemCount(3, 6, 1, 2390,-1) < CSP_NEEDJEWEL_SKILL2) then
-		Talk(1,"","Xa phu: Trên người không có <color=blue>Bạch Ngọc<color>. Hay là để quên ở đâu đó rồi?")
-		return -1;
-	end
-
-	if (ConsumeItem(3, 1, 6,1,2390,-1) ~= 1) then
-		return -1;
-	end
-	
-	CSP_WriteLog(format("Đã sử dụng %d Bạch Ngọc, tiến vào đảo tẩy tủy", CSP_NEEDJEWEL_SKILL2));
-	-- 记录进岛洗点类型
-	SetTask(CSP_TID_ClearType, CSP_CTYPE_SKILL); -- 洗技能点
-	CSP_EnterClearMapCore(); -- 进入洗髓岛
-	Msg2Player("Tiến vào đảo Tẩy tủy, bạn có thể có vô số lần tẩy điểm kỹ năng. ");
-
-end;
-
 -- 使用宝石换取进岛洗点的机会 - 潜能点
 -- JEnter - JewelEnter
-function CSP_JEnterClearMap_Prop2()
-	if (CalcItemCount(3, 6, 1, 2391,-1) < CSP_NEEDJEWEL_PROP2) then
-		Talk(1,"","Xa phu: Trên người không có <color=red>Tử Ngọc<color>. Hay là để quên ở đâu đó rồi?")
-		return -1;
-	end
-	
-	if (ConsumeItem(3, 1, 6,1,2391,-1) ~= 1) then
-		return -1;
-	end
-	
-	CSP_WriteLog(format("Đã sử dụng %d Tử Ngọc, tiến vào đảo tẩy tủy", CSP_NEEDJEWEL_PROP2));
-	-- 记录进岛洗点类型
-	SetTask(CSP_TID_ClearType, CSP_CTYPE_PROP); -- 洗潜能点
-	CSP_EnterClearMapCore(); -- 进入洗髓岛
-	Msg2Player("Tiến vào đảo Tẩy tủy, bạn có thể có vô số lần tẩy điểm kỹ năng. ");
-end;
-
 -- 使用宝石换取进岛洗点的机会 - 技能点&潜能点
 -- JEnter - JewelEnter
-function CSP_JEnterClearMap_All2()
-	if (CalcItemCount(3, 6, 1, 2390,-1) < CSP_NEEDJEWEL_SKILL2) then
-		Talk(1,"","Xa phu: Trên người không có <color=blue>Bạch Ngọc<color>. Hay là để quên ở đâu đó rồi?")
-		return -1;
-	end
-	
-	if (CalcItemCount(3, 6, 1, 2391,-1) < CSP_NEEDJEWEL_PROP2) then
-		Talk(1,"","Xa phu: Trên người không có <color=red>Tử Ngọc<color>. Hay là để quên ở đâu đó rồi?")
-		return -1;
-	end
-	
-	if (ConsumeItem(3, 1, 6,1,2390,-1) ~= 1 or ConsumeItem(3, 1, 6,1,2391,-1) ~= 1) then
-		return -1;
-	end
-	
-	CSP_WriteLog(format("Đã sử dụng %d %s và %d %s, tiến vào đảo tẩy tủy",CSP_NEEDJEWEL_SKILL2, "Bạch Ngọc", CSP_NEEDJEWEL_PROP2, "Tử Ngọc") );
-	SetTask(CSP_TID_ClearType, CSP_CTYPE_ALL); -- 洗技能点和潜能点
-	CSP_EnterClearMapCore(); -- 进入洗髓岛
-	Msg2Player("Tiến vào đảo Tẩy tủy, bạn có thể có vô số lần tẩy điểm kỹ năng. ");
-end;
-
-

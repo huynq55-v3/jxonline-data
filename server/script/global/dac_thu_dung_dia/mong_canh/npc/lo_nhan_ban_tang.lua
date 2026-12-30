@@ -165,11 +165,11 @@ function Help()
 end;
 
 function LeaveHere()
-	Say("ngươi cho rằng đã Tẩy Tủy xong rồi ư? Có muốn rời khỏi không? ",2, "Muốn rời khỏi /LeaveHere2", "Để ta suy nghĩ kỹ lại xem/OnCanCel")
+	Say("ngươi cho rằng đã Tẩy Tủy xong rồi ư? Có muốn rời khỏi không? ",2, "Muốn rời khỏi /LeaveHere2", "Để ta suy nghĩ kỹ lại xem/OnCancel")
 end
 
 function LeaveHere2()
-	Say("Rời khỏi đảo Tẩy Tủy, nếu muốn trở lại sẽ rất khó. ngươi vẫn kiên quyết rời khỏi chứ? ", 2, "ta thật sự muốn rời khỏi nơi ma quái này /LeaveHere_yes", "ta vẫn muốn ở lại /OnCanCel")
+	Say("Rời khỏi đảo Tẩy Tủy, nếu muốn trở lại sẽ rất khó. ngươi vẫn kiên quyết rời khỏi chứ? ", 2, "ta thật sự muốn rời khỏi nơi ma quái này /LeaveHere_yes", "ta vẫn muốn ở lại /OnCancel")
 end
 
 function LeaveHere_yes()

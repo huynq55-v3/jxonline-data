@@ -17,8 +17,6 @@ CSP_TID_JewelEnterTime	= 150;	-- 使用宝石进入的次数
 CSP_NEEDJEWEL_SKILL		= 3; -- 需技能水晶的个数
 CSP_NEEDJEWEL_PROP		= 6; -- 需潜能宝石的个数
 
-CSP_NEEDJEWEL_SKILL2		= 1;		-- 1个白玉
-CSP_NEEDJEWEL_PROP2			= 1;		-- 1个紫玉
 
 
 CSP_NEEDLEVEL			= 50; -- 可洗点的最小级别
