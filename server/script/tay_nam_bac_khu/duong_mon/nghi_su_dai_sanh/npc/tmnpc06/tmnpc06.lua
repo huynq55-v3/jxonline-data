@@ -13,7 +13,7 @@ function main()
 	if (GetTask(123) >= 80) and (Uworld51 < 10) and (GetReputeLevel(GetRepute()) >= 8) then		-- 洗清冤屈任务启动
 				Talk(2,"Uworld51_get", 13429, 13430)
 	elseif (Uworld51 == 20) then
-		Talk(5,"Uworld51_30","Ta cũng không khohuynh ấyy đứng nhìn, vẫn đang tìm cách. Chỉ vì cha ta hiện đang nghi ngờ ta, ta hành động e không tiện.","Nhưng ta đã biết được mấy ngày trước có mấy vị cao thủ Thiếu Lâm gặp nạn, thương tích rất giống với tuyệt kỹ của Bổn môn gây ra, cha ta nghi ngờ ta đã tiết lộ tuyệt kỹ của môn phái.","Người nơi đi gặp Môn chủ giải thích rõ!","Vô dụng thôi! Cha ta đang tức giận vốn không cho ta cơ hội giải thích. Ngay cả tin này ta cũng chỉ nghe Đường Hạc nói thôi.","Nếu vậy Môn chủ không có thành kiến với ta, có lẽ ta có thể giúp ông.")
+		Talk(5,"Uworld51_30","Ta cũng không khohuynh ấyy đứng nhìn, vẫn đang tìm cách. Chỉ vì cha ta hiện đang nghi ngờ ta, ta hành động e không tiện.","Nhưng ta đã biết được mấy ngày trước có mấy vị cao thủ Thiếu Lâm gặp nạn, thương tích rất giống với tuyệt kỹ của Bổn môn gây ra, cha ta nghi ngờ ta đã tiết lộ tuyệt kỹ của môn phái.","Người nơi đi gặp Môn chủ giải thích rõ!","Vô dụng thôi! Cha ta đang tức giận vốn không cho ta cơ hội giải thích. Ngay cả tin này ta cũng chỉ nghe Đường Hạc nói thôi.","Nếu vậy… Môn chủ không có thành kiến với ta, có lẽ ta có thể giúp ông.")
 	elseif (Uworld51 == 55) then
 		Talk(6,"Uworld51_60","Nhất Trần công tử, ta vừa nghe tin tức từ Thiên Nhẫn giáo, chuyện ám sát cao thủ Thiếu Lâm quả nhiên là do họ làm. Bất Nhiễm công tử vì muốn tranh quyền với người đã đem Mật tịch Bổn môn đưa cho Thiên Nhẫn giáo.","Co chuyện vậy sao? Bất Nhiễm cho dù muốn trở thành Môn chủ cũng không nên làm vậy.","Đánh tiếc ta đang bị nghi ngờ, cha ta lại không tin ta nói, ta phải lập tức đến thương lượng với Đường Hạc sư phụ một chút.","Mục tiêu thích sát tiếp theo của Thiên Nhẫn giáo là Cái Bang, xin công tử nhắc nhở Cái Bang tránh để Thiên Nhẫn giáo thừa cơ hãm hại.","Bí kiếp Bổn môn lọt vào tay đối thủ nhất định phải lấy lại, hay là nhờ ngươi tiêu diệt tên thích khách, lấy lại bí kiếp.","Được thôi!")
 	elseif (Uworld51 == 70) and (HaveItem(377) == 1) then				-- 洗清冤屈任务：已经夺回秘笈
@@ -68,7 +68,7 @@ end;
 
 ----------------------- 世界任务 --------------------------
 function Uworld51_get()
-	Say("Ai da! nói ra dài lắmcó thể giúp ta giúp ta chuyển lời Doãn Hàm Yên?",2,"Chuyện đó dễ thôi, mà nội dung trong tin là gì vậy?/Uworld51_get_yes","ta nhức đầu lắm, ngài tìm người khác giúp đỡ đi./L20_get_no")
+	Say("Ai da! nói ra dài lắm…có thể giúp ta giúp ta chuyển lời Doãn Hàm Yên?",2,"Chuyện đó dễ thôi, mà nội dung trong tin là gì vậy?/Uworld51_get_yes","ta nhức đầu lắm, ngài tìm người khác giúp đỡ đi./L20_get_no")
 end
 
 function Uworld51_get_yes()

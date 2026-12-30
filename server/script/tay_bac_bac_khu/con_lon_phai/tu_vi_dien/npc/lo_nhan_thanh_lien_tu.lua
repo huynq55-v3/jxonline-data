@@ -16,7 +16,7 @@ function main()
 			Talk(1,"","Chỉ cần Huyết Hồn Thần Kiếm đến tay, ta sẽ có thể....Ha! Ha! Ha! ")
 		end
 	else
-		Talk(1,"","Côn Lôn phái chúng ta rất đoàn kết thương yêu nhau. Đặc biệt là ta và chưởng môn Tuyền Cơ Tử, Ngọc Hoành Tử")
+		Talk(1,"","Côn Lôn phái chúng ta rất đoàn kết thương yêu nhau. Đặc biệt là ta và chưởng môn Tuyền Cơ Tử, Ngọc Hoành Tử…")
 	end
 end;
 

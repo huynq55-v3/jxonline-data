@@ -29,7 +29,7 @@ function U123_get()
 	if (GetCamp() == 0) and (GetTask(75) < 255) then		-- 白名未学野球拳的，不允许接任务
 		Talk(1,"","Bỏ đi! Ngươi chẳng phải bản lĩnh gì, nói ra những lời này chỉ thêm phiền phức mà thôi!")
 	else
-		Say("Gần đây dường như ông tâm thần thường bất ổn.",2,"Nghe một lúc đã bắt đầu tin một chút /U123_get_yes","Chuyện của người khác không cần quá để tâm /no")
+		Say("Gần đây dường như ông tâm thần thường bất ổn….",2,"Nghe một lúc đã bắt đầu tin một chút /U123_get_yes","Chuyện của người khác không cần quá để tâm /no")
 	end
 end
 

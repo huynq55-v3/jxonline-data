@@ -19,6 +19,6 @@ local myTaskValue = GetTask(1003)
 		return
 	end
 	
-	Say("Hôm trước hoàng thượng đi săn, nhìn thấy 1 thiếu nữ ngoài thôn, về tâm thần mê mẫn ",0);
+	Say("Hôm trước hoàng thượng đi săn, nhìn thấy 1 thiếu nữ ngoài thôn, về tâm thần mê mẫn… ",0);
 
 end

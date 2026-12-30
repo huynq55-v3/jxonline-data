@@ -530,7 +530,7 @@ end
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
 function tbAloneScript:ManageSystemGlobal()
-	local szTitle = "Hệ thống quản lý toàn máy chủ được sử dụng để khóa, cấm chát, kick out, người chơi trong máy chủ."
+	local szTitle = "Hệ thống quản lý toàn máy chủ được sử dụng để khóa, cấm chát, kick out,… người chơi trong máy chủ."
 	local tbOption = {}
 		tinsert(tbOption, {"Khóa nhân vật đang trực tuyến", self.LockPlayerOnline, {self, 1}})
 		tinsert(tbOption, {"Mở khóa nhân vật", self.UnlockPlayer, {self, 1}})
@@ -662,7 +662,7 @@ end
 function tbAloneScript:GMHelp()
 	Describe("GM muốn tìm hiểu về tính năng quản trị nào dưới đây?", 8,
 	"Tìm hiểu về tính năng “Lấy vật phẩm bất kỳ”/TakeSpecifiedItem",
-	"Tìm hiểu về tính năng “Dịch chuyển đến vị trí”/MoveToPosition",
+	"Tìm hiểu về tính năng “Dịch chuyển đến vị trí…”/MoveToPosition",
 	"Đóng./OnCancel")
 end
 

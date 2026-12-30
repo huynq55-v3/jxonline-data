@@ -69,7 +69,7 @@ function allbrother_0801_WantTask()
 	local nTeamSize = GetTeamSize()
 	local i
 	if IsCaptain() ~= 1 then
-		Say("Việc này Phiền các hạ nhờ đội trưởng cùng ta bàn chuyện.", 0)
+		Say("Việc này…… Phiền các hạ nhờ đội trưởng cùng ta bàn chuyện.", 0)
 		return 0;
 	end
 	if nTeamSize < allbrother_0801_TeamSizeLimit then
@@ -263,7 +263,7 @@ end
 function allbrother_0801_TeamTaskAward()
 	local nTeamSize = GetTeamSize()
 	if IsCaptain() ~= 1 then
-		Say("Việc này Phiền các hạ nhờ đội trưởng cùng ta bàn chuyện.", 0)
+		Say("Việc này…… Phiền các hạ nhờ đội trưởng cùng ta bàn chuyện.", 0)
 		return 0;
 	end
 	if nTeamSize < allbrother_0801_TeamSizeLimit then

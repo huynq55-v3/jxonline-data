@@ -229,16 +229,16 @@ function GiftLevelUp(nCount)
 					"Đã sử dụng"..GetTask(TID_CLONECRYSTAL).."lần, Thủy Tinh này có nhiều khả năng là phi pháp. Xin GM hãy chú ý!")
 		end
 		--说句神么话呢？迷惑一下
-		Talk(1,"","<#> Hừ! Chuyện gì vậy, thất bại rồi àh? Sao kì vậy nè ")
+		Talk(1,"","<#> Hừ! Chuyện gì vậy, thất bại rồi àh? Sao kì vậy nè…… ")
 		return
 	end
 	local idx = Convert:giftLevelup(worth)
 	if(not idx) then  --失败，没有选出任何东西
-		Talk(1,"","<#> Hừ! Chuyện gì vậy, thất bại rồi àh? Sao kì vậy nè ")
+		Talk(1,"","<#> Hừ! Chuyện gì vậy, thất bại rồi àh? Sao kì vậy nè…… ")
 		return
 	end
 	if (idx == 1) then
-		Talk(1,"","<#> Hừ! Chuyện gì vậy, thất bại rồi àh? Sao kì vậy nè ")
+		Talk(1,"","<#> Hừ! Chuyện gì vậy, thất bại rồi àh? Sao kì vậy nè…… ")
 		return
 	end
 

@@ -58,7 +58,7 @@ local nResult = UseTreasurePos(nIndex);
 		-- 如果成功挖出东西了，则将该物品删除
 		RemoveItemByIndex(nIndex);
 	elseif nResult==0 then
-		Msg2Player("<color=Orange>Nhìn tấm bản đồ kho báu đào qua đào lại ở đây vẫn không tìm được gì...<color>");
+		Msg2Player("<color=Orange>Nhìn tấm bản đồ kho báu đào qua đào lại ở đây vẫn không tìm được gì…...<color>");
 		return 1;
 	elseif nResult==2 then
 		Msg2Player("Nhìn <color=yellow>hình vẽ<color> trên <color=green>bản đồ kho báu<color> dường như không hiểu gì, có thể đến <color=yellow>Long Tuyền Thôn<color> <color=green>tìm<color> <color=yellow>Phó Lôi Thư<color> giám định xem sao!");

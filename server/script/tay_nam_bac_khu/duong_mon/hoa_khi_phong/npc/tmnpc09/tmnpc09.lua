@@ -13,7 +13,7 @@ function main()
 		elseif (UTask_tm >= 40*256) and (GetFaction() == "tangmen") then					--已经完成30级任务，尚未出师
 			Talk(1,"","Ngươi đã giúp ta báo mối thù này, ngươi cần gì? Ta nhất định giúp ngươi!")
 		else								--没有完成30级任务（缺省对话）
-			Talk(1,"","Tiểu Xuyên, đứa con tội nghiệp của ta.Thù hận nàyngày nào chưa trả, ta chết không nhắm mắt!")
+			Talk(1,"","Tiểu Xuyên, đứa con tội nghiệp của ta….Thù hận này……ngày nào chưa trả, ta chết không nhắm mắt!")
 		end
 	elseif (UTask_tm >= 70*256) then							--已经出师
 		Talk(1,"","Giang hồ hiểm ác, một mình hành hiệp giang hồ phải hết sức cẩn thận! ")

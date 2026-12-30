@@ -284,7 +284,7 @@ end
 
 --招蓦弟子
 function Sel_ZhaoDizhi(nTongID, nWorkshopID)
-	Describe("<#>Tổng quản Hoạt động phường: Hoạt động chiêu mộ đệ tử bắt đầu vào mỗi 0h, 3h, 6h21h và bắt đầu cho báo danh vào phút thứ 15, 30, 45. Cũng đến lúc bang hội chúng ta phải chiêu mộ thêm nhân tài rồi.", 
+	Describe("<#>Tổng quản Hoạt động phường: Hoạt động chiêu mộ đệ tử bắt đầu vào mỗi 0h, 3h, 6h…21h và bắt đầu cho báo danh vào phút thứ 15, 30, 45. Cũng đến lúc bang hội chúng ta phải chiêu mộ thêm nhân tài rồi.", 
 		4, 
 		"Tham gia hoạt động chiêu mộ đệ tử/#wantjoin_disciple("..nTongID..","..nWorkshopID..")",
 --		 "开启帮会招募弟子活动/#tong_opendisciple(821)", 
@@ -310,7 +310,7 @@ end;
 
 --打年兽
 function Sel_DaNianShou(nTongID, nWorkshopID)
-	Describe("<#>Tổng quản Hoạt động phường: Hoạt động đánh niên thú sẽ diễn ra lúc 1h, 4h, 7h22h và bắt đầu cho báo danh vào phút thứ 14, 30 và 45. Năm nay quả thật là năm niên thú xuất hiện nhiễu hại dân lành.", 4, 
+	Describe("<#>Tổng quản Hoạt động phường: Hoạt động đánh niên thú sẽ diễn ra lúc 1h, 4h, 7h…22h và bắt đầu cho báo danh vào phút thứ 14, 30 và 45. Năm nay quả thật là năm niên thú xuất hiện nhiễu hại dân lành.", 4, 
 		"Hoạt động đánh niên thú/#wantjoin_springfestival("..nTongID.. ","..nWorkshopID..")",
 --		"开启帮会打年兽活动/#tong_openspringfestival(823)", 
 		"Nhận phần thưởng/#springfestival_aword("..nTongID..","..nWorkshopID..")", 
@@ -351,7 +351,7 @@ function Sel_shoujiwupin(nTongID, nWorkshopID)	--帮会收集物品活动
 			"Nhân tiện ghé qua thôi/festival06_Cancal"
 	};
 
-	Say("<#>Tổng quản Hoạt động phường:  Hoạt động thu thập vật phẩm bắt đầu lúc 2h, 5h, 8h22h và bắt đầu cho báo danh vào phút thứ 15, 30, 45. Mong mọi người hãy góp sức tham gia hoạt động.", getn(tab_gh_content), tab_gh_content);
+	Say("<#>Tổng quản Hoạt động phường:  Hoạt động thu thập vật phẩm bắt đầu lúc 2h, 5h, 8h…22h và bắt đầu cho báo danh vào phút thứ 15, 30, 45. Mong mọi người hãy góp sức tham gia hoạt động.", getn(tab_gh_content), tab_gh_content);
 end;
 
 function wantjoin_collection(nTongID, nWorkshopID)

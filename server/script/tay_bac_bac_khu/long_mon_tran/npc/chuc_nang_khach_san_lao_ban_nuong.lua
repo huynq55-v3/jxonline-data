@@ -32,7 +32,7 @@ function main(sel)
 			Talk(1,"","Làm gì mà cứ đứng thần người ra vậy? Xem bộ dạng của ngươi kìa! Còn chưa chịu đi?!")
 		end
 	elseif (UTask_world25 == 6) then
-		Talk(1,"","à! Ngươi nói cái người tên là Thượng Quan Thu gì đóGọi hắn đến đây! Số trợ thủ của ta vẫn còn thiếu!")
+		Talk(1,"","à! Ngươi nói cái người tên là Thượng Quan Thu gì đó…Gọi hắn đến đây! Số trợ thủ của ta vẫn còn thiếu!")
 	else				-- 非任务对话
 		Talk(1,"","Oa Oa! Khách quan không trọ ở Lữ quán này ư? 100 dặm xung quanh 'Long môn trấn' này không ai hơn được Lữ quán của ta! Không tin thì ngươi sẽ hối hận đó!")
 	end

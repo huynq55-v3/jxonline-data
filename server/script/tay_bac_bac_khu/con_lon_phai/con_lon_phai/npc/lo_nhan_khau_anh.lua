@@ -7,7 +7,7 @@ Uworld121 = GetTask(121)
 	elseif (Uworld121 == 40 ) and (HaveItem(376) == 0 ) then
 		Talk(1,"","Ngươi không đang đùa với ta chứ? Vật gìđâu?")
 	elseif (Uworld121 >= 50) then
-		Talk(1,"","Mộ Tuyết có nói qua với ngươi những gì không? Đại loại như bao giờ thì ta có thể gặp nàng ")
+		Talk(1,"","Mộ Tuyết có nói qua với ngươi những gì không? Đại loại như bao giờ thì ta có thể gặp nàng… ")
 	else
 		Talk(1,"","Không có việc gì thì đứng có đến quấy rầy ta!")
 	end

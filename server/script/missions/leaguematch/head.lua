@@ -774,7 +774,7 @@ function wlls_award_pl_Respect(nRespect)
 	
 	AddRespect(nRespect)
 	-- Msg2Player(format("Uy danh tăng %d", nRespect))
-	wlls_award_log(format("Nhận được phần thưởng 1 trận liên đấuuy danh %d điểm, tổng cộng có %d điểm uy danh", nRespect, GetRespect()))
+	wlls_award_log(format("Nhận được phần thưởng 1 trận liên đấu——uy danh %d điểm, tổng cộng có %d điểm uy danh", nRespect, GetRespect()))
 end
 
 --战队参赛记录

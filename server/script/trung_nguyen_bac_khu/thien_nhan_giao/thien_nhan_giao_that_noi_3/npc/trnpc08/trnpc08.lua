@@ -47,7 +47,7 @@ local myCamp = nt_getCamp()
 		end
 	elseif (Uworld123 == 60) and (HaveItem(377) == 1) then			-- 唐不染“嫁祸一尘”任务
 		if (GetTask(2) >= 70*256) and (GetTask(2) ~= 75*256) then			-- 唐门弟子或唐门出师的才能学到技能
-			Talk(11,"Uworld123_step4a","Đợi lâu như vậy, cuốn sách mật của Đường Môn này quả không phụ ta!","A! Quả nhiên là không khó, đáng tiếc thiên hạ lại không ai nghĩ ra.","Đoan Mộc tiên sinh, người xem có thể hiểu võ công trong cuốn sách mật Đường Môn này không?","Sách mật này viết quá rõ ràng rồi, có gì mà không hiểu?","Quả thực không dám giấu, ta trước giờ xem rất ít sách, vậy nên không hiểu.","Nếu đã như vậy, có gì không hiểu thì ngươi cứ hỏi lão phu.","............","............... ","............","............... ")
+			Talk(11,"Uworld123_step4a","Đợi lâu như vậy, cuốn sách mật của Đường Môn này quả không phụ ta!","A! Quả nhiên là không khó, đáng tiếc thiên hạ lại không ai nghĩ ra.","Đoan Mộc tiên sinh, người xem có thể hiểu võ công trong cuốn sách mật Đường Môn này không?","Sách mật này viết quá rõ ràng rồi, có gì mà không hiểu?","Quả thực không dám giấu, ta trước giờ xem rất ít sách, vậy nên không hiểu.","Nếu đã như vậy, có gì không hiểu thì ngươi cứ hỏi lão phu.","............","...............… ","............","...............… ")
 		else
 			Talk(1,"Uworld123_step4b","Đợi lâu như vậy, cuốn sách mật của Đường Môn này quả không phụ ta!")
 		end

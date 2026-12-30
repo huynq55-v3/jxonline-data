@@ -113,7 +113,7 @@ function take_xp_equip_3(n_g, n_d, n_p, n_x)
 		return
 	end
 	local nItemIdx = AddGoldItem(0, tbGoldPlatinaEquip[n_g][n_x][2]);	
-	Msg2Player("Nhận được "..GetItemName(nItemIdx));
+	Msg2Player("Nhận được ——"..GetItemName(nItemIdx));
 end
 
 tbGoldPlatinaEquip = {

@@ -312,7 +312,7 @@ function Step4:OnTime(id)
 			SyncNpc(nGirlIndex)
 			NpcChat(nGirlIndex, "<color=yellow>Thiên Ca, tại sao huynh còn chưa tỉnh ngộ lại, bao năm nay huynh luôn lấy những trang bị tốt để dụ dỗ các hão hán giang hồ, lấy Kiếm Gia để làm vang danh thiên hạ, giết hại không biết bao nhiêu võ lâm cao thủ, vì sao huynh vẫn cứ suốt đời làm chó dẫn đường cho bọn người Kim như vậy? Hôm nay muội không thể tiếp tục để cho huynh phải tội lại chồng lên tội được nữa<color>")
 			local nBoyIndex = FightNpcManager:GetNpcIndex(self.m_Boss)
-			NpcChat(nBoyIndex, "<color=yellow>Linh Lung, ngươi, ngươi ! <color>")
+			NpcChat(nBoyIndex, "<color=yellow>Linh Lung, ngươi, ngươi ! ……<color>")
 		end
 		self.m_Timer = TimerList:AddTimer(self, 2 * 18, 2)
 		return 0

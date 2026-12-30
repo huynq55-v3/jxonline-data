@@ -5,7 +5,7 @@ function main(sel)
 i = random(0,2)
 
 if (i == 0) then
-Say("Su hào vừa non vừa xanh đây! Nhấm rượu, dùng cơmvừa ngon vừa rẻ đây!",0)
+Say("Su hào vừa non vừa xanh đây! Nhấm rượu, dùng cơm…vừa ngon vừa rẻ đây!",0)
 return
 end;
 

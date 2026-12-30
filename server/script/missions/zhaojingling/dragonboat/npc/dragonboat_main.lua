@@ -114,7 +114,7 @@ function want_playboat()
 	
 	if (startboat == 1) then
 		if (freeboat == 0) then
-			Say(" Khu vực này đang trong"..strlevel.."đã bắt đầu. Không còn chỗ nữa.",0)
+			Say(" Khu vực này đang trong"..strlevel.."đã bắt đầu. Không còn chỗ nữa….",0)
 			return
 		else
 			Say(" Khu vực này đang trong"..strlevel.."giai đoạn báo danh đua thuyền rồng, vẫn còn <color=red>"..freeboat.."<color>thuyền rồng còn trống. Tham gia thi đấu cần nộp <color=red>5 vạn<color>lượng, bạn có muốn tham gia?",2, "Phải! Ta muốn dẫn dắt đội của ta tham gia./dragon_join", "Không cần/OnCancel")

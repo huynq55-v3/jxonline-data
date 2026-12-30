@@ -221,7 +221,7 @@ function tbChunjie_Jieri_2009:fulushounpc_start(ntimeid, nnpc_selfid, nnpc_nexti
 		
 		self:fulushounpc_settask(TB_CHUNJIE0901_FINDNPC.TSK_CHUNJIE2009_FLS_MAXEXP, nmycurexp + naddexp);
 		AddOwnExp(naddexp);
-		Msg2Player(format("Nhận được kinh nghiệm %d", naddexp));
+		Msg2Player(format("Nhận được kinh nghiệm ——%d", naddexp));
 		
 		self:fulushounpc_settask(TB_CHUNJIE0901_FINDNPC.TSK_CHUNJIE2009_FLS_STAGE, nstage, 0);
 		

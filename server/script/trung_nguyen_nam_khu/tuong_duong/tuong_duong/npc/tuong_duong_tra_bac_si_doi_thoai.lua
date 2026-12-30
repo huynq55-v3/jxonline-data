@@ -5,7 +5,7 @@ function main(sel)
 i = random(0,2)
 
 if (i == 0) then
-Say("Từ đời Đường đến nay, Triều Bắc ta luôn sản xuất ra những loại trà nổi tiếng. Như Kỳ Môn Đoàn Hoàng, Hình Châu Tiên Nhân Trà, Tùng Tư Bích Giản Trà, Qui Châu Bạch Trà, Hoàng Châu Tùng La Trà.., sản phẩm đa dạng, sản lượng dồi dào!", 0)
+Say("Từ đời Đường đến nay, Triều Bắc ta luôn sản xuất ra những loại trà nổi tiếng. Như Kỳ Môn Đoàn Hoàng, Hình Châu Tiên Nhân Trà, Tùng Tư Bích Giản Trà, Qui Châu Bạch Trà, Hoàng Châu Tùng La Trà….., sản phẩm đa dạng, sản lượng dồi dào!", 0)
 return
 end;
 

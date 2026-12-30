@@ -12,7 +12,7 @@ function main()
 			DelItem(102)
 			AddEventItem(132)
 --			SetTask(4, 68)
-			AddNote("Mở rương báu, lấy được Thiên Nhẫn thánh thưsách da dê. ")
+			AddNote("Mở rương báu, lấy được Thiên Nhẫn thánh thư——sách da dê. ")
 			Msg2Player("Mở rương báu, lấy được một quyển sách da dê. ")
 		else
 			Talk(1,"","Không có chìa khóa, không mở được rương.")

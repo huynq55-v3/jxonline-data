@@ -17,7 +17,7 @@ end;
 
 
 function select()
-Say("Nhìn anh ta thật đáng thương ", 2, "Cho tiền /accept", "Không cho tiền /refuse");
+Say("Nhìn anh ta thật đáng thương… ", 2, "Cho tiền /accept", "Không cho tiền /refuse");
 end;
 
 

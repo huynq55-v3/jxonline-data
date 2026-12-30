@@ -13,7 +13,7 @@ function main()
 	if ((UTask_world69 == 0) and (GetLevel() >= 5)) then
 		Talk(3, "select", "Y đới thiện khoan dung bất hối, vi y tiêu đắc nhân tiều tuỵ ","Vị huynh đài này, có gì đau lòng vậy?","Chỉ tiếc là trước giờ cô ta không có biểu hiện gì với ta. Tại sao trên thế gian này có người đau khổ như ta chứ?")
 	elseif (UTask_world69 == 4) then
-		Talk(4,"W69_step2","Xuân Hương ra cho huynh một đề thi: 'Y đới thiện khoan chung bất hối', tác giả Liễu Vĩnh của câu thơ trên còn được gọi là gì?","Thật đáng chết! Ta thật nghĩ không ra!","Không biết Câu hỏi đơn giản như thế mà không biết?","Thật ngại quá! Huynh có thể giúp ta không?")
+		Talk(4,"W69_step2","Xuân Hương ra cho huynh một đề thi: 'Y đới thiện khoan chung bất hối', tác giả Liễu Vĩnh của câu thơ trên còn được gọi là gì?","Thật đáng chết! Ta thật nghĩ không ra!","Không biết… Câu hỏi đơn giản như thế mà không biết?","Thật ngại quá! Huynh có thể giúp ta không?")
 	elseif (UTask_world69 == 8) then
 		Talk(2, "prise", "Xuân Hương cô nương đã chấp nhận tín vật của huynh, còn mời huynh đến nhà làm khách! Chúc mừng chúc mừng!", "Chiếc nhẫn này là thành ý của ta tặng ngươi! Xin nhận cho!")
 	elseif (UTask_world69 == 2) then
@@ -21,7 +21,7 @@ function main()
 	elseif (UTask_world41==10) then
 		Talk(1,"","Xuân Hương vừa đảm đang vừa hiền lành, lấy được người vợ như thế thì còn gì bằng!")
 	else
-		Talk(1,"","Đa tìnhThế gian này ai mà chẳng vậy!")
+		Talk(1,"","Đa tình…Thế gian này ai mà chẳng vậy!")
 	end
 end
 

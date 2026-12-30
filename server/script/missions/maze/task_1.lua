@@ -191,7 +191,7 @@ function Step2:Start(task)
 	if (boss > 0) then
 		SetNpcKind(boss, 3)
 		SyncNpc(boss)
-		NpcChat(boss, "<color=yellow>các vị quả nhiên là những anh hùng kiệt xuất, quả nhiên có thể vượt qua được trùng trùng lớp lớp những khảo nghiệm để đến trước mặt của ta đây. Đỉnh Ngọc Long của Ngọc Long Sơn Trang có nguồn từ trong mây mà xuống, Hiệt Thiên Địa Chi Linh Khí, Đắc Nhật Nguyệt Chi Thanh Hoa, mặc dù Quỳnh Tương Ngọc Lộ không bằng một phần, lấy Nhưỡng Tửu này tên là Long Tuyền. Trước khi bắt đầu thí luyện cuối cùng, xin hãy cho ta lấy rượu này kính các vị một ly, chúc các vị vượt ải thuận lợi. <color>")
+		NpcChat(boss, "<color=yellow>các vị quả nhiên là những anh hùng kiệt xuất, quả nhiên có thể vượt qua được trùng trùng lớp lớp những khảo nghiệm để đến trước mặt của ta đây. Đỉnh Ngọc Long của Ngọc Long Sơn Trang có nguồn từ trong mây mà xuống, Hiệt Thiên Địa Chi Linh Khí, Đắc Nhật Nguyệt Chi Thanh Hoa, mặc dù Quỳnh Tương Ngọc Lộ không bằng một phần, lấy Nhưỡng Tửu này tên là ‘Long Tuyền’. Trước khi bắt đầu thí luyện cuối cùng, xin hãy cho ta lấy rượu này kính các vị một ly, chúc các vị vượt ải thuận lợi. <color>")
 		for i = 1, 8 do
 			local pt = pos.cups[i]
 			local index = DlgNpcList:AddNpc("Long Mạch Tửu",
@@ -413,7 +413,7 @@ function Step4:AddBoss(mapid, pt, param)
 	if (boss > 0) then
 		-- TODO 龙老虎技能
 		SyncNpc(boss)
-		NpcChat(boss, "<color=yellow>xem ra ta đã đánh giá thấp các ngươi rồi, hãy xem ta đây Bách Biến Ma Thân!<color>.")
+		NpcChat(boss, "<color=yellow>xem ra ta đã đánh giá thấp các ngươi rồi, hãy xem ta đây ‘Bách Biến Ma Thân’!<color>.")
 		return boss
 	else
 		return 0
@@ -478,7 +478,7 @@ function Step5:OnTime(id)
 			SetNpcKind(girl, 3)
 			SyncNpc(girl)
 			NpcChat(girl, "<color=yellow>Đại hiệp, ngươi vì sao còn chưa giác ngộ, ngươi lấy những trang bị cao cấp để làm mồi nhử, lấy việc thí luyện Kiếm Gia để vang danh, đã sát hại biết bao nhiêu võ lâm nhân sỹ rồi, ngươI hà tất phải làm chó dẫn đường cho bon người Kim kia chứ ? Hôm nay ta quyết không thể để cho ngươi tiếp tục làm những chuyện sai trái như vậy nữa<color>.")
-			NpcChat(self.m_Boss, "<color=yellow>Lung Linh, ngươi, ngươi <color>")
+			NpcChat(self.m_Boss, "<color=yellow>Lung Linh, ngươi, ngươi ……<color>")
 			self.m_Girl = girl
 		end
 		self.m_Timer = TimerList:AddTimer(self, 2 * 18, 2)

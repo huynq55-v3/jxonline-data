@@ -12,7 +12,7 @@ if allbrother_0801_CheckIsDialog(201) == 1 then
 		 	Talk(1,"","Nghe nói có một vị sư thái không biết từ miếu nào đến, pháp lực vô biên ngươi đi hỏi thử xem sao.")
 		 	SetTask(1256, 2);
 		 else
-			 Talk(1,"","Khụkhụkhụkhụ, chắc ta không được rồi, không biết bị sao nữa sáng thức dậy cảm thấy đầu nhức dữ dội. Khụkhụ, không biết bệnh này lây không nữa, người mau rời khỏi đi!")	 
+			 Talk(1,"","Khụkhụ……khụkhụ…, chắc ta không được rồi, không biết bị sao nữa sáng thức dậy cảm thấy đầu nhức dữ dội. Khụkhụ, không biết bệnh này lây không nữa, người mau rời khỏi đi!")	 
 		 end
 		 return
 	elseif ( GetTask(1256) == 2 ) then

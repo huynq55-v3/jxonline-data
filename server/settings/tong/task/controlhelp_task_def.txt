@@ -42,5 +42,5 @@ BtnCityManagement	Quản lý thành thị	1277	13	Cho phép trưởng lão nhậ
 BtnStuntManagement	Quản lý đặc kỹ	1277	14	Cho phép Trưởng lão thao tác với các kỹ năng bang hội như quyết định loại hình kỹ năng và việc sử dụng chúng.		
 BtnDistribute	Phân quyền	1277	15	Chỉ có thể phân quyền cho trưởng lão		
 BtnSelectAll	Tất cả	1277	16	Có thể chọn tất cả hoặc đảo chọn		
-BtnEditAnnounce	Hiệu chỉnh thông báo	1277	17	Một phương thức thông tin trong bang, cấp quản lý có thể ra thông báo và hiệu chỉnh thông báo.	Mẹo nhỏ: Thêm <color=red >, <color=blue > trước lời nhắn để đổi màu chữ, nhấn SHIFT+ ENTER để xuống dòng.	
+BtnEditAnnounce	Hiệu chỉnh thông báo	1277	17	Một phương thức thông tin trong bang, cấp quản lý có thể ra thông báo và hiệu chỉnh thông báo.	Mẹo nhỏ: Thêm <color=red >, <color=blue >… trước lời nhắn để đổi màu chữ, nhấn SHIFT+ ENTER để xuống dòng.	
 BtnLeaveWord	Thông báo	1277	18	Khi nhấn vào nút thông báo thì hệ thống sẽ lưu lại thông báo bang hội.		

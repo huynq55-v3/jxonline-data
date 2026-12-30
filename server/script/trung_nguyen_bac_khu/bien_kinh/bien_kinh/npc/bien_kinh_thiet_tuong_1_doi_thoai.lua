@@ -4,7 +4,7 @@
 -- Update: Dan_Deng(2003-08-14)
 Include("\\script\\global\\global_tiejiang.lua")
 
-TIEJIANG_DIALOG = "<dec><npc>Trước kia tiệm thợ rèn này rất ăn nên làm ra, rất nhiều võ lâm cao thủ đến đây đặt làm binh khí, bây giờ thì . Thôi không nói cho xong! Muốn xem loại binh khí gì?"
+TIEJIANG_DIALOG = "<dec><npc>Trước kia tiệm thợ rèn này rất ăn nên làm ra, rất nhiều võ lâm cao thủ đến đây đặt làm binh khí, bây giờ thì …. Thôi không nói cho xong! Muốn xem loại binh khí gì?"
 
 function main(sel)
 	UTask_tr = GetTask(4)

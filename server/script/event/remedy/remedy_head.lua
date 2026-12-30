@@ -8,7 +8,7 @@
 -- script viet hoa By http://tranhba.com  pháo bông . đêm hôm đó đích pháo bông . 
 -- script viet hoa By http://tranhba.com  nàng nhớ hắn ở mưa to người của bầy trung , đứng ở sau lưng của nàng ôm ở nàng . 
 -- script viet hoa By http://tranhba.com  hắn ấm áp đích da , hắn mùi vị đạo quen thuộc . pháo bông chiếu sáng ánh mắt của nàng . 
--- script viet hoa By http://tranhba.com  hết thảy không thể vãn hồi  
+-- script viet hoa By http://tranhba.com  hết thảy không thể vãn hồi …… 
 
 -- script viet hoa By http://tranhba.com  ====================================================== 
 

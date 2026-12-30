@@ -74,7 +74,7 @@ function common_talk()
 		Uworld40 = SetBit(GetTask(40),6,1)
 		SetTask(40,Uworld40)
 	elseif (Uworld51 == 10) then			-- 洗清冤屈任务进行中
-		Talk(5,"Uworld51_20","Đường Nhất Trần bảo ta đem khẩu tín, cha ông ta không biết vì sao đột nhiên phản đối hôn sự của 2 người, hôn sự có chút khó khăn, nhưng cô đừng quá lo lắng.","Nhất Trần ","Ôi...đừng khóc nữa! Sự việc không nhất định như vậy đâu, chỉ cần chúng ta thật tâm thì nhất định sẽ xoay chuyển được tình thế.","Ta không khóc! Ta chỉ là tức giận ta và Nhất Trần đã trải qua nhiều gian khổ như vậy cuối cùng cũng đến được với nhau, tại sao người nhà huynh ấy lại phản đối?","Không phải như vậy! Đường Nhất Trần rất yêu cô, nhất định sẽ không đứng nhìn, ta nhất định sẽ hỏi huynh ấy cho rõ ngọn ngành.")
+		Talk(5,"Uworld51_20","Đường Nhất Trần bảo ta đem khẩu tín, cha ông ta không biết vì sao đột nhiên phản đối hôn sự của 2 người, hôn sự có chút khó khăn, nhưng cô đừng quá lo lắng.","Nhất Trần… ","Ôi...đừng khóc nữa! Sự việc không nhất định như vậy đâu, chỉ cần chúng ta thật tâm thì nhất định sẽ xoay chuyển được tình thế.","Ta không khóc! Ta chỉ là tức giận ta và Nhất Trần đã trải qua nhiều gian khổ như vậy cuối cùng cũng đến được với nhau, tại sao người nhà huynh ấy lại phản đối?","Không phải như vậy! Đường Nhất Trần rất yêu cô, nhất định sẽ không đứng nhìn, ta nhất định sẽ hỏi huynh ấy cho rõ ngọn ngành.")
 	elseif (Uworld51 == 100) then			-- 洗清冤屈任务完成
 		Talk(3,"Uworld51_prise"," Thì ra vậy! Ngươi vì Nhất Trần và ta mà khổ sở bấy lâu, không biết lấy gì báo đáp, xin hãy nhận lấy!","Đây là cái gì?","Cái này là tiên sư để lại cho ta, có thể thư gân hoạt mạch, có hiệu quả tăng công lực nhất thời!")
 	elseif (GetSeries() == 2) and (GetFaction() == "cuiyan") then		-- 任务相关以及门派对话
@@ -102,7 +102,7 @@ function common_talk()
 	elseif (Uworld126 == 20) then			-- 90级技能任务
 		Talk(5,"Uworld126_talk","Doãn cô nương!","Các hạ có chuyện gì?","Tại hạ nhận lời nhờ được sự nhờ vả của công tử Đoàn Tư Thàmh, muốn tác hợp hai người lại, nhưng Lệ cô nương quá cố chấp."," Ôi! Thu Thủy quá cố chấp. Năm đó Đoàn công tử là một nhân tài, đối với cô ta thật lòng thật ý, đáng tiếc trong gia đình công tử lại là độc tôn, làm sao có thể gia nhập vào Thuý Yên môn được chứ. Đến nay muốn quay trở lại với nhau thì thật là khó, ta khuyên không được cô nương ấy, hy vọng ngươi sẽ tìm ra được cách.","Thì ra là thế! Tại hạ sẽ cố gắng.")
 	elseif (Uworld126 == 80) and (GetFaction() ~= "cuiyan") then
-		Talk(5,"Uworld126_finish"," Doãn cô nương! Sự việc thành công rồi! ","ồ?","Sự việc là như vầy như vầy ","Tên này thiệt là! Nhưng họ đã gặp nhau, duyên phận chắc cũng sẽ quay về, thật không biết phải cám ơn ngươi như thế nào.","Tại hạ nghĩ được làm bạn với các cô nương đã rất sung sướng rồi, hà tất phải cảm tạ.")
+		Talk(5,"Uworld126_finish"," Doãn cô nương! Sự việc thành công rồi! ","ồ?","Sự việc là như vầy… như vầy… ","Tên này thiệt là! Nhưng họ đã gặp nhau, duyên phận chắc cũng sẽ quay về, thật không biết phải cám ơn ngươi như thế nào.","Tại hạ nghĩ được làm bạn với các cô nương đã rất sung sướng rồi, hà tất phải cảm tạ.")
 	elseif (Uworld126 > 20) and (Uworld126 < 70) then
 		Talk(1,"","Tiểu Lệ tính tình cố chấp, cô ấy không chịu được những chuyện của bổn môn, cô ấy cho rằng không có việc gì tốt đẹp cả, nên phải làm phiền các hạ rồi.")
 --	elseif (UTask_cy == 5*256+20) then			-- 转门派完成

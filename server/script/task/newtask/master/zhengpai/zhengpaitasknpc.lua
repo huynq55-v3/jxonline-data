@@ -15,9 +15,9 @@ function mochou()
 	local name = GetName()  
 	if ( Uworld1001 == 10 ) or ( Uworld1001 == 20 )then
 		nt_setTask(1001,20) 
-		Describe(name.."<#>: Xin hỏi người có phải là."..DescLink_MoChou.."<#>? <enter>Vị đây là...?<enter>"
+		Describe(name.."<#>: Xin hỏi người có phải là…."..DescLink_MoChou.."<#>? <enter>Vị đây là...?<enter>"
 				..name.."<#>: Ta có bức thư này, người xem qua sẽ biết. <enter>Mạc Sầu nhận thư.  Trong thư có độc! <enter>"
-				..name.."<#>: Cái gì? <enter>Ngươi.Ngươi thật ác độc! Nói! Ai phái ngươi đến? <enter>"
+				..name.."<#>: Cái gì? <enter>Ngươi….Ngươi thật ác độc! Nói! Ai phái ngươi đến? <enter>"
 				..name.."<#>: Ta không muốn tiết lộ danh tính người đó! <enter> Tốt! Ngươi không nói, hôm nay đừng hòng rời khỏi đây! <enter>"
 				..name.."<#>: Cho dù có bỏ mạng nơi đây ta cũng không tiết lộ danh tính hắn. <enter> Ta ở bến tàu ngoài thành đợi ngươi! Có bản lĩnh hãy đến đó! <enter>",
 				1,"Kết thúc đối thoại/Uworld1001_finish1")
@@ -73,10 +73,10 @@ function moqiaoer()
 	local name = GetName()  
 	if ( Uworld1001 == 10 ) or ( Uworld1001 == 20 )then
 		nt_setTask(1001,20) 
-		Describe(name.."<#>: Xin hỏi người có phải là."
+		Describe(name.."<#>: Xin hỏi người có phải là…."
 			..DescLink_MoChou.."<#>? <enter>Vị đây là...?<enter>"
 			..name.."<#>: Ta có bức thư này, người xem qua sẽ biết. <enter>Mạc Sầu nhận thư.  Trong thư có độc! <enter>"
-			..name.."<#>: Cái gì? <enter>Ngươi.Ngươi thật ác độc! Nói! Ai phái ngươi đến? <enter>"
+			..name.."<#>: Cái gì? <enter>Ngươi….Ngươi thật ác độc! Nói! Ai phái ngươi đến? <enter>"
 			..name.."<#>: Ta không muốn tiết lộ danh tính người đó! <enter> Tốt! Ngươi không nói, hôm nay đừng hòng rời khỏi đây! <enter>"
 			..name.."<#>: Cho dù có bỏ mạng nơi đây ta cũng không tiết lộ danh tính hắn. <enter> Ta ở bến tàu ngoài thành đợi ngươi! Có bản lĩnh hãy đến đó! <enter>",
 			1,"Kết thúc đối thoại/Uworld1001_finish1")

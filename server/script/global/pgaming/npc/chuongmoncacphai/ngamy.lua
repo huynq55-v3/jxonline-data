@@ -109,7 +109,7 @@ function common_talk()
 --	elseif (UTask_em == 5*256+70) and (HaveItem(17) == 1) and (GetSeries() == 2) and (GetCamp() == 0) then		--拿到白玉如意，入门任务完成
 --		enroll_prise()
 	elseif (Uworld125 == 20) and (HaveItem(388) == 1)then
-		Talk(7,"Uworld125_lose","Chào sư thái.","Các hạ là...?","Tại hạ nhận nhiệm vụ của Tiêu Bà Bà mang thánh vật Vô Tự Thiên Thư trao trả lại cho Nga Mi.","Thật hay lắm! Nào ngờ mấy trăm năm sau, thần công của sư tổ năm xưa đã trở về với Nga Mi. Này vị bằng hữu, xin đa tạ ngươi!","Không cần khách sáo!","Đây là Lệnh tiễn Chưởng môn tối cáo của Nga Mi. Hãy cầm lệnh tiễn đi Thành Đô tìm Tiêu Bà Bà nhận thù lao. Sau này quay về Nga Mi, có thể dùng lệnh tiễn điều động tất cả lực lượng của ta.","Đa tạ sư thái!.")
+		Talk(7,"Uworld125_lose","Chào sư thái….","Các hạ là...?","Tại hạ nhận nhiệm vụ của Tiêu Bà Bà mang thánh vật Vô Tự Thiên Thư trao trả lại cho Nga Mi.","Thật hay lắm! Nào ngờ mấy trăm năm sau, thần công của sư tổ năm xưa đã trở về với Nga Mi. Này vị bằng hữu, xin đa tạ ngươi!","Không cần khách sáo!","Đây là Lệnh tiễn Chưởng môn tối cáo của Nga Mi. Hãy cầm lệnh tiễn đi Thành Đô tìm Tiêu Bà Bà nhận thù lao. Sau này quay về Nga Mi, có thể dùng lệnh tiễn điều động tất cả lực lượng của ta.","Đa tạ sư thái!.")
    elseif (Uworld125 == 30) and (HaveItem(389) == 0)then
    	Talk(1,"","Hãy yên tâm, Nga Mi ta đáp ứng điều kiện của ngươi quyết không hối hận. Lệnh bài đây!")
    	AddEventItem(389)

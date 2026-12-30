@@ -78,7 +78,7 @@ TASK_JOINPERMISSION	= 2842	-- 从2000-1-1起始的天数 * 100 + 当天参加的
 DRUGSTORE_ID		= 99
 DRUGSTORE_CURRENCY	= 1
 
-STR_TRANSFERRING	= "Đội ngũ đang truyền tống"
+STR_TRANSFERRING	= "Đội ngũ đang truyền tống……"
 
 MapAlloc = {}
 

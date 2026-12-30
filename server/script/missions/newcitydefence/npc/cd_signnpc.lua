@@ -69,7 +69,7 @@ function main()
 --		Say(CD_SIGNNPCNAME.."：卫国战争之烽火连城活动一天只能参加一场，你还是好好养精蓄锐，下次再来吧。", 0)
 --	elseif ( nday ~= GetTask( TASKID_FIRE_DAY ) ) then	--允许报名
 	if ( GetTask( TASKID_FIRE_KEY ) ~= randkey or  GetTask( TASKID_FIRE_DAY ) ~= nday) then	--允许报名
-		Say(CD_SIGNNPCNAME..": Lý Nhị! Tên tiểu tử nhà ngươi mau đi kêu Tín Sử lại đây, quân địch lại đánh đến rồi! Ơ? Ngươi là ai? Bây giờ là lúc nào? Có người đang tấn công thành của ta, ngươi còn kéo dài quân cơ sẽ bị chém đầu biết không?", 3, "Tướng quân! Ta đến giúp thủ thành!/#want2joincd1("..defencemap..")", "Luận công ban thưởng/cd_awardforpayout", " (Bạn không nói lời gì, chỉ cười nhạt một tiếng rồi đi ) /laughtoleave")
+		Say(CD_SIGNNPCNAME..": Lý Nhị! Tên tiểu tử nhà ngươi mau đi kêu Tín Sử lại đây, quân địch lại đánh đến rồi! Ơ? Ngươi là ai? Bây giờ là lúc nào? Có người đang tấn công thành của ta, ngươi còn kéo dài quân cơ sẽ bị chém đầu biết không?", 3, "Tướng quân! Ta đến giúp thủ thành!/#want2joincd1("..defencemap..")", "Luận công ban thưởng/cd_awardforpayout", "…… (Bạn không nói lời gì, chỉ cười nhạt một tiếng rồi đi ) /laughtoleave")
 		cd_clear_lastsumexp();		--清除上次计算的累计经验值
 	else
 		Say(CD_SIGNNPCNAME..": Ơ? Chẳng phải ngươi đã vào chiến trường sao? Hay là ta bi hoa mắt? enter> Thôi được rồi! Ngươi chẩun bị vào trong đó đi!", 3, "Ta muốn gia nhập/#sure2joincd("..defencemap..")", "Luận công ban thưởng/cd_awardforpayout", "Ta chỉ ghé qua xem/OnCancel")

@@ -61,7 +61,7 @@ function main()
 	if ( GetTask( TASKID_FIRE_DAY ) == nday and GetTask( TASKID_FIRE_KEY ) ~= randkey ) then	--不允许报名
 		Say(CD_SIGNNPCNAME..": Hoạt động chiến tranh vệ quốc liên thành 1 ngày chỉ có thể tham gia 1 trận, lần sau hãy quay lại!", 0)
 	elseif ( nday ~= GetTask( TASKID_FIRE_DAY ) ) then	--允许报名
-		Say(CD_SIGNNPCNAME..": Lý Nhị! Tên tiểu tử nhà ngươi mau đi kêu Tín Sử lại đây, quân địch lại đánh đến rồi! Ơ? Ngươi là ai? Bây giờ là lúc nào? Có người đang tấn công thành của ta, ngươi còn kéo dài quân cơ sẽ bị chém đầu biết không?", 2, "Tướng quân! Ta đến giúp thủ thành!/want2joincd1", " (Bạn không nói lời gì, chỉ cười nhạt một tiếng rồi đi ) /laughtoleave")
+		Say(CD_SIGNNPCNAME..": Lý Nhị! Tên tiểu tử nhà ngươi mau đi kêu Tín Sử lại đây, quân địch lại đánh đến rồi! Ơ? Ngươi là ai? Bây giờ là lúc nào? Có người đang tấn công thành của ta, ngươi còn kéo dài quân cơ sẽ bị chém đầu biết không?", 2, "Tướng quân! Ta đến giúp thủ thành!/want2joincd1", "…… (Bạn không nói lời gì, chỉ cười nhạt một tiếng rồi đi ) /laughtoleave")
 	else
 		Say(CD_SIGNNPCNAME..": Ơ? Chẳng phải ngươi đã vào chiến trường sao? Hay là ta bi hoa mắt? enter> Thôi được rồi! Ngươi chẩun bị vào trong đó đi!", 2, "Ta muốn gia nhập/sure2joincd", "Ta chỉ ghé qua xem/OnCancel")
 	end

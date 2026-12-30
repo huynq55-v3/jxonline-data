@@ -315,9 +315,9 @@ function submit_skillbook(nCount)			-- 提交本派全部技能书
 	if (getn(temp) == 0) then
 		local tDialog =
 		{
-			npc_string(nFaction, "Thật không hổ danh nhân tài khó gặp, hành sự thật là lanh lẹ..  Ta đã đưa cho ngươi bí quyết rồi ngươi tự đi nghiên cứu 1 lúc là có thể lĩnh ngộ 1 trong số tuyệt chiêu.", 1),
+			npc_string(nFaction, "Thật không hổ danh nhân tài khó gặp, hành sự thật là lanh lẹ…..  Ta đã đưa cho ngươi bí quyết rồi ngươi tự đi nghiên cứu 1 lúc là có thể lĩnh ngộ 1 trong số tuyệt chiêu.", 1),
 			speak_string(nFaction, "Đa tạ "..szCall.."Cám ơn đã chỉ dạy, bây giờ ta đi tu luyện đây.", 1),
-			self_string(10, "Sau một hồi quanh co, đại hiệp đã đạt được một tuyệt kỹ thượng thừa trong võ lâm"),
+			self_string(10, "Sau một hồi quanh co, đại hiệp đã đạt được một tuyệt kỹ thượng thừa trong võ lâm……"),
 		}
 		describe_talk(tDialog)
 		for i = 1, getn(book) do

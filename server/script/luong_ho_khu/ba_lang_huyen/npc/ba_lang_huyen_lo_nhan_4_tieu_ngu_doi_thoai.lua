@@ -29,7 +29,7 @@ function main()
 			Msg2Player("Danh vọng của bạn tăng thêm 5 điểm")
 		else
 			SetTask(46, 1)
-			Talk(1,"","Cô/chú vẫn chưa tìm được thuốc Tỳ Bà hoàn ư?Bệnh tình của bố cháu biết tính sao bây giờ, huhuhu")
+			Talk(1,"","Cô/chú vẫn chưa tìm được thuốc Tỳ Bà hoàn ư?Bệnh tình của bố cháu biết tính sao bây giờ, huhuhu……")
 		end
 	else							-- 非任务状态
 		if (random(0,1) == 0) then

@@ -15,7 +15,7 @@ function main()
 		if (UTask_tr == 20*256) and (GetLevel() >= 20) then
 			AddNote("Tại quảng trường Thiên Nhẫn giáo gặp Nhật Nguyệt Đàn chủ Ô Hợp Tát, trả lời câu hỏi của ông ta. ")
 			Msg2Player("Tại quảng trường Thiên Nhẫn giáo gặp Nhật Nguyệt Đàn chủ Ô Hợp Tát, trả lời câu hỏi của ông ta. ")
-			Talk(8,"L20_get_test","ấy da..Mất hết rồi! Không còn mặt mũi nào nữa.....","Có chuyện gì vậy?","Ta, ta bị ức hiếp rồi!","Ô Đàn Chủ võ công cái thế, ai dám ức hiếp ngài?","Lại một đứa trẻ nữa!","Một đứa trẻ?","Ta vừa gặp một đứa trẻ ở khu rừng phía Đông, tên tiểu quỷ đó hỏi ta một câu, nhưng ta không cách nào trả lời được nên đã thua nó Nhật Nguyệt Song Luân! Chuyện này nếu bị đồn ra ngoài chắc chắn sẽ bị người cười chê. Tuy ta võ công cao cường, nhưng không thể lấy lại được,làm sao còn có thể nhìn mặt ai trên giang hồ nữa?","Vấn đề là thế nào?")
+			Talk(8,"L20_get_test","ấy da…..Mất hết rồi! Không còn mặt mũi nào nữa.....","Có chuyện gì vậy?","Ta, ta bị ức hiếp rồi!","Ô Đàn Chủ võ công cái thế, ai dám ức hiếp ngài?","Lại một đứa trẻ nữa!","Một đứa trẻ?","Ta vừa gặp một đứa trẻ ở khu rừng phía Đông, tên tiểu quỷ đó hỏi ta một câu, nhưng ta không cách nào trả lời được nên đã thua nó Nhật Nguyệt Song Luân! Chuyện này nếu bị đồn ra ngoài chắc chắn sẽ bị người cười chê. Tuy ta võ công cao cường, nhưng không thể lấy lại được,làm sao còn có thể nhìn mặt ai trên giang hồ nữa?","Vấn đề là thế nào?")
 		elseif (UTask_tr == 20*256+10) then 
 			L20_get_test()
 		elseif (UTask_tr == 20*256+20) then 
@@ -36,7 +36,7 @@ function main()
 	elseif (GetByte(GetTask(30),1) == 5) then		--接到禹王剑任务，要直接切换到华山
 		Say("Muốn ta đưa ngươi đến lăng Tần Thủy Hoàng không? Không vấn đề gì, chỉ cần 500 lượng thôi!", 2, "Làm phiền đưa ta đi /W30_deliver_yes", "Ta sẽ tự đi! /W30_deliver_no")
 	elseif (UTask_tr >= 70*256) then							--已经出师
-		Talk(1,"","Ngươi muốn đi à? Ta sẽ nhớ ngươi đấy, huhuhu.")
+		Talk(1,"","Ngươi muốn đi à? Ta sẽ nhớ ngươi đấy, huhuhu….")
 	else
 		Talk(4, "", "Biết ta là ai không? Ta chính là Thiên hạ đệ tứ cao thủ oai phong lẫm liệt Ô Hợp Tát!", "Thiên hạ đệ tứ thôi sao?", "Đúng, đệ nhất chính là Giáo chủ, ngoài Giáo chủ, Gia Luật Tị Ly và Đoan Mộc Duệ ra, võ công của ta là lợi hại nhất! Thế nào? Ngươi có phục không? Nếu không phục ta sẽ cho ngươi nếm sự lợi hại của Nhật Nguyệt Song Luân!", "Được rồi! Được rồi!")
 	end
@@ -68,7 +68,7 @@ function L20_get_yes()
 end;
 
 function L20_get_no()
-	Talk(1,"","Nếu ngươi không giúp ta, ta biết tìm ai đây, huhuhu..")
+	Talk(1,"","Nếu ngươi không giúp ta, ta biết tìm ai đây, huhuhu…..")
 end;
 
 function L20_prise()

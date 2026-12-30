@@ -10,7 +10,7 @@ function main()
 	UTask_tw = GetTask(3)
 	if (GetSeries() == 0) and (GetFaction() == "tianwang") then
 		if ((UTask_tw == 30*256) and (GetLevel() >= 30) and (GetFaction() == "tianwang")) then
-			Say("Thật xui xẻo! Hôm qua ta đi ngang qua <color=Red>Yến Tử động<color>, đã làm rơi mất <color=Red>Thiên Vương lệnh<color>. Đó là tín vật của bổn bang. Nếu không tìm lại được.Hầy!..", 2, "Giúp tìm Thiên Vương lệnh /L30_get_yes", "Ta không quan tâm!/L30_get_no")
+			Say("Thật xui xẻo! Hôm qua ta đi ngang qua <color=Red>Yến Tử động<color>, đã làm rơi mất <color=Red>Thiên Vương lệnh<color>. Đó là tín vật của bổn bang. Nếu không tìm lại được….Hầy!..", 2, "Giúp tìm Thiên Vương lệnh /L30_get_yes", "Ta không quan tâm!/L30_get_no")
 		elseif (UTask_tw == 30*256+20) and (HaveItem(145) == 1 ) then
 			L30_prise()
 		elseif (UTask_tw > 30*256) and (UTask_tw < 40*256) then					--已经接到30级任务，尚未完成

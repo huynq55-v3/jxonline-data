@@ -11,7 +11,7 @@ function main(sel)
 end;
 
 function W26_step2()
-	Talk(1,"","Ta ta không thể nói được! Cáo từ!")
+	Talk(1,"","Ta …ta không thể nói được! Cáo từ!")
 	SetTask(26,6)
 	AddNote("Mang tin này nói với Triệu Mi Nhi, không ngờ phản ứng của nàng ta mạnh mẽ như vậy. Hay là ta quay lại hỏi lão ăn mày. ")
 	Msg2Player("Mang tin này nói với Triệu Mi Nhi, không ngờ phản ứng của nàng ta mạnh mẽ như vậy. Hay là ta quay lại hỏi lão ăn mày. ")

@@ -10,7 +10,7 @@ function main(sel)
 		 	SetTask(1256, 2);
 		 	return
 		 else
-		 	Talk(1,"","tatasố ta sao khổ thế, cái dịch bệnh ấy đã cướp mất người vợ của ta rồi. Từ nay về sau ai nối dõi tông đường cho họ Triệu đây.")
+		 	Talk(1,"","ta…ta…số ta sao khổ thế, cái dịch bệnh ấy đã cướp mất người vợ của ta rồi. Từ nay về sau ai nối dõi tông đường cho họ Triệu đây.")
 		 	return
 		 end
 		 return

@@ -19,7 +19,7 @@ return
 end;
 
 if (i == 3) or (i == 4) then  
-Say("Đừng thấy ta ăn mặc rách rưới như thế này...nói cho ngươi biết ta là danh môn chi hậu, nhớ năm đó ", 0)
+Say("Đừng thấy ta ăn mặc rách rưới như thế này...nói cho ngươi biết ta là danh môn chi hậu, nhớ năm đó… ", 0)
 return
 end;
 

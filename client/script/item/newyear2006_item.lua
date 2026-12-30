@@ -201,7 +201,7 @@ end;
 -- 获取铜钱的提示
 function getCoppercashInfo()
 
-	Say("Gần đây Dị dung thuật sĩ ở Lâm An có bán một số Mặt nạ Tinh Linh, Mặt nạ Tân Niên Hiệp Khách, Mặt nạ Tân Niên Hiệp Nữ, Mặt nạ Thuần LộcBên cạnh đó Hành cước thương nhân một số nơi cũng có nhập vào một số hộp lễ vật màu xanh, hộp hoa, nơi Hàng Rong cũng có bán Thiệp Như ý cho người chơi có thể viết lời chúc phúc lên đó, hoan nghênh mọi người đến mua!", 0);
+	Say("Gần đây Dị dung thuật sĩ ở Lâm An có bán một số Mặt nạ Tinh Linh, Mặt nạ Tân Niên Hiệp Khách, Mặt nạ Tân Niên Hiệp Nữ, Mặt nạ Thuần Lộc…Bên cạnh đó Hành cước thương nhân một số nơi cũng có nhập vào một số hộp lễ vật màu xanh, hộp hoa, nơi Hàng Rong cũng có bán Thiệp Như ý cho người chơi có thể viết lời chúc phúc lên đó, hoan nghênh mọi người đến mua!", 0);
 	return
 	
 end;

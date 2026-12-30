@@ -640,7 +640,7 @@ function TrangBiHoangKimCaoCap_Page2()
 	local tbOption = {}
 		tinsert(tbOption, {"Trang bị Tinh Sương", AddEquipGoldSpecical, {EQUIP_TINHSUONG}})
 		tinsert(tbOption, {"Trang bị Nguyệt Khuyết", AddEquipGoldSpecical, {EQUIP_NGUYETKHUYET}})
-		tinsert(tbOption, {"Trang trước", TrangBiHoangKimCaoCap})
+		tinsert(tbOption, {"Trang trước…", TrangBiHoangKimCaoCap})
 		tinsert(tbOption, {"Kết thúc đối thoại."})
 	CreateNewSayEx(szTitle, tbOption)
 end

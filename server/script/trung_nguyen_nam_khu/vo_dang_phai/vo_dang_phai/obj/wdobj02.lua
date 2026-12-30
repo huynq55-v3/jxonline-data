@@ -13,7 +13,7 @@ function main()
 			SetTask(17, SetByte(GetTask(17),2,2))
 			AddNote("Lá bùa trên bảo rương ở Thái Tử nham viết: Đến thành Tương Dương tìm Thợ rèn tìm cách giải quyết vấn đề sức mạnh chống quân Kim không đủ. ")
 		elseif (UTask_wd60sub > 0) and (UTask_wd60sub < 8) then
-			Talk(1,"","Bảo rương: Do thiếu <color=Red>khí giới<color>, Tống quân thương tổn trầm trọng ")
+			Talk(1,"","Bảo rương: Do thiếu <color=Red>khí giới<color>, Tống quân thương tổn trầm trọng… ")
 			Msg2Player("Do sức mạnh không đủ, tạo nên thương vong không tránh khỏi khi chống quân Kim... ")
 		elseif (UTask_wd60sub == 8) then
 			AddEventItem(70)

@@ -8,7 +8,7 @@
 function main(sel)
 	UTask_world37=GetTask(65)
 	if ((UTask_world37==0) and (GetLevel() >= 2)) then		-- 要求等级超过2级
-		Say("Thằng Ngưu Ngưu nhà ta cứ thích làm đại hiệp, bây giờ lại không biết đã chạy đi đâu rồi ",2,"Đừng lo lắng, ta giúp tẩu tìm /yes", "Tìm không ra /no")
+		Say("Thằng Ngưu Ngưu nhà ta cứ thích làm đại hiệp, bây giờ lại không biết đã chạy đi đâu rồi… ",2,"Đừng lo lắng, ta giúp tẩu tìm /yes", "Tìm không ra /no")
 	elseif (UTask_world37==2) then
 		Talk(1,"","Đừng lo lắng, ta giúp tẩu tìm nó!")
 	else

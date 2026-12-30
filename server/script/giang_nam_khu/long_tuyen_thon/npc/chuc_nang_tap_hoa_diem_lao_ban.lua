@@ -33,7 +33,7 @@ end;
 function W18_get()
 	local buttons = store_sel_village_extend();
 	tinsert(buttons, 1, "Thôi vậy để ta giúp ông hỏi cho/W18_get_yes");
-	Say("Nhưng mà.Nhưng mà ta vẫn là người thất bại! Có một đứa trẻ thôi mà cũng không thể lấy lòng được nó ",getn(buttons),buttons)
+	Say("Nhưng mà….Nhưng mà ta vẫn là người thất bại! Có một đứa trẻ thôi mà cũng không thể lấy lòng được nó ",getn(buttons),buttons)
 end
 
 function W18_get_yes()

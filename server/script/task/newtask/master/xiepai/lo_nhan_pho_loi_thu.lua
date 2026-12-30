@@ -58,7 +58,7 @@ function CheckMoney()
 		GiveItemUI("Giám định Tàng Bảo đồ","Xin đặt Tàng Bảo đồ của bạn vào","CheckTreasureMap","OnExit");
 		return
 	else
-		Say("HahaBạn trẻ, không đủ tiền thì nói làm gì, đừng tưởng lão già này ngu muội. Ngươi và vật kỳ trân dị bảo tuyệt thế này có thể là vô duyên rồi.",0);
+		Say("Haha…Bạn trẻ, không đủ tiền thì nói làm gì, đừng tưởng lão già này ngu muội. Ngươi và vật kỳ trân dị bảo tuyệt thế này có thể là vô duyên rồi.",0);
 		return
 	end;
 

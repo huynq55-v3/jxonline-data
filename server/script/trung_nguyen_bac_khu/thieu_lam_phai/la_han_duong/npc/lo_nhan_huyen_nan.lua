@@ -34,7 +34,7 @@ function main()
    elseif (Uworld122 >= 30) and (Uworld122 < 60) then
    	Talk(1,"","Còn đứng đây nữa à! Muốn ta ra tay hả?") 
    elseif (Uworld122 == 70) then
-   	Talk(7,"U122_prise","Đại sư","","Đại sư?","Thôi thôi! Là ta sai rồi! Huyền Nan xưa nay không cúi đầu với ai! Nay xin nhận lỗi với tiểu huynh đệ đây!","Ai da! Đại sư! Ta không dám nhận đâu!","Sao lại không? Các hạ đã có công cứu các đệ tử trong lúc dầu sôi lửa bỏng, thật có ơn tái tạo.","Đại sư dám làm dám nhận, tiểu tử đây bái phục.")
+   	Talk(7,"U122_prise","Đại sư………","……","Đại sư?","Thôi thôi! Là ta sai rồi! Huyền Nan xưa nay không cúi đầu với ai! Nay xin nhận lỗi với tiểu huynh đệ đây!","Ai da! Đại sư! Ta không dám nhận đâu!","Sao lại không? Các hạ đã có công cứu các đệ tử trong lúc dầu sôi lửa bỏng, thật có ơn tái tạo.","Đại sư dám làm dám nhận, tiểu tử đây bái phục.")
 	else
 		Talk(1,"","Ngươi biết thế nào là 'Thiền Quyền Quy Nhất' không? Đó là chỉ võ học Thiếu Lâm bát đại tinh thông, lấy võ tu thiền!")
 	end

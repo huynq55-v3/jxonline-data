@@ -2,7 +2,7 @@
 Include("\\script\\global\\pgaming\\configserver\\configall.lua")
 Include("\\script\\global\\pgaming\\npc\\thoren\\allthoren.lua")
 
-TIEJIANG_DIALOG = "<dec><npc>Trước kia tiệm thợ rèn này rất ăn nên làm ra, rất nhiều võ lâm cao thủ đến đây đặt làm binh khí, bây giờ thì . Thôi không nói cho xong! Muốn xem loại binh khí gì?"
+TIEJIANG_DIALOG = "<dec><npc>Trước kia tiệm thợ rèn này rất ăn nên làm ra, rất nhiều võ lâm cao thủ đến đây đặt làm binh khí, bây giờ thì …. Thôi không nói cho xong! Muốn xem loại binh khí gì?"
 
 function main(sel)
 if TatNPCThoRenAllThanh == 1 and ScriptMuaTBThoRen ~= 1 then

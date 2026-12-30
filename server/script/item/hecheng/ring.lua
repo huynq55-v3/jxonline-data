@@ -39,7 +39,7 @@ function ComputeRingWorth(nCount)
 		if(g == 0) then -- 武器
 			wnum = wnum + 1
 			if (wnum > 1) then	--只能放一件装备
-				Talk(1, "GiveUIForThing", "<#> Nhiều trang bị quá sao ta làm kịp đây?")
+				Talk(1, "GiveUIForThing", "<#> Nhiều trang bị quá sao ta làm kịp đây?……")
 				return nil
 			end
 			det = d
@@ -50,7 +50,7 @@ function ComputeRingWorth(nCount)
 			function checkGiftCount(idx,count)  --检测神秘道具的数量
 				local num = GetItemStackCount(idx)
 				if(count + num > MAXGIVENUM) then -- 数量太多
-					Talk(1,"GiveUIForRing","<#> Ngươi đưa nhiều thứ như vậy, nhìn thấy choáng")
+					Talk(1,"GiveUIForRing","<#> Ngươi đưa nhiều thứ như vậy, nhìn thấy choáng……")
 					return nil
 				end
 				return num

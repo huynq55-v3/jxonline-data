@@ -2,7 +2,7 @@
 BALANCE_MAMCOUNT = 5
 strbattleinfo=
 {
-	"Tống Kim có những hình thức tham chiến sau, ngươi muốn tìm hiểu",
+	"Tống Kim có những hình thức tham chiến sau, ngươi muốn tìm hiểu……",
 	"Ngươi muốn hỏi gì?",
 	"Các đạo cụ liên quan/info_sjthing",
 	"Điểm tích lũy /info_adduppoint2",--°ổàữểÃinfo_adduppoint2

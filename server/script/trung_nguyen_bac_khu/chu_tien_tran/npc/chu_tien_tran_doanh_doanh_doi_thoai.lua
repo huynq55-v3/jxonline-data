@@ -11,11 +11,11 @@ Include("\\script\\global\\itemhead.lua")
 function main()
 	UTask_world44=GetTask(72)
 	if ((UTask_world44==0) and (GetLevel() >= 2)) then		-- 任务启动，需要2级以上
-		Talk(3, "select", "Sao đầu óc lại trống rỗng, nhức bưng bưng thế này? 'Phượng lâu chỉ xích, giai kỳ yểu vô định. Triển chuyển vô miên, xán chẩm băng lãnh'. Là ai khiến ta bị như vậy?", "...Cô nương xảy ra chuyện gì vậy, vì sao lại tổn thương như thế?", "Có ai hiểu được nỗi đau trong lòng ta. Vị đại hiệp có thể giúp ta được không?")
+		Talk(3, "select", "Sao đầu óc lại trống rỗng, nhức bưng bưng thế này? 'Phượng lâu chỉ xích, giai kỳ yểu vô định. Triển chuyển vô miên, xán chẩm băng lãnh'. Là ai khiến ta bị như vậy?", "…...Cô nương xảy ra chuyện gì vậy, vì sao lại tổn thương như thế?", "Có ai hiểu được nỗi đau trong lòng ta. Vị đại hiệp có thể giúp ta được không?")
 	elseif (UTask_world44==2)  then
 		Talk(1,"","Phiền huynh nói với tình lang Trương Đại Nguyên, canh ba đêm nay, tại chỗ cũ, không gặp không về.")
 	elseif (UTask_world44==4) then		-- 任务完成
-		Talk(7,"prise","Trương Đại Nguyên kia nói không quen cô nương.","Cái gì?.....Đoạn huyền vô tục, nước đổ khó thu, vẫn liên hệ với người trước đây. Nỗi hối tiếc luôn day dứt. Bây giờ biết làm sao đây?","......Cô nương thật là người lãng mạn!","Ôi, thôi đi, hồi ức này ta chỉ giữ trong lòng thôi.", "Đừng nản lòng, đàn ông trên thế gian này còn rất nhiều.", "Đa tạ các hạ đã quan tâm, đôi giày này xin tặng lại các hạ. Ôi...phòng không chiếc bóng, thật sầu nẫu ruột.", "......")
+		Talk(7,"prise","Trương Đại Nguyên kia nói không quen cô nương.","Cái gì?.....Đoạn huyền vô tục, nước đổ khó thu, vẫn liên hệ với người trước đây. Nỗi hối tiếc luôn day dứt. Bây giờ biết làm sao đây?","......Cô nương thật là người lãng mạn!","Ôi, thôi đi, hồi ức này ta chỉ giữ trong lòng thôi.", "Đừng nản lòng, đàn ông trên thế gian này còn rất nhiều.", "Đa tạ các hạ đã quan tâm, đôi giày này xin tặng lại các hạ. Ôi…...phòng không chiếc bóng, thật sầu nẫu ruột.", "......")
 	else
 		Talk(1,"","Vợ chồng người ta có đôi có cặp, ta sao khổ thế này, chỉ một mình thui thủi?")
 	end

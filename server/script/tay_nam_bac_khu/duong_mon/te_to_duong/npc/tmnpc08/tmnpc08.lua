@@ -42,11 +42,11 @@ function main2()
 	elseif (Uworld123 == 10) then											-- 唐门90级技能任务
 		Say("Có thể thay ta chuyển một bức thư không?",2,"Tuân lệnh!/Uworld123_get","Thật áy náy, môn chủ vừa mới gọi ta qua chỗ ông ấy. /L30_get_no")
 	elseif (Uworld123 == 20) and (HaveItem(379) == 0) then		-- 唐不染任务，道具丢了
-		Talk(1,"","Ngươi thật là.., thư còn chưa cầm đã vội vã chạy đi!")
+		Talk(1,"","Ngươi thật là….., thư còn chưa cầm đã vội vã chạy đi!")
 		AddEventItem(379)
 		Msg2Player("Nhận lại thư của Đường Bất Nhiễm ")
 	elseif (Uworld123 == 30) and (HaveItem(380) == 1) then		-- 唐不染任务，开打
-		Talk(3,"Uworld123_step2","Ha haQuả nhiên diệu kế! Sẽ khiến Đường nhất Trần chết cũng không có đất dung thân!","Hử? Ngươi là ai? Sao không phải là A Tài?","Ngươi đã nghe thấy điều bí mật, muốn sống cũng không được, hãy xem chiêu của ta đây!")
+		Talk(3,"Uworld123_step2","Ha ha…Quả nhiên diệu kế! Sẽ khiến Đường nhất Trần chết cũng không có đất dung thân!","Hử…? Ngươi là ai? Sao không phải là A Tài?","Ngươi đã nghe thấy điều bí mật, muốn sống cũng không được, hãy xem chiêu của ta đây!")
 	elseif (Uworld123 == 40) then											-- 没打完，继续打
 		Talk(1,"Uworld123_step2","Đừng chạy! Hãy coi đây!")
 	elseif (Uworld123 == 50) then

@@ -14,7 +14,7 @@ elseif TatNPCThoRenAllThanh == 1 and ScriptMuaTBThoRen == 1 then
 else
 	Uworld30 = GetByte(GetTask(30),2)
 	if (GetFaction() == "gaibang") or (Uworld30 == 127) then
-		Say("Đả cẩu Bổng của bổn bang đã vang danh thiên hạ. Tất cả các loại binh khí côn, roi, dây ở dây đều có đầy đủ cả ", 2, "Giao dịch/yes", "Không giao dịch/no")
+		Say("Đả cẩu Bổng của bổn bang đã vang danh thiên hạ. Tất cả các loại binh khí côn, roi, dây… ở dây đều có đầy đủ cả ", 2, "Giao dịch/yes", "Không giao dịch/no")
 	else
 		Talk(1,"","Bang chủ có lệnh: Binh khí của bổn môn không được bán cho người ngoài")
 	end

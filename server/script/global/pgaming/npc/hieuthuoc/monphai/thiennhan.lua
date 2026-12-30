@@ -14,7 +14,7 @@ elseif TatNPCHieuThuocAllThanh == 1 and ScriptMuaThuoc == 1 then
 else
 	Uworld30 = GetByte(GetTask(30),1)
 	if (GetFaction() == "tianren") or (Uworld30 == 127) then
-		Say("Y thuật của Đại Kim chúng ta không thua kém gì nhà Tống, danh y, hảo dược đều không thiếu ", 2, "Giao dịch/yes", "Không giao dịch/no")
+		Say("Y thuật của Đại Kim chúng ta không thua kém gì nhà Tống, danh y, hảo dược đều không thiếu… ", 2, "Giao dịch/yes", "Không giao dịch/no")
 	else
 		Talk(1,"","Giáo chủ có lệnh, thuốc của bổn giáo chỉ bán cho các đệ tử trung thành.")
 	end

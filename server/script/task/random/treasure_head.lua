@@ -244,7 +244,7 @@ local nIndex = 0;
 				SyncItem(nIndex);
 				Msg2Player("<color=yellow>Bạn đưa cho Phó Lôi Thư 30 vạn lượng!<color>");
 			else
-				Say("HahaBạn trẻ, không đủ tiền thì nói làm gì, đừng tưởng lão già này ngu muội. Ngươi và vật kỳ trân dị bảo tuyệt thế này có thể là vô duyên rồi.",0);
+				Say("Haha…Bạn trẻ, không đủ tiền thì nói làm gì, đừng tưởng lão già này ngu muội. Ngươi và vật kỳ trân dị bảo tuyệt thế này có thể là vô duyên rồi.",0);
 				return
 			end;
 			

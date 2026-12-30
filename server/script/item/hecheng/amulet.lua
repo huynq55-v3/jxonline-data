@@ -41,7 +41,7 @@ function ComputeAmuletWorth(nCount)
 		if(g == 0) then -- 武器
 			wnum = wnum + 1
 			if (wnum > 1) then	--只能放一件装备
-				Talk(1, "GiveUIForThing", "<#> Nhiều trang bị quá sao ta làm kịp đây?")
+				Talk(1, "GiveUIForThing", "<#> Nhiều trang bị quá sao ta làm kịp đây?……")
 				return nil
 			end
 			det = d

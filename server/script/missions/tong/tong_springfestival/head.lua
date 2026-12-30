@@ -140,10 +140,10 @@
 		local nPhase = gb_GetTask(FESTIVAL_SHREWMOUSE, 1);
 		if (nPhase ~= 1) then
 			if (nPhase == 3) then
-				Talk(1, "", "Tổng quản Hoạt động phường: Hãy đợt đợi hoạt động sau. Bắt đầu vào 1h, 4h, 7h22h, vào phút thứ 15, 30, 45 bắt đầu cho báo danh.");
+				Talk(1, "", "Tổng quản Hoạt động phường: Hãy đợt đợi hoạt động sau. Bắt đầu vào 1h, 4h, 7h……22h, vào phút thứ 15, 30, 45 bắt đầu cho báo danh.");
 				return
 			end;
-			Talk(1, "", "Tổng quản Hoạt động phường: Hoạt động đánh niên thú đang diễn ra, hãy đợi đợt sau vậy. Mỗi đợt bắt đầu lúc 1h, 4h, 7h22h, vào phút thứ 15, 30, 45 bắt đầu cho báo danh.");
+			Talk(1, "", "Tổng quản Hoạt động phường: Hoạt động đánh niên thú đang diễn ra, hãy đợi đợt sau vậy. Mỗi đợt bắt đầu lúc 1h, 4h, 7h……22h, vào phút thứ 15, 30, 45 bắt đầu cho báo danh.");
 			return
 		end
 		

@@ -33,7 +33,7 @@ tbConfig[2] = --一个细节
 		{"AddDialogOpt",	{"Dùng Chùy Bạc Nguyên Đản đập trứng",22} },
 		{"AddDialogOpt",	{"Dùng Chùy Đồng Nguyên Đản đập trứng",23} },
 		{"AddDialogOpt",	{"Nhận phần thưởng sử dụng Chùy Bạc và Chùy Vàng Nguyên Đản đạt đến 200 lần",7} },
-		{"SetDialogTitle",	{"<lua random(1,100) < 100 and [[ đau ]] or [[ đại hiệp xin đừng ]]/>"} },
+		{"SetDialogTitle",	{"<lua random(1,100) < 100 and [[ đau ]] or [[ đại hiệp xin đừng …]]/>"} },
 	},
 }
 tbConfig[3] = --一个细节

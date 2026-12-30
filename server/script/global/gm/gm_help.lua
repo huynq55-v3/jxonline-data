@@ -46,7 +46,7 @@ end
 function TakeSpecifiedItem_Page2()
 	Describe("<color=yellow>Hướng dẫn sử dụng tính năng “Lấy vật phẩm chỉ định”:<color>"
 		.."\n\n<*> Bước thứ hai: nhập <color=red>số lượng<color> cần lấy"
-		.."\n\n<*> Bước thứ ba: nếu muốn <color=red>thêm option<color> vào món đó, như “khóa bảo hiểm vĩnh viễn”, “khóa bảo hiểm”, “thời hạn sử dụng”, thì hãy lựa chọn theo ý muốn. Còn không muốn lựa chọn thêm option thì chọn dòng “Được rồi, không cần thêm option”"
+		.."\n\n<*> Bước thứ ba: nếu muốn <color=red>thêm option<color> vào món đó, như “khóa bảo hiểm vĩnh viễn”, “khóa bảo hiểm”, “thời hạn sử dụng”,… thì hãy lựa chọn theo ý muốn. Còn không muốn lựa chọn thêm option thì chọn dòng “Được rồi, không cần thêm option”"
 		.."\n* Lưu ý: Trong hai option “khóa bảo hiểm vĩnh viễn”, “khóa bảo hiểm” này chỉ được lựa chọn 1 trong 2 option"
 		.."\n\n<*> Bước thứ tư: sau khi lựa chọn thêm option xong. Nếu thấy được rồi, chọn dòng “Đã xong, ta muốn lấy ngay bây giờ” để nhận được vật phẩm vừa tạo. Còn nếu thấy cần chọn option lại, thì chọn dòng “Chọn lại option”. Xong, vậy là GM có thể có được món mình cần."
 	, 1,
@@ -54,7 +54,7 @@ function TakeSpecifiedItem_Page2()
 end
 
 function MoveToPosition()
-	Describe("<color=yellow>Hướng dẫn sử dụng tính năng “Dịch chuyển đến vị trí”:<color>\n\n"
+	Describe("<color=yellow>Hướng dẫn sử dụng tính năng “Dịch chuyển đến vị trí…”:<color>\n\n"
 		.."<*> Đầu tiên, GM nhập 3 thông số vị trí cần đến bao gồm: bản đồ, vị trí x, vị trí y"
 		.."\n\t<color=red>KQ: (Map, PosX, PosY)<color>"
 		.."\n* Lưu ý: khi xuất hiện lỗi “Thất bại! Vị trí không hợp lệ, vui lòng kiểm tra lại.” thì có nghĩa là vị trí tọa độ x, y của bản đồ đó không đúng hoặc không tồn tại."

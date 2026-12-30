@@ -9,7 +9,7 @@ function main(sel)
 	UTask_emsub01 = GetByte(GetTask(29),1)
 	if (UTask_em == 40*256+50) then		-- 40级任务中
 		if (UTask_emsub01 == 0) then
-			Talk(5, "", "Vị đại tỷ này, ở cùng với muội, có phiền không? ", "Không tiện! Vì trên người muội có một mùi kỳ lạ,nên ", "A! Tỷ ngửi được à? Muội dùng Linh Xạ Hương Nan, hương liệu này chỉ ở Tây Vực mới có!", "Thì ra là Linh Xạ Hương Nang! Thảo nào mùi thơm quyến rũ! Muội có thể bán cho ta túi Linh Xạ Hương Nang này được không? Ta đang cần để cứu người!", "Bán thì không bán! Nhưng muội nghe nói tiệm tạp hoá ở trong thành gần đây có một cây trâm bạc đẹp, tỷ lấy cây trâm đó đến đổi với ta")
+			Talk(5, "", "Vị đại tỷ này, ở cùng với muội, có phiền không? ", "Không tiện! Vì trên người muội có một mùi kỳ lạ,nên… ", "A! Tỷ ngửi được à? Muội dùng Linh Xạ Hương Nan, hương liệu này chỉ ở Tây Vực mới có!", "Thì ra là Linh Xạ Hương Nang! Thảo nào mùi thơm quyến rũ! Muội có thể bán cho ta túi Linh Xạ Hương Nang này được không? Ta đang cần để cứu người!", "Bán thì không bán! Nhưng muội nghe nói tiệm tạp hoá ở trong thành gần đây có một cây trâm bạc đẹp, tỷ lấy cây trâm đó đến đổi với ta")
 			SetTask(29,SetByte(UTask_emsub01,1,1))			-- 设置task(29)第1个字节为1
 --			SetTask(29, 2)	
 			AddNote("Gặp Tiết Tiểu muội (383, 315) tìm được Linh Xạ Hương Nang, nhưng phải lấy Ngân Trâm đổi. ")

@@ -16,7 +16,7 @@ function main(sel)
 	elseif (UTask_world26 >= 10) then
 		Talk(1,"","Trăng sớm chẳng thể sáng, nỗi buồn đau tim gan! Ai nói mùa xuân đẹp, chỉ thấy hoa rụng tàn. Ôi! Lưu lạc như thế này thì còn mặt mũi nào gặp mọi người!")
 	else				-- 非任务对话
-		Talk(1,"","Cái gì? Bố thí cho ta à? Đi đita đâu có xin tiền! Đừng có nghĩ ta là ăn mày.")
+		Talk(1,"","Cái gì? Bố thí cho ta à? Đi đi…ta đâu có xin tiền! Đừng có nghĩ ta là ăn mày.")
 	end
 end;
 
@@ -32,11 +32,11 @@ function W26_get_yes()
 end
 
 function W26_get_no()
-	Talk(2,"","Thật là thỉnh cầu kỳ lạ! Huynh không nói rõ thì ta không giúp đâu.","Vậy. ta tìm người khác giúp vậy!")
+	Talk(2,"","Thật là thỉnh cầu kỳ lạ! Huynh không nói rõ thì ta không giúp đâu.","Vậy…. ta tìm người khác giúp vậy!")
 end
 
 function W26_prise()
-	Talk(1,"",":một lời khó nói hết! Đây có chú thành ý! Xin nhận lấy!")
+	Talk(1,"",":…một lời khó nói hết! Đây có chú thành ý! Xin nhận lấy!")
 	SetTask(26,10)
 	AddNote("Nói phản ứng của Triệu Mi Nhi cho Cái Bang, hoàn thành nhiệm vụ. ")
 	Msg2Player("Nói phản ứng của Triệu Mi Nhi cho Cái Bang, hoàn thành nhiệm vụ. ")

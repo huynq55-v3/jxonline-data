@@ -7,7 +7,7 @@
 function main()
 	UTask_world40 = GetTask(68)
 	if (UTask_world40 == 2) then
-		Talk(6,"","Nghe nói ngươi nhặt được chiếc nhẫn. Đó là của Song Song cô nương trong thôn đánh rơi, ngươi có thể trả lại không?"," Ta chẳng có gì ăn cả, phải cho ta cái gì mới được.",".. (Ngươi chẳng phải ăn cơm sao?) ......Ngươi muốn gì?","Ta muốn ăn một phần đậu hũ Ngũ Hương.","Ngươi đòi hỏi nhiều quá đấy.","Muốn hay không muốn, ngươi tự quyết định đi.")
+		Talk(6,"","Nghe nói ngươi nhặt được chiếc nhẫn. Đó là của Song Song cô nương trong thôn đánh rơi, ngươi có thể trả lại không?"," Ta chẳng có gì ăn cả, phải cho ta cái gì mới được.","….. (Ngươi chẳng phải ăn cơm sao?) ......Ngươi muốn gì?","Ta muốn ăn một phần đậu hũ Ngũ Hương.","Ngươi đòi hỏi nhiều quá đấy.","Muốn hay không muốn, ngươi tự quyết định đi.")
 		Msg2Player("Người ăn mày muốn đổi nhẫn của Song Song cô nương lấy đậu phụ Ngũ Hương. ")
 		AddNote("Người ăn mày muốn đổi nhẫn của Song Song cô nương lấy đậu phụ Ngũ Hương. ")
 		SetTask(68,3)

@@ -53,7 +53,7 @@ function christmas_repute_main()
 	end
 	Msg2Player(format("Chúc mừng đại hiệp đã thu được 1 %s!", szName));
 	WriteLog(format("[%s]\t Date:%s\t Account:%s\t Name:%s\t GetItem:%s",
-			"Hoạt động giáng sinh 2008  Nhận Thưởng Theo Cấp Độ Danh Vọng",
+			"Hoạt động giáng sinh 2008 —— Nhận Thưởng Theo Cấp Độ Danh Vọng",
 			GetLocalDate("%y-%m-%d %H:%M:%S"),
 			GetAccount(),
 			GetName(),

@@ -2,7 +2,7 @@
 
 function main(sel)
 
-Say("Kẹo hồ lô đây, vừa thơm vừa ngọt đây ",0)
+Say("Kẹo hồ lô đây, vừa thơm vừa ngọt đây… ",0)
 
 end;
 

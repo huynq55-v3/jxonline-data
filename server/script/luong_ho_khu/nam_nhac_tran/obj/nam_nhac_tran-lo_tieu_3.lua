@@ -2,6 +2,6 @@
 
 function main(sel)
 
-Say("Nam Nhạc trấn<>Hắc Sa động", 0)
+Say("Nam Nhạc trấn<——>Hắc Sa động", 0)
 
 end;

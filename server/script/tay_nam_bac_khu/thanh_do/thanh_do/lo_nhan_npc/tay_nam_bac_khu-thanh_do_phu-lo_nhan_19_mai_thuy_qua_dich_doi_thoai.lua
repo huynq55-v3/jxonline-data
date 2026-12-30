@@ -18,6 +18,6 @@ function main()
 	end
 end
 function old_main() 
-Say("Trái cây vừa rẻ lại vừa tươi đây! Các loại trái cây vừa mới hái từ Long Tuyền đây! Có nho, đào, lê hãy chọn đi! Hãy xem đi! ",0)
+Say("Trái cây vừa rẻ lại vừa tươi đây! Các loại trái cây vừa mới hái từ Long Tuyền đây! Có nho, đào, lê… hãy chọn đi! Hãy xem đi! ",0)
 
 end;

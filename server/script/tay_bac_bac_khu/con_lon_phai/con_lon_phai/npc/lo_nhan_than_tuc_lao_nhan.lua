@@ -21,7 +21,7 @@ function main()
 	elseif (Uworld130 < 10) and (GetLevel() >= 90) and (GetReputeLevel(GetRepute()) >= 5) and (GetFaction() ~="kunlun") and (Uworld31 ==127) then
 		Talk(8,"Uworld130_get","Lão hán này gương mặt chằn chịt sẹo, cực kỳ xấu xí, mỗi ngày đều quét lá rụng bên trong Côn Lôn phái, rất ít nói chuyện, như thể đằng sau che giấu những chuyện không thể cho ai biết được. Nghe đâu lão chính là Thán Tức Lão Nhân - Chưởng môn của đời trước","Lão tiền bối!","Lão tiền bối?...Đã rất lâu không còn ai gọi ta như thế nữa. ","Ta nghe nói...lão chính là Chưởng môn đời trước của Côn Lôn","Đó là chuyện của rất nhiều năm trước rồi, không nhắc tới nữa.","Vãn bối nghe đại danh của tiền bối,đến đây thỉnh giáo!","Haha! Ngươi vẫn cho rằng Côn Lôn bây giờ vẫn còn là 1 đám người rời rạc tranh giành quyền lực lẫn nhau sao?","Vậy thì như thế nào?")
 	elseif (Uworld130 == 20)then
-		Talk(8,"Uworld130_help","Đã thấy gì chưa?","Chưa thấy gì cả! ","Hiện tại Côn Lôn phái vẫn tồn tại những tên nhỏ nhặt soi mói như thế, ngươicần gì phải kết nhóm với đám người đó!","Vãn bối nghe nói bọn họ hình như đang trao đổi Cuồng Phong Sậu Điện và Ngũ Lôi Chánh Pháp gì đó","Bi kịch năm xưa giờ đã lặp lại! Lão phu cũng vì năm xưa tuần tự truyền hết tuyệt chiêu cho 3 đồ đệ, gây cho chúng nghi kỵ lẫn nhau, nên họp sức lại phế ta. Bây giờ ầy!","Loại đồ đệ vô sỉ như thế, không nên để tâm đến làm gì. Cứ để bọn chúng tự sinh tự tàn.","Bất luận thế nào, lão phu cũng là một thành viên của Côn Lôn. Nhưng lão phu không tiện ra tay, có thể nhờ tiểu hiệp đây giúp chuyện này không? Lão phu cảm kích vô cùng, Côn Lôn cũng sẽ tốt hơn trong vài năm tới!","Được thôi!")
+		Talk(8,"Uworld130_help","Đã thấy gì chưa?","Chưa thấy gì cả! ","Hiện tại Côn Lôn phái vẫn tồn tại những tên nhỏ nhặt soi mói như thế, ngươicần gì phải kết nhóm với đám người đó!","Vãn bối nghe nói bọn họ hình như đang trao đổi Cuồng Phong Sậu Điện và Ngũ Lôi Chánh Pháp gì đó","Bi kịch năm xưa giờ đã lặp lại! Lão phu cũng vì năm xưa tuần tự truyền hết tuyệt chiêu cho 3 đồ đệ, gây cho chúng nghi kỵ lẫn nhau, nên họp sức lại phế ta. Bây giờ …ầy!","Loại đồ đệ vô sỉ như thế, không nên để tâm đến làm gì. Cứ để bọn chúng tự sinh tự tàn.","Bất luận thế nào, lão phu cũng là một thành viên của Côn Lôn. Nhưng lão phu không tiện ra tay, có thể nhờ tiểu hiệp đây giúp chuyện này không? Lão phu cảm kích vô cùng, Côn Lôn cũng sẽ tốt hơn trong vài năm tới!","Được thôi!")
    elseif (Uworld130 == 40) and (GetFaction() ~= "kunlun") then
    	Talk(4,"Uworld130_finish","Tiền bối! Ta đã giúp ông dạy dỗ 2 tên này. Nhưng chỉ sợ mấy tên tiểu tốt này bản chất khó thay đổi, cũng xin tiền bối ra tay dạy dỗ! ","Võ công của ta toàn bộ không còn, đã xem như người tàn phế ","Sao?","Những chuyện cũ cũng không nên nhắc lại làm gì ")
    elseif (Uworld130 > 10) and (Uworld130 < 40)then
@@ -81,7 +81,7 @@ end
 
 function Uworld130_finish()
 	if(GetTask(9) >= 70*256) and (GetTask(9) ~= 75*256) then
-		Talk(4,"","ở đây có 1 quyển bí kíp của Côn Lôn, ngươi hãy theo đó mà tập luyện","Đây là?","Chỉ hy vọng ngươi nghiêm túc luyện tập, lúc Côn Lôn gặp nguy khó, có thể ra tay yểm trợ, là lão già này đã mãn nguyện lắm rồi. ","Vãn bối tuân lệnh")
+		Talk(4,"","ở đây có 1 quyển bí kíp của Côn Lôn, ngươi hãy theo đó mà tập luyện","Đây là…?","Chỉ hy vọng ngươi nghiêm túc luyện tập, lúc Côn Lôn gặp nguy khó, có thể ra tay yểm trợ, là lão già này đã mãn nguyện lắm rồi. ","Vãn bối tuân lệnh")
 		if (HaveMagic(372) == -1) then		-- 必须没有技能的才给技能
 			AddMagic(372,1)
 		end

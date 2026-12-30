@@ -78,7 +78,7 @@ function Uworld121_lose()
 end
 
 function Uworld121_Step4()
-	Talk(4,"Uworld121_sijin","......","Tuy hắn bất nhân nhưng ta cũng không thể bất nghĩa. ở đây có một cái khăn thêu, ngươi hãy dắt hắn đi tìm Khâu Anh Côn Lôn phái. Xem như ta giúp hắn lần cuối cùng.","Vậy ta đi.....mong Tiên cô nghĩ lại."," Đừng nhiều lời!")
+	Talk(4,"Uworld121_sijin",".....….","Tuy hắn bất nhân nhưng ta cũng không thể bất nghĩa. ở đây có một cái khăn thêu, ngươi hãy dắt hắn đi tìm Khâu Anh Côn Lôn phái. Xem như ta giúp hắn lần cuối cùng.","Vậy ta đi.....mong Tiên cô nghĩ lại."," Đừng nhiều lời!")
 end
 
 function Uworld121_sijin()

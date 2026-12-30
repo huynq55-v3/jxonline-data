@@ -11,7 +11,7 @@ function main()
 	UTask_tm = GetTask(2)
 	if (UTask_tm == 40*256+20) then
 		if (GetTaskTemp(4) == 31) then  --已经打败五只宠物
-			Talk(7, "L40_step42", "Vãn bối là đệ tử Đường Môn, đã từng nghe qua Cảnh Tử Kỳ đại hiệp! ", "Đường Dã là ai?", "Là sư thúc của vãn bối.", "Hừ! Hắn không còn mặt mũi nào đến đây gặp ta, hay chẳng dám đến gặp ta? Lại phái một tên tiểu bối như ngươi đến làm gì?", "Tiền bối hiểu lầm rồi! Năm xưa sư thúc không phải thấy chết không cứu, mà là bổn môn vốn có môn quy, không được trị bệnh cho người ngoài nên thúc thúc mới bất đắc dĩ thôi! Đã nhiều năm nay ông cứ mãi ray rức trong lòng!", "Những duyên cớ này sao hắn không đích thân đến giải bày cùng ta?", "Tiền bối biết sư thúc vẫn còn hiểu lầm, e rằng vừa gặp mặt không kịp mở miệng thì.")
+			Talk(7, "L40_step42", "Vãn bối là đệ tử Đường Môn, đã từng nghe qua Cảnh Tử Kỳ đại hiệp! ", "Đường Dã là ai?", "Là sư thúc của vãn bối.", "Hừ! Hắn không còn mặt mũi nào đến đây gặp ta, hay chẳng dám đến gặp ta? Lại phái một tên tiểu bối như ngươi đến làm gì?", "Tiền bối hiểu lầm rồi! Năm xưa sư thúc không phải thấy chết không cứu, mà là bổn môn vốn có môn quy, không được trị bệnh cho người ngoài nên thúc thúc mới bất đắc dĩ thôi! Đã nhiều năm nay ông cứ mãi ray rức trong lòng!", "Những duyên cớ này sao hắn không đích thân đến giải bày cùng ta?", "Tiền bối biết sư thúc vẫn còn hiểu lầm, e rằng vừa gặp mặt không kịp mở miệng thì…….")
 		else
 			Talk(1,"","Mặc kệ ngươi là ai, chuyện gì thì cũng phải hạ gục 5 con gia súc của ta <color=Red>Sói xám, Mãnh hổ, Kim Tiền báo, Heo rừng, Gấu nâu <color> rồi mới nói!")
 --			AddNote("在青城山西部找到耿子奇，需要先打败他的五只家畜才会被耿子奇理会。")

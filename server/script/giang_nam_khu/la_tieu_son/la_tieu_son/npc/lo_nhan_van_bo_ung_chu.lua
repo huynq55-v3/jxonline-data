@@ -16,7 +16,7 @@ function main(sel)
 	elseif (Uworld43 == 60) then		-- 对话完成，打狂狼未完成
 		Talk(1,"","Hừm! Ngươi chưa có tư cách để đấu với ta! Để ta cho bọn đệ tử Sơn Ưng đùa với ngươi một chút")
 	elseif (Uworld43 >= 255) then
-		Talk(1,"","NgươiNgươi thật sự đã giết thiếu chủ?")
+		Talk(1,"","Ngươi…Ngươi thật sự đã giết thiếu chủ?")
 	else
 		Talk(1,"","Đừng có lảm nhảm nữa! Chưa thấy bộ dạng này bao giờ sao?")
 	end

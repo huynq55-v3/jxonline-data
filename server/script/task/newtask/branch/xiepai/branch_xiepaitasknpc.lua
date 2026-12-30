@@ -56,7 +56,7 @@ function branch_liuyungu()
 			Describe(
 			name.."<#>:Lưu huynh! Nghe nói Tống Triều đang mở hội lôi đài, khuyến khích quần hùng trong thiên hạ luyện võ.<enter>"
 			..DescLink_LiuYunGu.."<#>: Nam Tống mở trận lôi đài tỷ võ cho nhân sĩ võ lâm, mục đích tuyên dương phong trào luyện võ nhưng có thể thấy Nam triều đang mưu tính đẩy mạnh biên phòng, bổ sung quân lực để chống lại Đại Kim ta.<enter>"
-			..name.."<#>: Huynh có mưu kế gì chăng?<enter>Không! Chỉ có người tham dự trận lôi đài mới có thể gia nhập vào sàn đấu, đây là chuyện mà ta vắt óc mãi không ra. Nếu ngươi.<enter>"
+			..name.."<#>: Huynh có mưu kế gì chăng?<enter>Không! Chỉ có người tham dự trận lôi đài mới có thể gia nhập vào sàn đấu, đây là chuyện mà ta vắt óc mãi không ra. Nếu ngươi…….<enter>"
 			..name.."<#>: Ta hiểu. Ta sẽ đích thân đi Diễn Võ Trường tham gia một trận thi đấu, chỉ có thể như vậy mới có thể thu thập tin tức.<enter>",
 			1,"Kết thúc đối thoại/branch_liuyungu2")	
 		else
@@ -101,8 +101,8 @@ function branch_zuihan()
 			nt_setTask(1059,90)
 			Describe(
 			name.."<#>:Ma men! Dậy đi!<enter>"
-			..DescLink_JiuGui.."<#>: Một giấc mộng dài, đời người có bao lâu, Để ta say đi....<enter>"
-			..name.."<#>: Ngươi muốn say, cũng không phải là bây giờ. Thác Bạt Tướng quân đang cần ngươi.<enter>Ngươi nói gì?!Quả là Thác Bạt Tướng quân, có đúng là Tướng quân nhờ ngươi tới không? Đã 10 năm rồi, ta ẩn náu nơi này không bạn bè thân thích! Có lúc ta nghĩ rằng quê hương đã từ bỏ ta, hóa ra mọi người vẫn còn nhớ đến ta. Ngươi có gì cần ta giúp chăng?<enter>"
+			..DescLink_JiuGui.."<#>: Một giấc mộng dài, đời người có bao lâu, Để ta say đi....……<enter>"
+			..name.."<#>: Ngươi muốn say, cũng không phải là bây giờ. Thác Bạt Tướng quân đang cần ngươi.<enter>Ngươi nói gì?!……Quả là Thác Bạt Tướng quân, có đúng là Tướng quân nhờ ngươi tới không? Đã 10 năm rồi, ta ẩn náu nơi này không bạn bè thân thích! Có lúc ta nghĩ rằng quê hương đã từ bỏ ta, hóa ra mọi người vẫn còn nhớ đến ta. Ngươi có gì cần ta giúp chăng?<enter>"
 			..name.."<#>: Bây giờ ta muốn biết quy luật ra vào của Thi Nghi Sinh, ngoài ra ngươi làm cho ta một số thông hành lệnh bài.<enter>Những thứ này ta đã chuẩn bị từ lâu, hãy đi bắt tên cẩu gian tế Thi Nghi Sinh đi.<enter>",
 			1,"Kết thúc đối thoại/branch_zuihan1")	
 		else

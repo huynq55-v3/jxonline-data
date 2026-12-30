@@ -45,7 +45,7 @@ end
 function want_atone()
 	local PK_value = GetPK();
 	local my_money = GetCash();
-	Say("Ngay ngươi đã nhuốm máu, phải ngồi đại lao để sám hối tội lỗi, tu tâm dưỡng tánh. <enter>.<enter>Tội trạng như sau <enter>  Cai phạm <color=red> "..GetName().." <color> hiện điểm PK là <color=red>"..PK_value.."<color>, định hối lộ quan sai <color=red>"..my_money.."<color> lượng. Cộng gộp 2 tội, nhốt vào đại lao <color=red>"..PK_value.."<color> ngày.", 2, "Vào đại lao /go_atone", "Hay là ta chạy trốn thôi /no")
+	Say("Ngay ngươi đã nhuốm máu, phải ngồi đại lao để sám hối tội lỗi, tu tâm dưỡng tánh. <enter>….<enter>Tội trạng như sau <enter>  Cai phạm <color=red> "..GetName().." <color> hiện điểm PK là <color=red>"..PK_value.."<color>, định hối lộ quan sai <color=red>"..my_money.."<color> lượng. Cộng gộp 2 tội, nhốt vào đại lao <color=red>"..PK_value.."<color> ngày.", 2, "Vào đại lao /go_atone", "Hay là ta chạy trốn thôi /no")
 end;
 
 function go_atone()

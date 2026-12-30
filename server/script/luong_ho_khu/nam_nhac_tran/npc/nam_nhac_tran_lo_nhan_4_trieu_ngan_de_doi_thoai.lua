@@ -9,7 +9,7 @@ function main(sel)
 		 	Talk(1,"","Nghe nói có một vị sư thái không biết từ miếu nào đến, pháp lực vô biên ngươi đi hỏi thử xem sao.")
 		 	SetTask(1256, 2);
 		 else
-			 Talk(1,"","Huhuhu,huhumẹ ơi, mẹ mất rồi, trong trấn bây giờ càng ngày càng nhiều người chết nhưng không biết nguyên do. Ông trời ơi! Trả mẹ lại cho ta đi, trả mẹ cho ta.")	 	
+			 Talk(1,"","Huhuhu,huhu…mẹ ơi, mẹ mất rồi, trong trấn bây giờ càng ngày càng nhiều người chết nhưng không biết nguyên do. Ông trời ơi! Trả mẹ lại cho ta đi, trả mẹ cho ta.")	 	
 		 end
 		 return
 	elseif ( GetTask(1256) == 2 ) then

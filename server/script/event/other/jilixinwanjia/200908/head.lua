@@ -34,7 +34,7 @@ function tbJILIWanJia0908:IsPlayerEligible()
 	end
 	
 	if GetExtPoint(5) ~= 1 then
-		return nil, "Chỉ có những tài khoản được đăng ký trong thời gian 21/08/2009  24h 20/09/2009 mới có thể tham gia và nhận thưởng"
+		return nil, "Chỉ có những tài khoản được đăng ký trong thời gian 21/08/2009 – 24h 20/09/2009 mới có thể tham gia và nhận thưởng"
 	end
 	return 1
 end

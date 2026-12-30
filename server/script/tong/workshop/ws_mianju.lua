@@ -112,7 +112,7 @@ function Mask_Tong(nTongID, nWorkshopID)
 	end
 	local nFigure = TONGM_GetFigure(nTongID, GetName())
 	if (nFigure ~= TONG_MASTER and nFigure ~= TONG_ELDER)then
-		Say("Tổng quản Dị dung phường: Bang qui chỉ cho phép bang chủ và trưởng lão để ta chế tác loại mặt nạ này, ngươi thì không thể", 1, 
+		Say("Tổng quản Dị dung phường: Bang qui chỉ cho phép bang chủ và trưởng lão để ta chế tác loại mặt nạ này, ngươi thì không thể…", 1, 
 			"Thật là tiếc quá/cancel")
 		return
 	end

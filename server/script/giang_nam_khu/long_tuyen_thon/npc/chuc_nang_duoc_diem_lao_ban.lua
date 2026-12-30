@@ -16,7 +16,7 @@ function L10_buy()
 end;
 
 function L10_buy_sele()
-	Say("Nhưng mà nếu ngươi có thể trả thêm ta chút đỉnh thìheyhey, 1000 lượng thôi!",2,"Mua/L10_buy_yes","Sao giống cướp quá vậy!/L10_buy_no")
+	Say("Nhưng mà nếu ngươi có thể trả thêm ta chút đỉnh thì……heyhey, 1000 lượng thôi!",2,"Mua/L10_buy_yes","Sao giống cướp quá vậy!/L10_buy_no")
 end;
 
 function L10_buy_yes()

@@ -4,5 +4,5 @@ Include("\\script\\global\\map_helper.lua")
 npc_name = "<#> Vệ binh Thành môn"
 
 function default_talk()
-	Talk(1,"",npc_name.."<#>: Tối qua uống nhiều rượu quá đến giờ vẫn còn nhức đầu")
+	Talk(1,"",npc_name.."<#>: Tối qua uống nhiều rượu quá đến giờ vẫn còn nhức đầu……")
 end;

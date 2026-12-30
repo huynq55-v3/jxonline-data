@@ -206,8 +206,8 @@ function GameOver()
 		cd_writelog(date("%m-%d,%H:%M;")..campname.."Thủ thành thành công, số người=="..GetMSPlayerCount(MISSIONID, 0))
 	else
 		--失败
-		AddGlobalNews("Trải qua cuộc chiến kịch liệt, dù đã cố gắng nhưng cuối cùng bạn bên bạn chống không lại địch, thủ thành thất bại")
-		Msg2MSAll( MISSIONID, "Trải qua cuộc chiến kịch liệt, dù đã cố gắng nhưng cuối cùng bạn bên bạn chống không lại địch, thủ thành thất bại" )
+		AddGlobalNews("Trải qua cuộc chiến kịch liệt, dù đã cố gắng nhưng cuối cùng bạn bên bạn chống không lại địch, thủ thành thất bại……")
+		Msg2MSAll( MISSIONID, "Trải qua cuộc chiến kịch liệt, dù đã cố gắng nhưng cuối cùng bạn bên bạn chống không lại địch, thủ thành thất bại……" )
 		cd_writelog(date("%m-%d,%H:%M;")..campname.."Thủ thành thất bại, số người=="..GetMSPlayerCount(MISSIONID, 0).."; số lượng npc còn lại, "..tbSOLDIER_NAME[1]..":"..GetMissionV(MS_MAXCOUNTNPC_1)..";"..tbSOLDIER_NAME[2]..":"..GetMissionV(MS_MAXCOUNTNPC_1+1)..";"..tbSOLDIER_NAME[3]..":"..GetMissionV(MS_MAXCOUNTNPC_1+2)..";"..tbSOLDIER_NAME[4]..":"..GetMissionV(MS_MAXCOUNTNPC_1+3)..";"..tbSOLDIER_NAME[5]..":"..GetMissionV(MS_MAXCOUNTNPC_1+4)..";")
 	end
 	--cd_WinLadder(isWin) --排行

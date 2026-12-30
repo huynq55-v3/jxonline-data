@@ -31,7 +31,7 @@ function AddItemByTable(szTitle, tbListItem, nPage)
 	nPage = nPage or 1;
 
 	if (nPage > 1) then
-		tinsert(tbOption, {"Trở về trang trước", AddItemByTable, {szTitle, tbListItem, (nPage-1)}})
+		tinsert(tbOption, {"Trở về trang trước…", AddItemByTable, {szTitle, tbListItem, (nPage-1)}})
 	end
 	if (getn(tbListItem) <= nMaxOption*nPage) then
 		for i = (nMaxOption*(nPage-1)+1), getn(tbListItem) do
@@ -41,7 +41,7 @@ function AddItemByTable(szTitle, tbListItem, nPage)
 		for i = (nMaxOption*(nPage-1)+1), (nMaxOption*nPage) do
 			tinsert(tbOption, {format("%s", tbListItem[i]["szName"]), AddItemByTableCheckRoom, {tbListItem[i]}})
 		end
-		tinsert(tbOption, {"Đi đến trang kế", AddItemByTable, {szTitle, tbListItem, (nPage+1)}})
+		tinsert(tbOption, {"Đi đến trang kế…", AddItemByTable, {szTitle, tbListItem, (nPage+1)}})
 	end
 		tinsert(tbOption, {"Kết thúc đối thoại."})
 	CreateNewSayEx(szTitle, tbOption)

@@ -57,7 +57,7 @@ function GameOver()
 				PlayerIndex = nTopPlayerIdx;
 				AddOwnExp(CITYWAR_TOP10_EXP);
 				local szLog = format("%d điểm kinh nghiệm", CITYWAR_TOP10_EXP);
-				szLog = format("Bạn nhận được phần thưởng Công thành chiến  %s", szLog);
+				szLog = format("Bạn nhận được phần thưởng Công thành chiến —— %s", szLog);
 				Msg2Player(szLog);
 				WriteLog(format("[citywar_award]\t%s\tName:%s\tAccount:%s\t%s",
 							GetLocalDate("%Y-%m-%d_%H:%M"),
@@ -95,7 +95,7 @@ function citywar_awardplayer()
 	for i = 1, 10 do
 	AddItem(6,1,2815,1,1,0);
 	end
-	local szLog = format("Bạn nhận được phần thưởng Công thành chiến  %s","Công thành lễ bao")
+	local szLog = format("Bạn nhận được phần thưởng Công thành chiến —— %s","Công thành lễ bao")
 	Msg2Player(szLog);
 	WriteLog(format("[citywar_award]\t%s\tName:%s\tAccount:%s\t%s",
 							GetLocalDate("%Y-%m-%d_%H:%M"),

@@ -744,7 +744,7 @@
 10743	Tri âm thiếu! Huyền đoạn này biết mấy ai nghe?
 10744	Ta vừa mới trình tấu với Hoàng thượng cáo lão về quê. Ta dự định sẽ xây một khu hoa viên ở Lâm An để tận hưởng những ngày thanh nhàn cuối đời. 
 10745	Lại thêm một năm nữa! Ta phải học thuộc quyển kinh thư này! Tiểu Xuyên ca ca cũng đã học được một năm rồi! Nghe nói anh ấy thường hay bị thầy phạt. Có thật là ông thầy đó rất dữ không?
-10746	Tiểu Xuyên Tiểu Xuyên...thằng nhỏ này lại chạy đâu nữa rồi. Mắt ta thì lại bị mù không nhìn thấy gì cả 
+10746	Tiểu Xuyên… Tiểu Xuyên...thằng nhỏ này lại chạy đâu nữa rồi. Mắt ta thì lại bị mù không nhìn thấy gì cả 
 10747	Tại hạ vân du tứ phương đã thăm qua biết bao cổ tự danh sắc. Linh ẩn tự hơn hẳn những nơi khác. Quả nhiên đúng là nơi để tiên sơn ngự lãm.  
 10748	Linh ẩn Tự bốn bề đều là vách núi, rừng cây rậm rạp, khe suối róc rách nghe quên hết u sầu. Thật đúng là tuyệt lâm tiên cảnh. 
 10749	Bồ Tát ở Linh sơn tự này rất linh hiển! Năm rồi con trai ta bị một chứng bệnh lạ, dùng thuốc gì cũng không hết sau đó ta đến quý tự để cầu Bồ tát. Thật không ngờ con ta lại hết bệnh mau chóng. Lần này ta đến đây để tạ ơn Bồ Tát. 
@@ -869,18 +869,18 @@
 10868	Bạn đã thử hồi lâu nhưng cánh cửa vẫn không mở! Chỉ nghe được tiếng con gái kêu la!
 10869	Ha! Ha! Không ngờ rằng thế gian này lại còn một người như ngươi. Mạc mỗ chết cũng không oán. 
 10870	Võ công của ngươi vốn có thể dùng vào chính đạo. Sao lại lạc lối!?
-10871	Ta có cách sống của ta. Không cần ngươi phải quan tâm. Đã thua là xem như hết. Lẽ nào đi con đường chính đạo thì không có gì phải hổ thẹn ư? Hãy nhìn những người được xem là đại hiệp kìa! Hy vọng là ngươi. 
+10871	Ta có cách sống của ta. Không cần ngươi phải quan tâm. Đã thua là xem như hết. Lẽ nào đi con đường chính đạo thì không có gì phải hổ thẹn ư? Hãy nhìn những người được xem là đại hiệp kìa! Hy vọng là ngươi…. 
 10872	Mạc Không Nguyệt! Mạc Không Nguyệt!
 10873	Cút mau! Đừng để ta gặp lại thấy ngươi đó! 
 10874	Vị công công này! Ta muốn vào gặp Hoàng thượng. Có một vật quan trọng muốn giao cho Hoàng thượng. 
 10875	 Hoàng thượng hiện đang nghỉ ngơi. Cứ giao vật đó cho ta. Ta sẽ chuyển đến cho Hoàng thượng
-10876	àchuyện này 
+10876	à…chuyện này… 
 10877	Sao hả? Không tin tưởng ta à? Cũng không chịu hỏi trước xem Tào công công ta là người như thế nào. Hoàng thượng từ nhỏ đến lớn đều do ta săn sóc. Lẽ nào ta lại đi gạt ngươi sao? 
 10878	Vậy cũng được!
 10879	Ngươi là ai? Ai cho ngươi đi vào đây?
 10880	Vị công công này! Ta muốn vào gặp Hoàng thượng. Có một vật quan trọng muốn giao cho Hoàng thượng. 
 10881	 Hoàng thượng hiện đang nghỉ ngơi. Cứ giao vật đó cho ta. Ta sẽ chuyển đến cho Hoàng thượng
-10882	àchuyện này 
+10882	à…chuyện này… 
 10883	Sao hả? Không tin tưởng ta à? Cũng không chịu hỏi trước xem Tào công công ta là người như thế nào. Hoàng thượng từ nhỏ đến lớn đều do ta săn sóc. Lẽ nào ta lại đi gạt ngươi sao? 
 10884	Vậy cũng được!
 10885	Xin hãy tha mạng!
@@ -958,7 +958,7 @@
 10957	Dương Xuân Linh Chi? Loại linh chi này hiện nay rất ít thấy. Nhưng mà ở đây ta vẫn còn một ít. Ngươi giúp cho ta một chuyện này thì ta sẽ tặng hết số Linh Chi đó cho ngươi 
 10958	Dương Xuân Linh Chi? Loại linh chi này hiện nay rất ít thấy. Nhưng mà ở đây ta vẫn còn một ít. Chỉ cần có 500 lạng bạc
 10959	Ta trước đây vốn là một thương nhân, kết giao rất nhiều bằng hữu. Sau đó xảy ra đại loạn, đến đâu cũng thấy chiến tranh. Nên ta đành an định nơi này vậy
-10960	Nhưng mà.Nhưng mà ta vẫn là người thất bại! Có một đứa trẻ thôi mà cũng không thể lấy lòng được nó 
+10960	Nhưng mà….Nhưng mà ta vẫn là người thất bại! Có một đứa trẻ thôi mà cũng không thể lấy lòng được nó 
 10961	Vậy thì tốt quá! Ta sẽ ở đây đợi tin vui của ngươi nhé!
 10962	Vậy thì tốt quá! Ta thật cảm rất cảm ơn ngươi!ở đây có chút lòng thành! Mong người nhận cho
 10963	Thứ Linh Chi này thật là quý 
@@ -983,7 +983,7 @@
 10982	Hạng tiểu tốt như ngươi thử xem có thể làm được cái gì. Chìa khóa đang ở đây, nếu như ngươi có thể tiếp được ta 3 chiêu, thì sẽ giao cho ngươi
 10983	Ngươi đã có được chìa khóa rồi. Còn muốn hỏi ta gì nữa?
 10984	Ngu ngốc! Nếu ngươi thắng được đám thủ hạ của ta thì mới có tư cách đấu với ta
-10985	NgươiNgươi thật sự đã giết thiếu chủ?
+10985	Ngươi…Ngươi thật sự đã giết thiếu chủ?
 10986	Đừng có lảm nhảm nữa! Chưa thấy bộ dạng này bao giờ sao?
 10987	Ngươi đã có được chìa khóa rồi. Còn muốn hỏi ta gì nữa?
 10988	Giúp cho kẻ ác, sẽ bị thiên hạ nguyền rủa!
@@ -995,7 +995,7 @@
 10994	Hạng tiểu tốt như ngươi thử xem có thể làm được cái gì. Chìa khóa đang ở đây, nếu như ngươi có thể tiếp được ta 3 chiêu, thì sẽ giao cho ngươi
 10995	Ngươi đã có được chìa khóa rồi. Còn muốn hỏi ta gì nữa?
 10996	Hừm! Ngươi chưa có tư cách để đấu với ta! Để ta cho bọn đệ tử Sơn Ưng đùa với ngươi một chút
-10997	NgươiNgươi thật sự đã giết thiếu chủ?
+10997	Ngươi…Ngươi thật sự đã giết thiếu chủ?
 10998	Đừng có lảm nhảm nữa! Chưa thấy bộ dạng này bao giờ sao?
 10999	Đi Lâm An
 11000	Đi Long Tuyền thôn
@@ -1051,14 +1051,14 @@
 11050	Cháo Lạp Bát chỉ có công hiệu trên Đào Hoa đảo! Nếu uống rồi mà rời khỏi đây sẽ mất tác dụng
 11051	Hừ! Cái tên thối tha đó. Ta đường đường là "Kim Quốc Vương tử", vậy mà bị hắn hại cho đến như vầy. 
 11052	Công phu ngươi đã học được rồi! Hãy mau đi hành sự!
-11053	Hừ! Cái tên thối tha đó 
+11053	Hừ! Cái tên thối tha đó… 
 11054	Được rồi! Cứ làm theo nhữong gì ta đã dặn dò! Có tin tốt thì hãy mau trở về báo cáo với ta 
 11055	Để ta dạy thêm cho ngươi vài chiêu phòng thân nhé!
 11056	Cứ ở đây luyện tập, bảo đảm ngươi sẽ tiến bộ rất nhanh!
 11057	Cái gì 'quốc hận',cái gì 'gia cừu', hàng trăm năm sau vẫn chỉ là mộng ảo!
 11058	Hay lắm! Ngươi hãy chuyên tâm luyện công, nhất định sẽ thâm hậu! 
 11059	Ta không dám trái lệnh sư phụ! Nhưng...giờ phải làm sao đây?
-11060	Sư huynh 
+11060	Sư huynh… 
 11061	Ta không dám trái lệnh sư phụ! Nhưng...giờ phải làm sao đây?
 11062	Cứ như vậy đi, hãy về nghỉ ngơi trước, ta sẽ có cách!
 11063	Cứ như vậy đi, hãy về nghỉ ngơi trước, ta sẽ có cách!
@@ -1265,17 +1265,17 @@
 11264	Khách quan chưa đủ tiền! Khi nào có đủ tiền hãy quay lại. 
 11265	Giang hồ lưỡng hại, thập niên cửu tai! Mỗi năm cứ đến mùa mưa, Động Đình hồ lại dâng nước, Ba Lăng huyện biến thành đê giữa biển nước, mỗi năm không biết có bao nhiêu người chết!
 11266	Con trai lão đi đánh cá 3 ngày không thấy về. Lão già rồi, không thể đi tìm được. Cháu có thể giúp lão ra hồ tìm nó được không?
-11267	Đây chẳng phải là ngọc bội của con lão? Lẽ nàolẽ nào huhuhu..., con của lão chết thảm quá, thử hỏi một bà già như lão sẽ sống sao đây
-11268	Cảm ơn cháu đã giúp lão tìm được miếng ngọc bội này, nhìn nó ta có cảm giác con trai ta đang ở bên cạnh! Bức thư pháp này là của gia truyền, lão thì một chữ cũng không biết, thôi thì tặng cháu vậy. Huhuhu
-11269	Bến đò ở phía Đông thị trấn, các ngư dân thường cập thuyền ở đó, nếu chấu thấy nó thì nói với nó ta ở nhà rất mong nó về! Khụ.khụ
+11267	Đây chẳng phải là ngọc bội của con lão? Lẽ nào…lẽ nào… huhuhu..., con của lão chết thảm quá, thử hỏi một bà già như lão sẽ sống sao đây……
+11268	Cảm ơn cháu đã giúp lão tìm được miếng ngọc bội này, nhìn nó ta có cảm giác con trai ta đang ở bên cạnh! Bức thư pháp này là của gia truyền, lão thì một chữ cũng không biết, thôi thì tặng cháu vậy. Huhuhu……
+11269	Bến đò ở phía Đông thị trấn, các ngư dân thường cập thuyền ở đó, nếu chấu thấy nó thì nói với nó ta ở nhà rất mong nó về! Khụ….khụ…
 11270	Các ngư dân thật là khổ! Ta có hai đứa con đi đánh cá trên hồ đều bị sóng lớn dìm chết. 
 11271	Đến người đánh cá cũng không có cá mà ăn, không đánh cá thì ngay cả đến cơm ăn cũng không có!
-11272	Cháu thấy đấy! Ta đã già cả rồi, quên nói cho chấu biết con ta hình dáng thế nào,khụ khụtrên cổ nó có đeo một miếng ngọc bội, rất dễ nhận ra. 
+11272	Cháu thấy đấy! Ta đã già cả rồi, quên nói cho chấu biết con ta hình dáng thế nào,khụ khụ……trên cổ nó có đeo một miếng ngọc bội, rất dễ nhận ra. 
 11273	Thật là làm phiền cháu quá. 
 11274	Ta tên là Thuận Thủy, vì cha mẹ ta hy vọng cuộc đời của ta sẽ luôn thuận buồm xuôi gió, không gặp bất cứ tai ương nào. 
 11275	Hu!!hu! Bố cháu hôm qua đi đánh cá gặp phải mưa lớn, bây giờ lâm bệnh rồi, bây giờ còn lên cơn sốt nữa. Bố không khỏi bệnh, không thể đi đánh cá, chúng cháu biết ăn cái gì? Cô/chú có thể giúp cháu đến cầu cứu Ngô thần y không? Ông ấy là một người tốt, chắc chắn sẽ giúp!
 11276	ồ! Đây là thuốc Tỳ Bà hoàn ư?Như vậy bệnh tình của bố cháu nhất định sẽ khỏi. Cô/chú thật là một người tốt, Cô/chú hãy nhận lấy đôi giày này, của mẹ cháu làm đấy. 
-11277	Cô/chú vẫn chưa tìm được thuốc Tỳ Bà hoàn ư?Bệnh tình của bố cháu biết tính sao bây giờ, huhuhu
+11277	Cô/chú vẫn chưa tìm được thuốc Tỳ Bà hoàn ư?Bệnh tình của bố cháu biết tính sao bây giờ, huhuhu……
 11278	Bố cháu là ngư dân trên Động Đình hồ,mỗi ngày đều phải ra hồ đánh cá, nếu hôm nào gặp sóng to gió lớn, có khi đến mấy ngày liền không thể về nhà. 
 11279	Cháu rất lo cho bố, nếu cháu là con trai thì tốt quá, lúc đó cháu sẽ giúp bố đánh cá. 
 11280	Cháu nhớ lúc trước có nghe đại phu nói uống thuốc Tỳ Bà hoàn sẽ hết sốt, nhưng nhà chúng cháu nghèo quá không thể mua được. 
@@ -1339,7 +1339,7 @@
 11338	Không dám! Làm việc cho minh chủ cũng như cống hiến cho thiên hạ, đây cũng là việc mà ta nên làm. 
 11339	Người phát ngôn?Hình như có sai sót... Sửa chữa trạng thái chưa làm nhiệm vụ 
 11340	Rất tốt! Hy vọng ngươi thượng lộ bình an! ở đây có 10000 lượng bạc làm lộ phí! Hãy nhận lấy. 
-11341	Quả nhiên như ta dự liệu, các môn phái không đồng lòng như thế này thì làm sao có thể cùng chống quân Kim? Ôi 
+11341	Quả nhiên như ta dự liệu, các môn phái không đồng lòng như thế này thì làm sao có thể cùng chống quân Kim? …Ôi… 
 11342	Dù gì đi nữa, cũng xin đa tạ tin tức của ngươi!
 11343	Ngươi hiện giờ vẫn chưa bắt đầu tiến hành, xin hãy tiến hành nhanh lên!
 11344	Ngươiđến gặp minh chủ phải không?Ngài ở trong đại đình! 
@@ -1697,7 +1697,7 @@
 11696	Cũng chỉ còn cách này thôi!
 11697	Thật vất vả cho ngươiđã nói cho tại hạ biết kế hoạch xâm chiếm của phái Côn Lôn! Đây có một quyển mật tịch của Thiên Vương bang! Xin hãy nhận lấy!
 11698	Ta nhất định sẽ chuyên cần rèn luyện võ nghệ! Cùng với Dương Hữu Sứ bảo vệ giang sơn Tống triều!
-11699	Thật xui xẻo! Hôm qua ta đi ngang qua <color=Red>Yến Tử động<color>, đã làm rơi mất <color=Red>Thiên Vương lệnh<color>. Đó là tín vật của bổn bang. Nếu không tìm lại được.Hầy!..
+11699	Thật xui xẻo! Hôm qua ta đi ngang qua <color=Red>Yến Tử động<color>, đã làm rơi mất <color=Red>Thiên Vương lệnh<color>. Đó là tín vật của bổn bang. Nếu không tìm lại được….Hầy!..
 11700	<color=Red>Thiên Vương lệnh<color> mất ở <color=Red>Yến Tử động<color>. Nếu ngươi tìm lại được, ta sẽ phong ngươi là Chưởng Đà Đầu Lĩnh.
 11701	Hảo huynh đệ! Ngươi đã giúp ta một việc lớn rồi!
 11702	Chúng ta bắc kháng Kim binh, Nam phòng Triệu Tống, hai bên đều tác chiến thật không dễ dàng gì 
@@ -1819,10 +1819,10 @@
 11818	Đi Côn Lôn phái
 11819	Sa mạc thật sự rất nguy hiểm! Xin hãy quay về rèn luyện thêm!
 11820	Tại hạ không có ý làm tổn thương 2 vị, từ giờ về sau đừng làm những chuyện dại dột như thế nữa.
-11821	Ngư Tố Chân:
+11821	Ngư Tố Chân:……
 11822	Dạ! Dạ! Đại hiệp an tâm, chúng ta sẽ không dám nữa!
 11823	Tại hạ không có ý làm tổn thương 2 vị, từ giờ về sau đừng làm những chuyện dại dột như thế nữa.
-11824	Ngư Tố Chân:
+11824	Ngư Tố Chân:……
 11825	Dạ! Dạ! Đại hiệp an tâm, chúng ta sẽ không dám nữa!
 11826	Lão phu đã ở bổn môn mấy mươi năm, chứng kiến bao nhiêu sự thay đổi, biết rõ điều nên nói sẽ nói, điều gì không nói được thì đừng bao giờ truy tìm căn cội
 11827	Hiếm khi gặp được những đồng môn đã thành nghệ quay lại nơi đây. Nhìn các ngươi nhập môn, rồi lại thấy các ngươi thành nghệ hành tẩu giang hồ, không thể không cảm thấy thời gian trôi nhanh như tên
@@ -1891,7 +1891,7 @@
 11890	Đây chính là khăn lụa Mộ Tuyết luôn mang bên mình! Người bạn bè,đa tạ!
 11891	Hà cô nương nói rằng ngươi nhìn thấy khăn lụa này tự nhiên sẽ hiểu rõ!
 11892	Ngươi không đang đùa với ta chứ? Vật gìđâu?
-11893	Mộ Tuyết có nói qua với ngươi những gì không? Đại loại như bao giờ thì ta có thể gặp nàng 
+11893	Mộ Tuyết có nói qua với ngươi những gì không? Đại loại như bao giờ thì ta có thể gặp nàng… 
 11894	Không có việc gì thì đứng có đến quấy rầy ta!
 11895	Hmm...! Cái lão già Dương Hồ mà xứng đáng được Mộ Tuyết giúp đỡ như thế sao. Nhưng mà Mộ Tuyết cũng đã đưa khăn lụa cho ta, lại nhờ ta giúp hắn, tất nhiên sẽ phải có nguyên nhân!
 11896	Thôi được người bạn bè hãy nghe đây, ta sẽ nói cho ngươi nghe kế hoạch lần này của Côn Lôn
@@ -1903,7 +1903,7 @@
 11902	Phi Ca nhớ không phải là tiểu Chân, mà là Cuồng Phong Sậu Điện đang nằm trong tay của Tiểu Chân này!
 11903	Uhmm! Thôi không đùa nữa! Hãy đưa nó cho ta. 
 11904	Ca hãy đưa Ngũ Lôi Chính Pháp cho Tiểu Chân đọc trước đi!
-11905	He he! Ca..Có người ở gần đây. 
+11905	He he! Ca…..Có người ở gần đây. 
 11906	Là ai? Ra mau!
 11907	Tại hạ vừa lúc đi qua đây, nghe được 2 vị đang thảo luận nào là Lôi, nào là điện, vậy đó thật ra là gì vậy?
 11908	Ngươi nghe được lôi, điện gì?
@@ -1936,7 +1936,7 @@
 11935	Chưa thấy gì cả! 
 11936	Hiện tại Côn Lôn phái vẫn tồn tại những tên nhỏ nhặt soi mói như thế, ngươicần gì phải kết nhóm với đám người đó!
 11937	Vãn bối nghe nói bọn họ hình như đang trao đổi Cuồng Phong Sậu Điện và Ngũ Lôi Chánh Pháp gì đó
-11938	Bi kịch năm xưa giờ đã lặp lại! Lão phu cũng vì năm xưa tuần tự truyền hết tuyệt chiêu cho 3 đồ đệ, gây cho chúng nghi kỵ lẫn nhau, nên họp sức lại phế ta. Bây giờ ầy!
+11938	Bi kịch năm xưa giờ đã lặp lại! Lão phu cũng vì năm xưa tuần tự truyền hết tuyệt chiêu cho 3 đồ đệ, gây cho chúng nghi kỵ lẫn nhau, nên họp sức lại phế ta. Bây giờ …ầy!
 11939	Loại đồ đệ vô sỉ như thế, không nên để tâm đến làm gì. Cứ để bọn chúng tự sinh tự tàn.
 11940	Bất luận thế nào, lão phu cũng là một thành viên của Côn Lôn. Nhưng lão phu không tiện ra tay, có thể nhờ tiểu hiệp đây giúp chuyện này không? Lão phu cảm kích vô cùng, Côn Lôn cũng sẽ tốt hơn trong vài năm tới!
 11941	Được thôi!
@@ -1978,7 +1978,7 @@
 11977	Phi Ca nhớ không phải là tiểu Chân, mà là Cuồng Phong Sậu Điện đang nằm trong tay của Tiểu Chân này!
 11978	Uhmm! Thôi không đùa nữa! Hãy đưa nó cho ta. 
 11979	Ca hãy đưa Ngũ Lôi Chính Pháp cho Tiểu Chân đọc trước đi!
-11980	He he! Ca..Có người ở gần đây. 
+11980	He he! Ca…..Có người ở gần đây. 
 11981	Là ai? Ra mau!
 11982	Tại hạ vừa lúc đi qua đây, nghe được 2 vị đang thảo luận nào là Lôi, nào là điện, vậy đó thật ra là gì vậy?
 11983	Ngươi nghe được lôi, điện gì?
@@ -2034,19 +2034,19 @@
 12033	Hộ pháp! Đây có phải là Huyết Hồn Thần Kiếm
 12034	Hảo kiếm! Thật là hảo kiếm! Ha! Ha! Ha! Bổn tọa đã không nhìn lầm người, ngươi đúng là có tài! Được! Bổn tọa sẽ thăng ngươi thành đại đệ tử cấp 40!
 12035	Núi Côn Lôn về phía bắc có đỉnh Kiến Tính phong, truyền thuyết trên đỉnh cất giấu 1 thanh tuyệt thế hảo kiếm Huyết Hồn Thần Kiếm, rất nhiều người vì muốn đạt được thanh kiếm này mà đã bỏ mạng hoàng tuyền, ngươicó gan đi đoạt lấy thanh bảo kiếm này không?
-12036	Côn Lôn phái chúng ta rất đoàn kết thương yêu nhau. Đặc biệt là ta và chưởng môn Tuyền Cơ Tử, Ngọc Hoành Tử
+12036	Côn Lôn phái chúng ta rất đoàn kết thương yêu nhau. Đặc biệt là ta và chưởng môn Tuyền Cơ Tử, Ngọc Hoành Tử…
 12037	Chỉ cần lấy được Huyết Hồn Thần Kiếm, ta sẽ thăng cấp ngươi thành đệ tử cấp 40!
 12038	Đa tạ Hộ pháp! 
 12039	Phụ nữ ở Long Môn Trấn chúng ta đều rấtđanh đá chua ngoa, còn phụ nữ Trung Nguyên thì thật dịu dàng lại xinh đẹp, ai cưới được quả là có phúc phận
 12040	Chị của ta chính là vợ của ông chủ quán trọ Long Môn Trấn. Chị ấy rất lợi hại, không ai dám đụng đến một sợi tóc của chị ấy
 12041	Rốt cuộc ngươi đã bảo ta nói ra ý nghĩa gì khiến cho Triệu My Nhi đau khổ tuyệt vọng!? Thật là đáng thương!
 12042	Trăng sớm chẳng thể sáng, nỗi buồn đau tim gan! Ai nói mùa xuân đẹp, chỉ thấy hoa rụng tàn. Ôi! Lưu lạc như thế này thì còn mặt mũi nào gặp mọi người!
-12043	Cái gì? Bố thí cho ta à? Đi đita đâu có xin tiền! Đừng có nghĩ ta là ăn mày.
+12043	Cái gì? Bố thí cho ta à? Đi đi…ta đâu có xin tiền! Đừng có nghĩ ta là ăn mày.
 12044	Hãy nói với cô ấy là Tiêu Dịch ảnh đã chết rồi. Còn nữa, không được nói là ta nói!
 12045	Không biết ngươi nói gì nữa! Nhưng ta cũng sẽ đi một chuyến!
 12046	Thật là thỉnh cầu kỳ lạ! Huynh không nói rõ thì ta không giúp đâu.
-12047	Vậy. ta tìm người khác giúp vậy!
-12048	:một lời khó nói hết! Đây có chú thành ý! Xin nhận lấy!
+12047	Vậy…. ta tìm người khác giúp vậy!
+12048	:…một lời khó nói hết! Đây có chú thành ý! Xin nhận lấy!
 12049	Để tránh cuộc loạn chiến này, tại hạ từ Trung Nguyên đến đây! Nhưng không biết bây giờ nên đi về hướng nào!
 12050	Ngươi có thể tìm một công việc, sau đó từ từ nghĩ đến chuyện này!
 12051	Bà chủ ở Lữ quán đã đồng ý cho ngươi đến giúp việc ở đó!
@@ -2082,7 +2082,7 @@
 12081	 (Rốt cuộc là thế nào?) 
 12082	 Là ai nói với ngươi?
 12083	Ta ngày tháng ở đây chờ mong, cuối cùng thì đợi đến khi nào đây?
-12084	Ta ta không thể nói được! Cáo từ!
+12084	Ta …ta không thể nói được! Cáo từ!
 12085	Có một con ruồi nó cứ kêu o o sau lưng ta, đuổi thế nào cũng không bay!
 12086	Chúng ta làm công ở trên thuyền này thât là cực khổ! Nắng cháy! Gió quật! Bây giờ lại gặp sóng to gió lớn, e rằng sẽ không ai sống sót!
 12087	Bên ngoài loạn lạc, xem ngươi trói gà không chặt! Ra ngoài thôn ta e không giữ được mạng đâu!
@@ -2096,7 +2096,7 @@
 12095	Đi! Tìm cho ta 3 miếng thịt heo rừng, về đây cho ta đãi khách!
 12096	Ô! Động tác cực kỳ nhanh! Này! Cái mũ này ta không cần dùng đến nữa! Tặng cho ngươi đó!
 12097	Làm gì mà cứ đứng thần người ra vậy? Xem bộ dạng của ngươi kìa! Còn chưa chịu đi?!
-12098	à! Ngươi nói cái người tên là Thượng Quan Thu gì đóGọi hắn đến đây! Số trợ thủ của ta vẫn còn thiếu!
+12098	à! Ngươi nói cái người tên là Thượng Quan Thu gì đó…Gọi hắn đến đây! Số trợ thủ của ta vẫn còn thiếu!
 12099	Oa Oa! Khách quan không trọ ở Lữ quán này ư? 100 dặm xung quanh 'Long môn trấn' này không ai hơn được Lữ quán của ta! Không tin thì ngươi sẽ hối hận đó!
 12100	Được rồi! Vậy hãy mau gọi y đến đây giúp ta!
 12101	Binh khí thượng hạng đây! Binh khí tốt nhất ở Long Môn đây!
@@ -2115,7 +2115,7 @@
 12114	Thì ra là thư của lão Vương, đáng tiếc bần đạo đang vướng bận việc riêng, tạm thời không rời khỏi đây được
 12115	Vậy thì phải làm sao đây? Ta đã vỗ ngực chắc chắn trước mặt đại lão gia. 
 12116	Đó là lời hứa của ngươi! Liên quan gì đến bần đạo! 
-12117	Đạo trưởng nỡ lòng nào thấy chết không cứu! Vậy  
+12117	Đạo trưởng nỡ lòng nào thấy chết không cứu! Vậy ……… 
 12118	Ha ha! Ta chỉ đùa với ngươi thôi. Bần đạo đây tuy không đi được, nhưng ngươi có thể đi. Trước hết ngươi hãy đi tìm lấy 3 vật,đó chính là răng ánh điện, nước nhiễm phèn và cánh bạch vân. Các thứ đó là thuốc pha chế, kết hợp với thần dược của bần đạo có thể giải được chứng mất sức.
 12119	Tiểu tử hành tẩu giang hồ, nhiều lúc cũng cảm thấy lao lực, đây chẳng phải là phương pháp để chữa trị sao?
 12120	Đúng vậy! Đến lúc đó bần đạo sẽ truyền cho ngươi hồi thể kỳ thuật này, ngươi lần này xem như vừa cứu người vừa tự cứu, chỉ là 3 loại dược pha chế không dễ có được, phải nhanh chóng tìm kiếm. 
@@ -2179,11 +2179,11 @@
 12178	Tiếc là ta không có con trai ngoan, thằng ấy suốt ngày chỉ biết lầu xanh, thật là đứa phá của!
 12179	Sáng nghiệp thì dễ, giữ được sự nghiệp thật khó!
 12180	ở đâu dù tốt mấy cũng không bằng gia hương chúng ta, tổ tiên chúng ta đã ở Phượng Tường, đời này chúng ta không nghĩ sẽ chuyển đi nơi khác
-12181	ầy 
+12181	ầy… 
 12182	Đai ca! Có chuyện gì mà sầu não dữ vậy?
 12183	Nhìn anh chắc là người nơi khác, anh không thấy cáo thị trước cửa nha môn sao? Mấy ngày này triều đình cử quan mật sứ đến thị sát nơi đây. Vì vậy ăn xin không được ra đường. Quan mật sứ đến với việc chúng ta xin cơm thì có liên quan gì chứ? Mấy ngày nay không làm được gì, cả nhà lấy gì mà sống.
 12184	Nhìn anh chắc là người nơi khác, anh không thấy cáo thị trước cửa nha môn sao? Mấy ngày này triều đình cử quan mật sứ đến thị sát nơi đây. Vì vậy ăn xin không được ra đường. Quan mật sứ đến với việc chúng ta xin cơm thì có liên quan gì chứ? Mấy ngày nay không làm được gì, cả nhà lấy gì mà sống.
-12185	Nhìn anh ta thật đáng thương 
+12185	Nhìn anh ta thật đáng thương… 
 12186	Tiểu ca! đây có ít ngân lượng, huynh cầm đỡ mà dùng!
 12187	Chúng ta bèo nước tương phùng, ngươi lại cho ta nhiều ngân lượng như vậy, thật là một người trượng nghĩa! Thế thì...ta lăn lộn trên giang hồ cũng có không ít kinh nghiệm, ta sẽ truyền lại để ngươi phòng thân
 12188	Xem ra ngươi cũng không giàu có gì, ta chỉ nhận hảo ý của ngươi thôi.
@@ -2345,7 +2345,7 @@
 12344	Được rồi! Hãy nói với huynh ấy: ngày mai đến nhà ta làm khách!
 12345	Sai rồi! Cho huynh ấy thời gian để suy nghĩ!
 12346	Muốn cầm cái gi?
-12347	Không biết con sâu rượu nhà ta chạy đâu nữa rồi, việc nhà còn làm chưa xong 
+12347	Không biết con sâu rượu nhà ta chạy đâu nữa rồi, việc nhà còn làm chưa xong… 
 12348	Làm người được mấy lần say, nên lúc hồ đồ thì cứ hồ đồ!
 12349	Người ta thích thì không thích ta, người ta không thích thì lại thích ta. Thật là phiền phức!
 12350	Ta có thể mượn xem quyển sách của ông chứ?
@@ -2363,13 +2363,13 @@
 12362	Chỉ tiếc là trước giờ cô ta không có biểu hiện gì với ta. Tại sao trên thế gian này có người đau khổ như ta chứ?
 12363	Xuân Hương ra cho huynh một đề thi: 'Y đới thiện khoan chung bất hối', tác giả Liễu Vĩnh của câu thơ trên còn được gọi là gì?
 12364	Thật đáng chết! Ta thật nghĩ không ra!
-12365	Không biết Câu hỏi đơn giản như thế mà không biết?
+12365	Không biết… Câu hỏi đơn giản như thế mà không biết?
 12366	Thật ngại quá! Huynh có thể giúp ta không?
 12367	Xuân Hương cô nương đã chấp nhận tín vật của huynh, còn mời huynh đến nhà làm khách! Chúc mừng chúc mừng!
 12368	Chiếc nhẫn này là thành ý của ta tặng ngươi! Xin nhận cho!
 12369	Cô ta tên là Xuân Hương, ở phía đông trấn, phiền ngươi mang quạt lá sen này tặng cho cô ta.
 12370	Xuân Hương vừa đảm đang vừa hiền lành, lấy được người vợ như thế thì còn gì bằng!
-12371	Đa tìnhThế gian này ai mà chẳng vậy!
+12371	Đa tình…Thế gian này ai mà chẳng vậy!
 12372	Ngươi có thể giúp ta truyền đạt tâm ý đến cô ta không?
 12373	Cô ta tên là Xuân Hương, ở phía đông trấn, phiền ngươi mang quạt lá sen này tặng cho cô ta.
 12374	Tuân lệnh!
@@ -2398,7 +2398,7 @@
 12397	Trong người ta không có mang tiền, đợi ta quay lại nhé!
 12398	Trong người ta không có mang tiền, đợi ta quay lại nhé!
 12399	Cảm ơn đại hiệp! Người thật là tốt!
-12400	Thằng Ngưu Ngưu nhà ta cứ thích làm đại hiệp, bây giờ lại không biết đã chạy đi đâu rồi 
+12400	Thằng Ngưu Ngưu nhà ta cứ thích làm đại hiệp, bây giờ lại không biết đã chạy đi đâu rồi… 
 12401	Đừng lo lắng, ta giúp tẩu tìm nó!
 12402	Khắp nơi ngày càng không yên bình, con ta lại không nghe lời, thật là buồn lòng!
 12403	Ngươi thật là người tốt, vậy thì làm phiền giúp ta nhé!
@@ -2417,12 +2417,12 @@
 12416	Quốc gia chi nạn, thất phu hữu trách. Huynh đệ gia viên đang bị quân kim chà đạp tàn sát, tại hạ làm sao có thể vui được?
 12417	Quan sơn vạn lý, không biết bao nhiêu hận thù. Chỉ tiếc thế nhân ngu muội sai lầm lấy khói hoa để đổi lấy sự phồn vinh
 12418	Tại hạ là Giới Vô Tà ở Cái Bang, hôm nay gặp được anh hùng, mang rượu ra uống mừng!
-12419	Trong thiên hạ anh hùng có mấy người 
+12419	Trong thiên hạ anh hùng có mấy người… 
 12420	Cạn!
 12421	Cạn!
 12422	Huynh đài quả là người có chữ tín
-12423	Tri kỷ tương phùng thiên bôi thiểu. Hôm nay nhất định phải uống cho say 
-12424	Trong thiên hạ anh hùng có mấy người 
+12423	Tri kỷ tương phùng thiên bôi thiểu. Hôm nay nhất định phải uống cho say… 
+12424	Trong thiên hạ anh hùng có mấy người… 
 12425	Các hạ không biết đó thôi, nhiều khi chính thời thế tạo anh hùng!
 12426	Tại sao nói vậy?
 12427	Tại hạ tuy nhập môn không lâu nhưng đã trải qua không ít trận quyết chiến, nhiều người không nên chết cũng đã chết rồi, tại hạ vẫn còn sống đây, bọn họ ai cũng có cha mẹ, vợ và con thơ không lẽ nào lại muốn chết,? Chỉ tại thời thế dồn vào đường cùng không thể không làm vậy
@@ -2464,7 +2464,7 @@
 12463	Ngươi có gặp đứa con nhỏ của ta không? Đứa bé này không biết chạy đâu rồi, không về nhà ăn cơm.
 12464	Chồng ta ở Thành Đô làm sai đầu, rất cực khổ! Ta phải một vài món ngon cho huynh ấy để bồi bổ sức khoẻ.
 12465	Vị đại tỷ này, ở cùng với muội, có phiền không? 
-12466	Không tiện! Vì trên người muội có một mùi kỳ lạ,nên 
+12466	Không tiện! Vì trên người muội có một mùi kỳ lạ,nên… 
 12467	A! Tỷ ngửi được à? Muội dùng Linh Xạ Hương Nan, hương liệu này chỉ ở Tây Vực mới có!
 12468	Thì ra là Linh Xạ Hương Nang! Thảo nào mùi thơm quyến rũ! Muội có thể bán cho ta túi Linh Xạ Hương Nang này được không? Ta đang cần để cứu người!
 12469	Bán thì không bán! Nhưng muội nghe nói tiệm tạp hoá ở trong thành gần đây có một cây trâm bạc đẹp, tỷ lấy cây trâm đó đến đổi với ta
@@ -2496,7 +2496,7 @@
 12495	Ta bán ở đây đều là hàng thêu Tứ Xuyên của danh gia Tôn Uyển. Cô ấy rất nổi tiếng ở phủ Thành Đô này, đường kim mũi chỉ rất khéo, đứng đầu cả phủ, Nhà cô ta ở gần quán trà Phù dung phia đông nam thành. 
 12496	Người ở đâu đến vậy? Hàng thêu Tứ Xuyên này là 'Thục Trung Chi Bảo' của chúng ta, người thử nhìn xem, đường may hoàn chỉnh, đường cắt bóng nhoáng, chặt chẽ êm dịu, đây đúng là thủ công thượng hạng đó, mua một cái về làm kỷ niệm đi!
 12497	Thích bộ 'phù dung lý ngư' không? Có thấy thêu giống y như thật không?
-12498	Trái cây vừa rẻ lại vừa tươi đây! Các loại trái cây vừa mới hái từ Long Tuyền đây! Có nho, đào, lê hãy chọn đi! Hãy xem đi! 
+12498	Trái cây vừa rẻ lại vừa tươi đây! Các loại trái cây vừa mới hái từ Long Tuyền đây! Có nho, đào, lê… hãy chọn đi! Hãy xem đi! 
 12499	Trong cuộc đời ta chưa từng trải qua chiến tranh loạn lạc, vừa sinh ra đã hưởng thái bình, đến nay đã tứ thế đồng đường, ngay cả đứa cháu chắt cũng đã đến tuổi đi học rồi
 12500	Cuộc đời ta chưa từng biết qua sầu muộn.
 12501	Muốn uống trà gì? Một ấm trà Mao Tiêm nhé?
@@ -2512,7 +2512,7 @@
 12511	Ngươi muốn xem bảo bối của ta hả? Vừa nhìn thì biết ngay là người tinh mắt! Nào! Nào! Chọn một thứ đi!
 12512	Vừa nhìn thì biết ngay là người tinh mắt! Nào! Nào! Chọn một thứ đi!
 12513	Xem cái gì mà xem! Đừng tưởng ta không biết, ngươi có ý định lấy bảo bối của ta à?
-12514	Đừng thấy ta ăn mặc rách rưới như thế này...nói cho ngươi biết ta là danh môn chi hậu, nhớ năm đó 
+12514	Đừng thấy ta ăn mặc rách rưới như thế này...nói cho ngươi biết ta là danh môn chi hậu, nhớ năm đó… 
 12515	Thì ra chỉ là một kẻ nghèo mạc
 12516	Hóa ra cũng chỉ là một kẻ lường gạt.
 12517	Đào lý xuân phong nhất bôi tửu, giang hồ dạ vũ thập niên đăng. Các hạ lưu lạc trong giang hồ không thấy mệt sao?
@@ -2778,7 +2778,7 @@
 12777	Muốn gia nhập bổn phái trãi qua thử thách Trà Cầm Thư, sau đó vào Toàn Thiên Phá lấy Bạch Ngọc Như ý. Muội làm được không?
 12778	Muội đã là đệ tử bổn phái, không cần xông vào Toàn Thiên Phá nữa!
 12779	Rảnh rỗi hãy vể thăm tỷ muội ta!
-12780	.Đình tiền tạc dạ nhất chi mai
+12780	….Đình tiền tạc dạ nhất chi mai
 12781	Muội chưa lấy được <color=Red>Bạch Ngọc Như ý<color>!
 12782	Muốn gia nhập bổn phái trãi qua thử thách Trà Cầm Thư, sau đó vào Toàn Thiên Phá lấy Bạch Ngọc Như ý. Muội làm được không?
 12783	Ngươi đã trãi qua thử thách Trà Cầm Thư, tiếp tục đi tìm Sư muội <color=Red>Tạ Vân Lâu<color>, Cô ta đang ở <color=Red>cửa ra Toàn Thiên Phá <color>.
@@ -2849,7 +2849,7 @@
 12848	Tặng được 'Kim Cang Kinh' chưa?
 12849	<color=Red>Yên Ngọc Chỉ hoàn<color> là trấn phái chi bảo lưu lạc bên ngoài. Nghe nói gần đây <color=Red>Thanh Hòa<color> đang ở <color=Red>Trường Giang Nguyên đầu<color>, ngươi phải hết mực cẩn thận!
 12850	Ngã Phật từ bi! Đã nhập môn phái ta, phải nghiêm thủ môn quy, mong ngươi chuyên tâm tu luyện, đừng phụ lòng kỳ vọng của ta!
-12851	Chào sư thái.
+12851	Chào sư thái….
 12852	Các hạ là...?
 12853	Tại hạ nhận nhiệm vụ của Tiêu Bà Bà mang thánh vật Vô Tự Thiên Thư trao trả lại cho Nga Mi.
 12854	Thật hay lắm! Nào ngờ mấy trăm năm sau, thần công của sư tổ năm xưa đã trở về với Nga Mi. Này vị bằng hữu, xin đa tạ ngươi!
@@ -2908,11 +2908,11 @@
 12907	bến thuyền Giang Tân thôn
 12908	Đi Thành Đô 
 12909	Phía trước nguy hiểm! Xin hãy quay về rèn luyện thêm!
-12910	Ta cứ ho mãi không ngớt. Không biết khi nào Hồng Mai mới trở về, tới lúc phải đến Dược điếm hốt thuốc thôiKhặc...khặc
+12910	Ta cứ ho mãi không ngớt. Không biết khi nào Hồng Mai mới trở về, tới lúc phải đến Dược điếm hốt thuốc thôi…Khặc...khặc
 12911	Đa tạ hiệp khách! Một ngày nào đó, ta bảo Hồng Mai làm cho ngươi 1 đôi giày!
-12912	Ngươi có thể đến dược phòng hỏi xem. Từ đây đi về hướng Tây vài bước là tới rồi! khặckhặcHãy nhớ là 10 viên Xuyên Bối hoàn, phiền ngươi giúp ta!
+12912	Ngươi có thể đến dược phòng hỏi xem. Từ đây đi về hướng Tây vài bước là tới rồi! …khặc…khặc…Hãy nhớ là 10 viên Xuyên Bối hoàn, phiền ngươi giúp ta!
 12913	Sức khỏe ta và bà nhà đều không khỏe, khuê nữ vì chăm sóc vợ chồng ta mà vẫn chưa lấy chồng, bậc làm cha mẹ như ta thật không phải với con gái mình!
-12914	Ngươi có thể đến dược phòng hỏi xem. Từ đây đi về hướng Tây vài bước là tới rồi! khặckhặcHãy nhớ là 10 viên Xuyên Bối hoàn, phiền ngươi giúp ta!
+12914	Ngươi có thể đến dược phòng hỏi xem. Từ đây đi về hướng Tây vài bước là tới rồi! …khặc…khặc…Hãy nhớ là 10 viên Xuyên Bối hoàn, phiền ngươi giúp ta!
 12915	Tuy ta không có con trai, nhưng đã có một đứa con gái ngoan hiền hiếu thuận, người ta đều nói bà nhà ta có phúc!
 12916	Đại ca! Thợ rèn hứa tặng ta một cây giàn ná, không biết đã làm xong chưa, hãy hỏi ông ấy dùm ta!
 12917	Đại tỷ, Thợ rèn sẽ tặng ta một cây giàn ná, không biết đã làm xong chưa, hãy hỏi ông ấy dùm ta!
@@ -3007,7 +3007,7 @@
 13006	Tam sư huynh có thể đi <color=Red>Hưởng Thủy động<color>, nghe nói có vài người bạn của huynh ở đó.
 13007	Cha mẹ ta mất sớm, nhờ người cậu nuôi nấng nên người, cậu là người thân thuộc nhất của ta.
 13008	Bỏ đi! Ngươi chẳng phải bản lĩnh gì, nói ra những lời này chỉ thêm phiền phức mà thôi!
-13009	Gần đây dường như ông tâm thần thường bất ổn.
+13009	Gần đây dường như ông tâm thần thường bất ổn….
 13010	Tam sư huynh có thể đi <color=Red>Hưởng Thủy động<color>, nghe nói có vài người bạn của huynh ở đó.
 13011	Cha mẹ ta mất sớm, nhờ người cậu nuôi nấng nên người, cậu là người thân thuộc nhất của ta.
 13012	Tìm ta có việc gấp gì không?
@@ -3017,10 +3017,10 @@
 13016	Nói ra thật lạ! Tối qua ta thấy một người rất giống Tam sư huynh phía sau phòng ám khí. Ta có gọi 1 tiếng. Nào ngờ huynh ấy vội vã bỏ đi, ta còn cho là mình nhìn lầm!
 13017	Huynh có biết Tam sư huynh bây giờ ở đâu không?
 13018	Sáng nay khi ta ra ngoài, trông thấy huynh ấy đi về hướng <color=Red>Thanh Thành sơn<color>, có thể đi <color=Red>Hưởng Thủy động <color>, nghe nói có vài người bạn của huynh ấy ở đó.
-13019	.Khặckhặc.Đứa cháu này thật hiếu thảo, ta vừa lâm bệnh, đã lập tức tới thăm!
+13019	….Khặc…khặc….Đứa cháu này thật hiếu thảo, ta vừa lâm bệnh, đã lập tức tới thăm!
 13020	Ta không có con cái, chỉ có 1 đứa cháu ngoại đang học võ tại Đường Môn 
 13021	Ta không có con cái, chỉ có 1 đứa cháu ngoại đang học võ tại Đường Môn 
-13022	.Khặckhặc.Đứa cháu này thật hiếu thảo, ta vừa lâm bệnh, đã lập tức tới thăm!
+13022	….Khặc…khặc….Đứa cháu này thật hiếu thảo, ta vừa lâm bệnh, đã lập tức tới thăm!
 13023	Hừ! Muốn đánh bại ta à! Đừng tưởng rằng dễ dàng đoạt được 'Hỏa Khí Phổ'. Thành thật nói với ngươi, 'Hỏa Khí Phổ' đang để trong rương báu. Chìa khóa rương ta để trong động, ngươi có giỏi hãy vào động mà tìm!
 13024	Hóa ra 'Hỏa Khí Phổ' ngươi đã bỏ quên trong rương báu!
 13025	Bảo rương đã rỗng
@@ -3031,7 +3031,7 @@
 13030	Hừ! Hắn không còn mặt mũi nào đến đây gặp ta, hay chẳng dám đến gặp ta? Lại phái một tên tiểu bối như ngươi đến làm gì?
 13031	Tiền bối hiểu lầm rồi! Năm xưa sư thúc không phải thấy chết không cứu, mà là bổn môn vốn có môn quy, không được trị bệnh cho người ngoài nên thúc thúc mới bất đắc dĩ thôi! Đã nhiều năm nay ông cứ mãi ray rức trong lòng!
 13032	Những duyên cớ này sao hắn không đích thân đến giải bày cùng ta?
-13033	Tiền bối biết sư thúc vẫn còn hiểu lầm, e rằng vừa gặp mặt không kịp mở miệng thì.
+13033	Tiền bối biết sư thúc vẫn còn hiểu lầm, e rằng vừa gặp mặt không kịp mở miệng thì…….
 13034	Mặc kệ ngươi là ai, chuyện gì thì cũng phải hạ gục 5 con gia súc của ta <color=Red>Sói xám, Mãnh hổ, Kim Tiền báo, Heo rừng, Gấu nâu <color> rồi mới nói!
 13035	Tiến bối, 5 loại này là thuốc chữa bệnh lạ, chỉ cần uống 3 lần là có thể chữa được bệnh!
 13036	 Tốt lắm! Con gái ta được cứu rồi! Đa tạ ngươi, càng đa tạ sư thúc của ngươi, ta đã hiểu lầm rồi!
@@ -3056,7 +3056,7 @@
 13055	Đi Thành Đô 
 13056	Có chuyện gì? Hãy đánh bại <color=Red>Linh thú<color> của ta rồi hãy nói.
 13057	Đây là 'Phù Dung Cẩm Kê Đồ' mà ngươi cần.
-13058	Đây quả là bản gốc của tiền nhân. Ha ha haTa ngày đêm tìm kiếm, cuối cùng mới có được!
+13058	Đây quả là bản gốc của tiền nhân. Ha ha ha…Ta ngày đêm tìm kiếm, cuối cùng mới có được!
 13059	Hiện giờ tiên sinh có thể đưa khúc phổ 'Bách Điểu Triều Phụng' cho ta không?
 13060	Cái này...
 13061	Tiên sinh là cao nhân tiền bối, nói phải giữ lời, nếu không sẽ bị thiên hạ chê cười.
@@ -3084,13 +3084,13 @@
 13083	Đường Môn tổ sư giáo huấn đệ tử không được can dự chuyện ngoài. Đường Cừu ta không dám trái lời. Nhờ công tử đây chuyển lời xin lỗi đến Độc cô Minh chủ.
 13084	Môn chủ, tại hạ nghe nói người có thành kiến với công tử Nhất Trần. Hiện giờ hắn đang bị người hiểu lầm.
 13085	Đây là chuyện của Đường gia, không liên quan đến ngươi!
-13086	Môn chủ, công tử Nhất Trần chính là con ruột của ông..!
+13086	Môn chủ, công tử Nhất Trần chính là con ruột của ông…..!
 13087	Hừ! Tiễn khách! 
 13088	Môn chủ,chuyện Thiếu Lâm cao tăng gặp nạn ta đã tra rõ! Sau khi Thiên Nhẫn giáo đoạt được Bí kiếp của bổn giáo,đã lén ám toán những Thiếu Lâm cao thủ. Bí kiếp này do Bất Nhiễm công tử tiết lộ ra ngoài!
 13089	Cái gì? Sao lại như vậy được?
 13090	Bất Nhiễm lo ngại Nhất Trần là con trưởng, e rằng tương lai có thể sẽ giành lấy ngôi vị Chưởng môn. Vì thế mà hắn thường liên lạc với Bạch công tử mật sứ Kim Quốc, trộm sách cho Thiên Nhẫn giáo!
 13091	Sau khi Thiên Nhẫn giáo có được sách này, đã phái 2 tên cao thủ đi ám sát Thiếu Lâm cao thủ. Lần này khi họ đang chuẩn bị ám sát Cái Bang cao thủ. Tại hạ sẽ đi hạ thủ họ và đoạt về Bí kiếp của bổn môn, xin môn chủ đừng bận tâm.
-13092	Bất nhiễmlại có chuyện như vậy à?Mắt ta mù rồi nên nuôi nhầm nghịch tử!
+13092	Bất nhiễm…lại có chuyện như vậy à?……Mắt ta mù rồi nên nuôi nhầm nghịch tử!
 13093	Môn chủ bớt giận, suy cho cùng Bất Nhiễm công tử chỉ nhất thời hồ đồ. Tại hạ dám xin môn chủ tha cho hắn 1 lần!
 13094	Tên đại nghịch bất đạo dám làm cái chuyện quay lưng chống lại bổn môn, tội chết không tha và đừng hòng kế thừa ngôi vị Chưởng môn.
 13095	Nhờ ngươi thay ta an ủi Nhất Trần, hóa ra ta đã trách lầm hắn!
@@ -3138,7 +3138,7 @@
 13137	Này! Mau đưa 4 vạn lượng rồi cút về Trúc Tơ động lấy Thất Tinh Tuyệt Mệnh Kiếm về cho ta!
 13138	Thấy ngươi thật tâm hối lỗi, ta sẽ cho ngươi thêm một cơ hội. Lập tức nộp 2 vạn lượng ra, rồi đi Trúc Tơ Động lấy về Thất Tinh Tuyệt Mệnh Kiếm.
 13139	Ngươi đã giúp ta báo mối thù này, ngươi cần gì? Ta nhất định giúp ngươi!
-13140	Tiểu Xuyên, đứa con tội nghiệp của ta.Thù hận nàyngày nào chưa trả, ta chết không nhắm mắt!
+13140	Tiểu Xuyên, đứa con tội nghiệp của ta….Thù hận này……ngày nào chưa trả, ta chết không nhắm mắt!
 13141	Giang hồ hiểm ác, một mình hành hiệp giang hồ phải hết sức cẩn thận! 
 13142	Bình sinh ta vốn thù hận bọn thổ phỉ giết người cướp bóc!
 13143	Đường Vân sư thúc, tại hạ đã tìm được những tên Thổ Phỉ báo thù cho ông và đoạt về 'Hỏa Khí Phổ'. Chỉ cần ông giao cho Chưởng môn sẽ không phải chịu hình phạt nữa!
@@ -3153,9 +3153,9 @@
 13152	 Ngươi có thể giúp Đường Vân sư thúc xóa đi nỗi oan khuất. Xem ra, ta thật kính nể ngươi!
 13153	Tế tổ đường này là nơi Bổn môn bái tế liệt tổ liệt tông, kẻ tầm thường không thể bước vào!
 13154	Có thể thay ta chuyển một bức thư không?
-13155	Ngươi thật là.., thư còn chưa cầm đã vội vã chạy đi!
-13156	Ha haQuả nhiên diệu kế! Sẽ khiến Đường nhất Trần chết cũng không có đất dung thân!
-13157	Hử? Ngươi là ai? Sao không phải là A Tài?
+13155	Ngươi thật là….., thư còn chưa cầm đã vội vã chạy đi!
+13156	Ha ha…Quả nhiên diệu kế! Sẽ khiến Đường nhất Trần chết cũng không có đất dung thân!
+13157	Hử…? Ngươi là ai? Sao không phải là A Tài?
 13158	Ngươi đã nghe thấy điều bí mật, muốn sống cũng không được, hãy xem chiêu của ta đây!
 13159	Đừng chạy! Hãy coi đây!
 13160	Đại hiệp quên mang Bí kiếp đi rồi!
@@ -3433,7 +3433,7 @@
 13432	Nhưng ta đã biết được mấy ngày trước có mấy vị cao thủ Thiếu Lâm gặp nạn, thương tích rất giống với tuyệt kỹ của Bổn môn gây ra, cha ta nghi ngờ ta đã tiết lộ tuyệt kỹ của môn phái.
 13433	Người nơi đi gặp Môn chủ giải thích rõ!
 13434	Vô dụng thôi! Cha ta đang tức giận vốn không cho ta cơ hội giải thích. Ngay cả tin này ta cũng chỉ nghe Đường Hạc nói thôi.
-13435	Nếu vậy Môn chủ không có thành kiến với ta, có lẽ ta có thể giúp ông.
+13435	Nếu vậy… Môn chủ không có thành kiến với ta, có lẽ ta có thể giúp ông.
 13436	Nhất Trần công tử, ta vừa nghe tin tức từ Thiên Nhẫn giáo, chuyện ám sát cao thủ Thiếu Lâm quả nhiên là do họ làm. Bất Nhiễm công tử vì muốn tranh quyền với người đã đem Mật tịch Bổn môn đưa cho Thiên Nhẫn giáo.
 13437	Co chuyện vậy sao? Bất Nhiễm cho dù muốn trở thành Môn chủ cũng không nên làm vậy.
 13438	Đánh tiếc ta đang bị nghi ngờ, cha ta lại không tin ta nói, ta phải lập tức đến thương lượng với Đường Hạc sư phụ một chút.
@@ -3463,7 +3463,7 @@
 13462	Ngươi là đệ tử mới nhập môn phải không?
 13463	thượng lượng
 13464	Chồng cô chết đi, cô cô cứ đến ở trong ngôi nhà tranh ở hậu sơn <color=Red>Vô Tâm cốc<color>. Từ đó bà ấy không muốn gặp mặt người trong Đường môn, ta đã đến đó nhiều lần nhưng chỉ đứng <color=Red>trước cửa<color> thỉnh an bà, lần này nhờ người vậy! 
-13465	Ai da! nói ra dài lắmcó thể giúp ta giúp ta chuyển lời Doãn Hàm Yên?
+13465	Ai da! nói ra dài lắm…có thể giúp ta giúp ta chuyển lời Doãn Hàm Yên?
 13466	Nói với cô ta: Cha ta không biết thế nào đột nhiên lại phản đối hôn sự của chúng ta, hôn lễ có thể thể sẽ khó khăn, nhưng cô ta đừng quá lo lắng.
 13467	Tại sao ta lại có thể thua cuộc?!
 13468	Không có chìa khóa, bạn không thể vào Tầng 3 Trúc Tơ động.
@@ -3611,7 +3611,7 @@
 13610	Xem ra phải quay lại gặp Đoàn công tử tìm biện pháp mới được.
 13611	Lệ tiểu thư! Không xong rồi! 
 13612	Vội cái gì! Có gì từ từ nói.
-13613	Đoàn công tử.
+13613	Đoàn công tử….
 13614	Hắn thế nào?
 13615	Đoàn công tử vì bảo vệ cô bị kẻ thù đánh trọng thương, tính mạng đang nguy hiểm!
 13616	Ngươi không cần bịa đặt, ta quyết không tin ngươi đâu!
@@ -3636,7 +3636,7 @@
 13635	Ngươi không cần phải khuyên nữa, suốt đời này ta sẽ không rời cốc.
 13636	Ngươi là ai? Dám xông vô Đoạn Trường Cốc, muốn chết à?
 13637	Nằm đó Tiểu Tần-- cũng là Sư tổ của ngươi, là Tổ sư sáng lập Thúy Yên môn, bị người mình yêu bỏ rơi nên đau khổ mà tự vẫn. Còn cái kẻ phụ tình phụ nghĩa chính là đại ca của ta. Tiểu Chân không cam tâm bị bỏ rơi, nghe được tung tích của gia môn ta nên muốn đối diện chất vấn sự bội ước của đại ca ta, vô tình phát hiện được sự thật.
-13638	Hoá ra  đại ca ta vốn có một thê tử bị bệnh nằm liệt giường, do có hôn ước trước. Còn Tiểu Chân sau này mới quen biết, ban đầu huynh ấy muốn từ hôn nhưng vì một lần ngoài ý muốn mà toàn thân bị bại liệt. Đại ca không dám mở miệng từ hôn, đành phải phụ lòng Tiểu Chân. Tiểu Chân sau khi biết sự thật tuy không biết hận đại ca ta nữa nhưng từ đó con tim trở thành băng giá.
+13638	Hoá ra … đại ca ta vốn có một thê tử bị bệnh nằm liệt giường, do có hôn ước trước. Còn Tiểu Chân sau này mới quen biết, ban đầu huynh ấy muốn từ hôn nhưng vì một lần ngoài ý muốn mà toàn thân bị bại liệt. Đại ca không dám mở miệng từ hôn, đành phải phụ lòng Tiểu Chân. Tiểu Chân sau khi biết sự thật tuy không biết hận đại ca ta nữa nhưng từ đó con tim trở thành băng giá.
 13639	Còn ta, vừa mới gặp Tiểu Chân không thể kềm được lòng mình. Tuy yêu nàng ấy, nhưng ta biết mình không xứng đáng. Nàng ấy và anh trai ta mới là một đôi trời định. Ta chỉ mong nàng ấy hạnh phúc và không muốn nhìn nàng đau khổ. Để kết nối anh trai của ta và Tiểu Chân, ta đã lén bỏ thuốc độc vào cơm của đại tẩu, nhưng không ngờ rằng vì ta nhất thời hồ đồ mà đã gây nên tội lớn tày đình.
 13640	Sau khi đại tẩu chết thì mẹ cô ấy đòi khám tử thi, kết quả mọi chuyện bại lộ, người nhà cô ấy đi kiện ở quan phủ. Trong lúc hoảng sợ đã bị đại ca phát hiện. Đại ca vì muốn cứu ta nên lên quan phủ đầu thú nhận hết tội của ta, ta vốn giúp anh của mình nhưng ngược lại đã hại chết anh. Ta đúng là không bằng một con chó. Sau đó ta đem mọi sự thật nói với Tiểu Chân.
 13641	Thế Tiểu Chân... à không! Sư tổ có hận ông không?
@@ -3649,7 +3649,7 @@
 13648	Vì lời hứa này mà ông mãi đợi ở trong cốc này cho đến ngày hôm nay à?
 13649	Không sai! Ta ở trong này ngày chờ đêm đợi chỉ hy vọng một ngày nàng chấp nhận ta, đến nay, đến nay ta vẫn còn mong đợi nàng! Tuy là Xuân Hương kêu ta đến, nàng là a hoàn thân thích của Tiểu Chân, như vậy có thể nói Tiểu Chân đã tha thứ cho ta! Ngươi.... ngươi hãy lập tức dắt ta đi gặp nàng! 
 13650	Lão bá! Ông đã nhiều năm rồi không ra khỏi cốc nên không biềt bên ngoài thật sự đã thay đổi, Tiểu Chân mà ông nói chính là sư tổ của sư môn, người đã không còn nữa! 
-13651	Ngươi nói cái gì? Làm sao có thể chứ? Tại sao nàng lại Ta khổ sở đợi nàng bao nhiêu năm, mà nàng không gặp ta một lần mà đã ra đi, ta không bao giờ được gặp nàng nữa rồi, hu hu.....
+13651	Ngươi nói cái gì? Làm sao có thể chứ? Tại sao nàng lại …Ta khổ sở đợi nàng bao nhiêu năm, mà nàng không gặp ta một lần mà đã ra đi, ta không bao giờ được gặp nàng nữa rồi, hu hu.....
 13652	Lão bá! Chuyện đã qua rồi xin đừng quá đau buồn, cả đời sư tổ đã lụy vì tình. Ra đi không phải là một cách giải thoát hay sao? Sinh ly tử biệt không phải là chuyện mà chúng ta có thể định được. Chỉ cần tình cảm mà ông dành cho sư tổ không hề thay đổi, thì người mãi mãi vẫn ở trong lòng ông, mãi mãi không rời nhau.
 13653	Đã nhiều năm trôi qua giống như là một giấc mơ, ta vẫn luôn mong gặp mặt nàng, đến hôm nay biết được nàng đã chết, trái lại ta như trút được gánh nặng trong lòng! 
 13654	Chỉ đáng tiếc! Người khác không biết sự thật, còn cho rằng Sư tổ là một người lạnh lùng vô tình! 
@@ -3673,7 +3673,7 @@
 13672	Chỉ cần đệ tử Thuý Yên Môn chúng ta ra tay thì không có việc gì là không thành, bản lĩnh của ngươi ngày càng cao, tiếp tục nỗ lực thêm nhé!
 13673	Độc Cô minh chủ đã có lệnh, ta đâu dám không tuân! Nhưng bổn môn chỉ toàn là nữ nhi yếu đuối chỉ sợ việc không thành, xin hồi báo lại với Độc Cô minh chủ là bổn môn nhất định sẽ ủng hộ các vị anh hùng, chúc các vị kỳ khai đắc thắng!
 13674	Đường Nhất Trần bảo ta đem khẩu tín, cha ông ta không biết vì sao đột nhiên phản đối hôn sự của 2 người, hôn sự có chút khó khăn, nhưng cô đừng quá lo lắng.
-13675	Nhất Trần 
+13675	Nhất Trần… 
 13676	Ôi...đừng khóc nữa! Sự việc không nhất định như vậy đâu, chỉ cần chúng ta thật tâm thì nhất định sẽ xoay chuyển được tình thế.
 13677	Ta không khóc! Ta chỉ là tức giận ta và Nhất Trần đã trải qua nhiều gian khổ như vậy cuối cùng cũng đến được với nhau, tại sao người nhà huynh ấy lại phản đối?
 13678	Không phải như vậy! Đường Nhất Trần rất yêu cô, nhất định sẽ không đứng nhìn, ta nhất định sẽ hỏi huynh ấy cho rõ ngọn ngành.
@@ -3696,7 +3696,7 @@
 13695	Thì ra là thế! Tại hạ sẽ cố gắng.
 13696	 Doãn cô nương! Sự việc thành công rồi! 
 13697	ồ?
-13698	Sự việc là như vầy như vầy 
+13698	Sự việc là như vầy… như vầy… 
 13699	Tên này thiệt là! Nhưng họ đã gặp nhau, duyên phận chắc cũng sẽ quay về, thật không biết phải cám ơn ngươi như thế nào.
 13700	Tại hạ nghĩ được làm bạn với các cô nương đã rất sung sướng rồi, hà tất phải cảm tạ.
 13701	Tiểu Lệ tính tình cố chấp, cô ấy không chịu được những chuyện của bổn môn, cô ấy cho rằng không có việc gì tốt đẹp cả, nên phải làm phiền các hạ rồi.
@@ -3843,7 +3843,7 @@
 13842	Tiền bối trước đây vốn là Võ Mục tướng lĩnh, thất kính thất kính.
 13843	Hừ! Có việc gì đáng kính chứ. Hoàng thượng thập tam bài lệnh tiễn giết nguyên sư tại Phong Ba Đình, ta cũng bị các cao thủ truy đuổi. Lão đại thảm thương nhất, một mình oanh liệt chống trả tới cùng. Nhưng lúc đó thật tiếc ông ấy đã không vượt qua được, cuối cùng thật bi thương!
 13844	Vì thế các ông mới hiểu rõ thế sự, còn chuyện gì không? 
-13845	.....Bây giờ Lão đại nửa điên nửa tỉnh, cả ngày đi bắt con người khác để làm con của mình.có người không biết lấy một số bã rượu Lan Thái Diệp Tử ném ông ấy, ông ấy không trốn tránh, người không phải là người......
+13845	.....Bây giờ Lão đại nửa điên nửa tỉnh, cả ngày đi bắt con người khác để làm con của mình….có người không biết lấy một số bã rượu Lan Thái Diệp Tử ném ông ấy, ông ấy không trốn tránh, người không phải là người......
 13846	Lẽ nào đi bắt những đứa nhỏ là Thương Lang Khách tiền bối?
 13847	Đúng vậy! Nhưng chắc là do không tự chủ được thôi!
 13848	 ong Đại hiệp nói đùa rồi, tại hạ chỉ là võ mèo thôi, làm sao dám so sánh với Thương Lang khách tiền bối chứ..
@@ -3987,13 +3987,13 @@
 13986	Khách quan muốn mua gì? Muốn gì cũng có! 
 13987	Đi đến Đại Lý 
 13988	Phía trước nguy hiểm! Xin hãy quay về rèn luyện thêm!
-13989	Quyền PhápThiên, Chưởng pháp địa, chỉ tâm pháp, Long Chiến Ư Dã
+13989	Quyền PhápThiên, Chưởng pháp địa, chỉ tâm pháp, Long Chiến Ư Dã…
 13990	Xin hỏi Tôn giá vừa đọc cái gì? Tại hạ không thấy trong Tứ thư ngũ kinh.
 13991	 à! Đây chính là khẩu quyết của Dã Cầu quyền!
-13992	Tại hạ có nghe qua môn võ tuyệt kỹ Dã Cầu Quyền.
-13993	 Ha ha ha.....Long Truy Vũ đệ nhất sát thủ, chỉ cần 3 chiêu Dã Cầu Quyền đánh bại tất cả các cao thủ trong giang hồ
+13992	Tại hạ có nghe qua môn võ tuyệt kỹ Dã Cầu Quyền….
+13993	 Ha ha ha.....Long Truy Vũ đệ nhất sát thủ, chỉ cần 3 chiêu Dã Cầu Quyền đánh bại tất cả các cao thủ trong giang hồ…
 13994	Không ngờ trên giang hồ có nhân vật lợi hại như vậy à? Tại ta sao chưa từng nghe qua?
-13995	Quyền PhápThiên, Chưởng pháp địa, chỉ tâm pháp, Tịch Nhật Long Chiến Ư Dã
+13995	Quyền PhápThiên, Chưởng pháp địa, chỉ tâm pháp, Tịch Nhật Long Chiến Ư Dã…
 13996	Lại có chiêu lạ như thế à? Không biết Đại hiệp có biết lai lịch của bộ quyền phổ này không?
 13997	 Lạc mỗ bất tài! Là Đệ tử của Tiên sư, cũng từng học được chút ít.
 13998	A! Mong tiên sinh chỉ giáo! 
@@ -4055,7 +4055,7 @@
 14054	Đại sư! Huyền Nan đaị sư không nghe ta khuyên giải. Ta đi qua Hoa Sơn thấy rất nhiều cao thủ của Kim quốc mai phục, e rằng có âm mưu gì đó.
 14055	Ngươi thấy thật chứ?
 14056	Tuyệt không nói dối! 
-14057	ÔiNgươi hãy đi nói các đệ tử Đạt ma Viện đừng đánh nhau nữa. Đây là lệnh bài của ta. Nếu thật sự là quân Kim, hy vọng có thể giúp tiểu tự diệt chúng.
+14057	Ôi……Ngươi hãy đi nói các đệ tử Đạt ma Viện đừng đánh nhau nữa. Đây là lệnh bài của ta. Nếu thật sự là quân Kim, hy vọng có thể giúp tiểu tự diệt chúng.
 14058	Tại hạ xin tuân lệnh.
 14059	Thí chủ đã để quên mất lệnh bài nơi lão nạp đây, không có nó e đệ tử Thiếu Lâm không tin
 14060	Mối nguy hiểm Hoa Sơn đã được hóa giải, may là đến kịp không xảy ra thương vong gì hết.
@@ -4288,7 +4288,7 @@
 14287	Không có chìa khóa, không mở được rương.
 14288	Loại vũ khí này đều do thợ rèn giỏi nhất Kim quốc làm ra, đều là hàng tốt.
 14289	Giáo chủ có lệnh, vũ khí của bổn giáo chỉ bán cho các đệ tử trung thành.
-14290	Y thuật của Đại Kim chúng ta không thua kém gì nhà Tống, danh y, hảo dược đều không thiếu 
+14290	Y thuật của Đại Kim chúng ta không thua kém gì nhà Tống, danh y, hảo dược đều không thiếu… 
 14291	Giáo chủ có lệnh, thuốc của bổn giáo chỉ bán cho các đệ tử trung thành.
 14292	Đây đều là do Cung nữ trong cung làm ra, ngươi xem, thủ công rất tinh xảo...
 14293	Giáo chủ có lệnh, trang bị của bổn giáo chỉ bán cho các đệ tử.
@@ -4371,11 +4371,11 @@
 14370	Tại hạ không dám đem tính mạng mình ra đùa.
 14371	A! Ngươi to gan thật. Người đâu! Kéo hắn ra cho chó ăn.
 14372	Nghe nói công chúa đang tìm kiếm một con đại điêu?
-14373	ừm.Ngươi biết ở đâu có sao?
+14373	ừm….Ngươi biết ở đâu có sao?
 14374	Tuy tại hạ không biết, nhưng chỉ cần ngài đáp ứng một điều kiện, ta sẽ có ngay con đó!
-14375	ừm.Lại một tên chỉ biết nói suông.
+14375	ừm….Lại một tên chỉ biết nói suông.
 14376	Binh mã Đại Kim hùng hậu, sao không sợ chết được? Làm sao ta dám lừa Thất công chúa?
-14377	..Ngươi cần điều kiện gì?
+14377	…..Ngươi cần điều kiện gì?
 14378	Cho đến lúc ta quay lại, không được giết người nào trong phủ.
 14379	Thật buồn cuời, nếu một năm sau ngươi vẫn chưa quay lại thì sao?
 14380	Đảm bảo ta sẽ quay lại trong một tháng.
@@ -4404,7 +4404,7 @@
 14403	Đây là bức mật thư thuộc hạ lấy được trên người Liệu Kỳ.
 14404	Luyện binh nghìn ngày, dùng trong một trận, chỉ cần toàn tâm toàn ý phụng mệnh bổn giáo, bổn giáo sẽ không bạc đãi ngươi!
 14405	Tin báo <color=Red>Liệu Kỳ<color> đã đến <color=Red>Tỏa Vân Động<color> ở Kiếm Các Thục Đạo, địa hình ở đó rất phức tạp, ngươi có thể đưa ít tiền để <color=Red>Ô Đàn Chủ<color> đưa ngươi đi, hãy đi nhanh đi!
-14406	Những kẻ phản bội bổn giáo, ha haTa quyết cho bọn chúng sống không Được!chết cũng không xong!
+14406	Những kẻ phản bội bổn giáo, ha ha…Ta quyết cho bọn chúng sống không Được!chết cũng không xong!
 14407	Nghĩ kỹ chưa? Muốn ở lại đây, hay Nam hạ Trung Nguyên?
 14408	Ngươi là ai? Chẳng lẽ là gián điệp của Trung Nguyên?
 14409	Tin báo <color=Red>Liệu Kỳ<color> đã đến <color=Red>Tỏa Vân Động<color> ở Kiếm Các Thục Đạo, địa hình ở đó rất phức tạp, ngươi có thể đưa ít tiền để <color=Red>Ô Đàn Chủ<color> đưa ngươi đi, hãy đi nhanh đi!
@@ -4475,7 +4475,7 @@
 14474	Ngươi là ai? Đến đây làm gì?
 14475	Tại hạ mới đến, đột nhiên gặp được Thiên hạ đệ tứ cao thủ oai phong lẫm liệt Nhật Nguyệt Đàn Chủ, nhất thời kích động. Lâu rồi không gặp Đàn Chủ, ngày càng thấy oai phong.
 14476	Ha ha, ha ha, được lắm.
-14477	ấy da..Mất hết rồi! Không còn mặt mũi nào nữa.....
+14477	ấy da…..Mất hết rồi! Không còn mặt mũi nào nữa.....
 14478	Có chuyện gì vậy?
 14479	Ta, ta bị ức hiếp rồi!
 14480	Ô Đàn Chủ võ công cái thế, ai dám ức hiếp ngài?
@@ -4492,7 +4492,7 @@
 14491	Đúng, đệ nhất chính là Giáo chủ, ngoài Giáo chủ, Gia Luật Tị Ly và Đoan Mộc Duệ ra, võ công của ta là lợi hại nhất! Thế nào? Ngươi có phục không? Nếu không phục ta sẽ cho ngươi nếm sự lợi hại của Nhật Nguyệt Song Luân!
 14492	Được rồi! Được rồi!
 14493	Muốn ta đưa ngươi đến lăng Tần Thủy Hoàng không? Không vấn đề gì, chỉ cần 500 lượng thôi!
-14494	Ngươi muốn đi à? Ta sẽ nhớ ngươi đấy, huhuhu.
+14494	Ngươi muốn đi à? Ta sẽ nhớ ngươi đấy, huhuhu….
 14495	Biết ta là ai không? Ta chính là Thiên hạ đệ tứ cao thủ oai phong lẫm liệt Ô Hợp Tát!
 14496	Thiên hạ đệ tứ thôi sao?
 14497	Đúng, đệ nhất chính là Giáo chủ, ngoài Giáo chủ, Gia Luật Tị Ly và Đoan Mộc Duệ ra, võ công của ta là lợi hại nhất! Thế nào? Ngươi có phục không? Nếu không phục ta sẽ cho ngươi nếm sự lợi hại của Nhật Nguyệt Song Luân!
@@ -4503,7 +4503,7 @@
 14502	Ôi! Ngươi thật thông minh! Vậy ngươi giúp ta đi giáo huấn tên nhóc ấy, lấy <color=Red>Nhật Nguyệt Song Luân<color> giúp ta.
 14503	Xem như ta cầu xin ngươi đấy, ngươi có giúp không?
 14504	Tốt quá! Tên nhóc đó ở <color=Red>cánh rừng phía Đông<color>, hãy thay ta giáo huấn nó!
-14505	Nếu ngươi không giúp ta, ta biết tìm ai đây, huhuhu..
+14505	Nếu ngươi không giúp ta, ta biết tìm ai đây, huhuhu…..
 14506	Ngươi giúp ta lấy lại Nhật Nguyệt Song Luân, thật đúng là ân nhân cứu mạng của ta! Không, không, người là phụ mẫu tái sinh của ta!
 14507	Không tiền bạc nào có thể mua được ta, Thiên hạ đệ tứ cao thủ oai phong lẫm liệt Nhật Nguyệt Đàn Chủ Ô Hợp Tát.
 14508	Chút tiền thế này thì mua được gì?
@@ -4542,12 +4542,12 @@
 14541	Tiểu huynh đài, đừng nghe lời người phụ nữ kia, bị bọn Man Di thống trị, làm sao có được cuộc sống thái bình?
 14542	ợ ~ đừng nhắc đến mụ dạ xoa ấy, ta làm việc gì mụ ấy cũng muốn quản, ta uống chút rượu cũng không được à?
 14543	Tu mười năm mới được ngồi chung thuyền, tu trăm năm mới nằm chung gối, đã là vợ chồng đó là duyên phận, lão hãy về làm hòa với vợ đi.
-14544	..ừm, thôi Được!cũng là vợ chồng già cả rồi, ta sẽ không cãi nhau với vợ nữa.
+14544	…..ừm, thôi Được!cũng là vợ chồng già cả rồi, ta sẽ không cãi nhau với vợ nữa.
 14545	Ta đợi chút mới quay về, ở đây có ít thuốc trị thương, xem ra ngươi là người luyện võ, ta tặng ngươi đó.
 14546	Hừm, con hồ ly tinh kia, ỷ có chút nhan sắc, định đến cướp chồng ta hả, thật vọng tưởng!
 14547	Nghe nói ngươi nhặt được chiếc nhẫn. Đó là của Song Song cô nương trong thôn đánh rơi, ngươi có thể trả lại không?
 14548	 Ta chẳng có gì ăn cả, phải cho ta cái gì mới được.
-14549	.. (Ngươi chẳng phải ăn cơm sao?) ......Ngươi muốn gì?
+14549	….. (Ngươi chẳng phải ăn cơm sao?) ......Ngươi muốn gì?
 14550	Ta muốn ăn một phần đậu hũ Ngũ Hương.
 14551	Ngươi đòi hỏi nhiều quá đấy.
 14552	Muốn hay không muốn, ngươi tự quyết định đi.
@@ -4576,7 +4576,7 @@
 14575	a cảm thấy người ăn mày ở phía Tây trấn có cái gì đó hơi kỳ quái.
 14576	Khách quan muốn mua gì?
 14577	Sao đầu óc lại trống rỗng, nhức bưng bưng thế này? 'Phượng lâu chỉ xích, giai kỳ yểu vô định. Triển chuyển vô miên, xán chẩm băng lãnh'. Là ai khiến ta bị như vậy?
-14578	...Cô nương xảy ra chuyện gì vậy, vì sao lại tổn thương như thế?
+14578	…...Cô nương xảy ra chuyện gì vậy, vì sao lại tổn thương như thế?
 14579	Có ai hiểu được nỗi đau trong lòng ta. Vị đại hiệp có thể giúp ta được không?
 14580	Phiền huynh nói với tình lang Trương Đại Nguyên, canh ba đêm nay, tại chỗ cũ, không gặp không về.
 14581	Trương Đại Nguyên kia nói không quen cô nương.
@@ -4584,7 +4584,7 @@
 14583	......Cô nương thật là người lãng mạn!
 14584	Ôi, thôi đi, hồi ức này ta chỉ giữ trong lòng thôi.
 14585	Đừng nản lòng, đàn ông trên thế gian này còn rất nhiều.
-14586	Đa tạ các hạ đã quan tâm, đôi giày này xin tặng lại các hạ. Ôi...phòng không chiếc bóng, thật sầu nẫu ruột.
+14586	Đa tạ các hạ đã quan tâm, đôi giày này xin tặng lại các hạ. Ôi…...phòng không chiếc bóng, thật sầu nẫu ruột.
 14587	......
 14588	Vợ chồng người ta có đôi có cặp, ta sao khổ thế này, chỉ một mình thui thủi?
 14589	Hãy giúp tiểu nữ đem chiếc khăn tay này đến tình lang Trương Đại Nguyên, và nói với huynh ấy canh ba đêm nay, chỗ cũ, không gặp không về.
@@ -4651,7 +4651,7 @@
 14650	Ai cũng bảo Giang Nam đẹp! Nhưng ta thấy Biện Kinh mới là đẹp nhất!
 14651	Vị tiểu thư này đã đi qua Giang Nam chưa? Nghe nói phong cảnh ở đó rất đẹp!
 14652	cái gì là tình? Cái gì là ý? Tất cả đều là giả dối! Chỉ có tiền là đáng tin mà thôi!
-14653	Cái bọn Kim cẩu kia quả đúng không phải là người.
+14653	Cái bọn Kim cẩu kia quả đúng không phải là người….
 14654	ái da! Chàng thanh niên thật oai phong, nếu là 20 năm trước thì ta đã gả cho ngươi rồi.
 14655	ấy! 20 năm trước ta cũng đẹp như cô nương vậy. 
 14656	Lần trước có một thư sinh đến bổn quán uống rượu say, đã chửi mắng bọn người Kim. Hôm sau đã bị bắt giam. Bổn tiệm cũng bị liên lụy, phải đóng cửa đến ba ngày. Vì vậy ông chủ đã có quy định là không cho ai uống rượu ở đây được nói chuyện quốc sự.
@@ -4732,7 +4732,7 @@
 14731	Ta tặng ngươi thanh kiếm này, gọi là chút lòng thành ý! Xin đừng từ chối!
 14732	Ta thật lực bất tòng tâm! 
 14733	Trên đời này người thấy lợi quên nghĩa nhiều quá! 
-14734	Kẹo hồ lô đây, vừa thơm vừa ngọt đây 
+14734	Kẹo hồ lô đây, vừa thơm vừa ngọt đây… 
 14735	Toàn là hàng sành sứ hảo hạng đây! Kim cổ đều có! Khách quan! Chjọn 1 cái đi!
 14736	Xem này! Trà xanh thật là hấp dẫn! Ta hái nó lúc sáng sớm hôm nay đó. Vẫn còn hơi sương này! 
 14737	Người Kim tặng cho chúng ta một số bảo bối, giao cho chúng ta nhiệm vụ đi tìm tấm địa đồ 'Sơn hà xã tắc' gì đó. Không biết là nó có công dụng gì?
@@ -4952,7 +4952,7 @@
 14951	Doanh Doanh bản chất lương thiện, có lần chúng tôi vào núi sâu săn bắn kiếm thức ăn, cô ấy vì con vật nhỏ bị ta bắn trúng mà đau lòng rơi lệ.
 14952	Ngũ Độc giáo dựa vào quân Kim xem chúng ta là kẻ thù, trông cô ta như vậy ngươi không cảm thấy rất khó phân biệt thật giả sao?
 14953	Trước đây có thể là như vậy, nhưng sau này cô ấy thấy nhân dân lầm than, thậm chí còn bị quân Kim tàn sát, thì đã tự mình hối cải những việc sai trái trước đây. Cô ấy không có cách nào thuyết phục được anh mình!
-14954	Như thế thì  ta hiểu rồi!
+14954	Như thế thì … ta hiểu rồi!
 14955	Ngươi là người đầu tiên đủ bình tĩnh nghe ta nói về Bạch Doanh Doanh, xin nhờ ngươi giải thích với cha ta và những người khác để họ hiểu.
 14956	Cũng không nhất định như vậy! Trước tiên ta chuẩn bị đi Ngũ độc giáo một chuyến để nghe Bạch Doanh Doanh nói chuyện.
 14957	Ta đã nói Bạch Doanh Doanh là người thật lòng, mà các ngươi còn chưa tin sao?
@@ -5146,7 +5146,7 @@
 15145	Bảo rương đã rỗng
 15146	Chưa nhận nhiệm vụ! Bạn không thể mở Bảo rương này!
 15147	Bảo rương: Gần đây <color=Red>binh khí<color> của Tống quân không đủ, <color=Red>thương vong<color> trầm trọng, hãy đến <color=Red>Tương Dương<color> tìm <color=Red>thợ rèn <color> giúp đỡ.
-15148	Bảo rương: Do thiếu <color=Red>khí giới<color>, Tống quân thương tổn trầm trọng 
+15148	Bảo rương: Do thiếu <color=Red>khí giới<color>, Tống quân thương tổn trầm trọng… 
 15149	Có binh khí kịp thời, sức chiến đấu của quan binh tiền tuyến tăng mạnh! Mở Bảo rương, lấy được 1 quyển <color=Red>'Thượng Thanh Chân Kinh'<color>.
 15150	Bảo rương đã rỗng
 15151	Chưa nhận nhiệm vụ! Bạn không thể mở Bảo rương này!
@@ -5196,7 +5196,7 @@
 15195	Ngươi phải mở 3 bảo rương trên<color=Red>Thái Tử Nham<color>phía sau<color=Red>hậu sơn<color>, lấy được<color=Red>3 bộ bảo vật<color>bên trong, mới có thể xuất sư được!
 15196	Cũng tốt! Vậy ngươi hãy ở lại Võ Đang học nghệ thêm một thời gian!
 15197	Tương truyền năm xưa quân của Hán Quang Vũ Đế Lưu Tú bại trong tay phản tặc Vương Mãng chạy đến đỉnh núi Sư Tử này. Người ngựa mệt lã, lưỡi khô miệng khát tìm giếng uống nước, nước lại chỉ toàn màu đen không tài nào uống nổi! Đang lúc Lưu Tú nguy khốn thì có một con rồng xanh bay ra khỏi giếng, nước giếng đen biến thành sắc trắng!Sau này, để thờ cúng Lưu Tú, người trong thôn đã dựng nên ngôi miếu này và lấy tên là Bạch Thủy Tự!
-15198	Từ đời Đường đến nay, Triều Bắc ta luôn sản xuất ra những loại trà nổi tiếng. Như Kỳ Môn Đoàn Hoàng, Hình Châu Tiên Nhân Trà, Tùng Tư Bích Giản Trà, Qui Châu Bạch Trà, Hoàng Châu Tùng La Trà.., sản phẩm đa dạng, sản lượng dồi dào!
+15198	Từ đời Đường đến nay, Triều Bắc ta luôn sản xuất ra những loại trà nổi tiếng. Như Kỳ Môn Đoàn Hoàng, Hình Châu Tiên Nhân Trà, Tùng Tư Bích Giản Trà, Qui Châu Bạch Trà, Hoàng Châu Tùng La Trà….., sản phẩm đa dạng, sản lượng dồi dào!
 15199	Tuy Triều Bắc sản xuất trà cực thịnh, nhưng cuộc sống của người trồng trà vô cùng khổ sở vì triều đình đánh thuế trà quá nặng.
 15200	Dân trồng trà phải hứng chịu hành động bốc lột công sức của dân mà thu lợi của triều đình. Nhiều nơi đã nhổ bỏ cây trà để trồng dâu tằm, không sản xuất trà nữa!
 15201	Bây giờ làm ăn không khấm khá, khách uống trà ngày càng ít đi. Việc buôn bán của quán trà ta đều dựa vào láng giềng giúp đỡ, nếu không thì đã đóng của từ lâu!
@@ -5235,7 +5235,7 @@
 15234	Ha..ha.., cụ thể phải tốn bao nhiêu tiền phải xem mức độ ông đoán trúng thế nào, đoán chính xác bao nhiêu?
 15235	Tuy ta chỉ là một tên ăn mày, nhưng cũng mong có ngày được xông pha chiến trường giết giặc, làm một anh hùng hào kiệt! Tiếc rằng quân đội triều đình không thu nhận ta!
 15236	Ta đã đem toàn bộ gia sản quyên góp cho triều đình. Nước nhà gặp nạn, mọi người dân đề có trách nhiệm. Ta chỉ góp chức sức mọn này mà có xá gì! So với các chiến sĩ ngã xuống trên sa trường, chút đóng góp nhỏ nhặt này nào có đáng chi!
-15237	Su hào vừa non vừa xanh đây! Nhấm rượu, dùng cơmvừa ngon vừa rẻ đây!
+15237	Su hào vừa non vừa xanh đây! Nhấm rượu, dùng cơm…vừa ngon vừa rẻ đây!
 15238	Su hào này là đặc sản của Tương Dương ta, còn được gọi là 'Món Gia Cát Lượng'! Bởi đây chính là thực phẩm mà năm xưa Gia Cát Khổng Minh tiên sinh nghĩ ra cho các tướng sĩ dùng trên đường xông pha chiến trận.
 15239	Chiến tranh triền miên! Muốn có một bữa ăn ngon cũng không phải là chuyện dễ!
 15240	Heo sáng nay mới thịt xong, thịt còn tươi nóng! Nhìn xem, mấy miếng sườn heo ngon tuyệt, mua về hầm canh ăn là hết ý! Mời vô!
@@ -5396,11 +5396,11 @@
 15395	Vị lão gia này vừa nhìn đã biết học thức uyên thâm! Thời trai trẻ đã học quá cao trung rồi!
 15396	Ta vốn không màng chữ nghĩa, trước giờ chưa để mắt đến công danh, người khen quá làm ta ngại!
 15397	Lão chồng chết tiệt của ta chắc là lại đi uống rượu nữa rồi!
-15398	Hôm nay thầy giáo bắt ta học thuộc 100 câu trong Tam Tự kinh! Thà đánh ta 100 roi còn hơn .
+15398	Hôm nay thầy giáo bắt ta học thuộc 100 câu trong Tam Tự kinh! Thà đánh ta 100 roi còn hơn ….
 15399	Cháu thích nhất là đoán câu đố đèn!
 15400	Trên hồ có một chiếc chuông, lắc lư không có tiếng chuông, xem cẩn thận một chút, đôi mắt to là chữ gì? A! Là chữ Liên'
-15401	Hôm nay thầy giáo bắt ta học thuộc 100 câu trong Tam Tự kinh! Thà đánh ta 100 roi còn hơn .
-15402	Hôm nay thầy giáo bắt ta học thuộc 100 câu trong Tam Tự kinh! Thà đánh ta 100 roi còn hơn .
+15401	Hôm nay thầy giáo bắt ta học thuộc 100 câu trong Tam Tự kinh! Thà đánh ta 100 roi còn hơn ….
+15402	Hôm nay thầy giáo bắt ta học thuộc 100 câu trong Tam Tự kinh! Thà đánh ta 100 roi còn hơn ….
 15403	Phải khen thế nào đây?
 15404	Tiểu sinh gia cảnh bần hàn đến nay thê tử vẫn chưa có: 'Cổ nhân vân,bất hiếu hữu tam,vô hậu vi đại'. Nếu như vầy sau này ta làm sao có thể nhìn mặt tổ tông?!
 15405	Chính vì ta lớn lên xấu xí như vầy nên không có cô gái nào chịu gả cho ta cả! Tại sao các cô gái trên đời lấy chồng đều chỉ thích nhìn tướng mạo?
@@ -5637,7 +5637,7 @@
 15636	Thông qua nhiệm vụ Trùng phản sư môn, ngươi được phong làm Trưởng Lão 9 Túi, học được tuyệt chiêu Trấn phái Túy Điệp Cuồng Vũ, Tiêu Diêu Công
 15637	Bước 1: Sau khi hoàn thành nhiệm vụ cấp 60, đến tìm Bang chủ Hà Nhân Ngã, xin quay lại Cái Bang.
 15638	Bước 2: Đóng 50000 lượng, quay lại Cái Bang.
-15639	Đả cẩu Bổng của bổn bang đã vang danh thiên hạ. Tất cả các loại binh khí côn, roi, dây ở dây đều có đầy đủ cả 
+15639	Đả cẩu Bổng của bổn bang đã vang danh thiên hạ. Tất cả các loại binh khí côn, roi, dây… ở dây đều có đầy đủ cả 
 15640	Bang chủ có lệnh: Binh khí của bổn môn không được bán cho người ngoài
 15641	Tất cả các dược phẩm ổ đây đều do huynh đệ cái bang tự bào chế cả 
 15642	Bang chủ có lệnh: Dược phẩm của bổn môn không được bán cho người ngoài

@@ -398,7 +398,7 @@ tbConfig[23] = --一个细节
 	szName = "Lễ quan giới thiệu hoạt động_2",
 	nStartDate = nil,
 	nEndDate  = nil,
-	tbMessageParam = {"<npc>Chào mừng ngày hội bóng đá lớn nhất hành tinh, trong khoảng 11/06/2010  0h ngày 28/06/2010, quý đồng đạo có thể tham gia các hoạt động với nhiều phần thưởng hấp dẫn"},
+	tbMessageParam = {"<npc>Chào mừng ngày hội bóng đá lớn nhất hành tinh, trong khoảng 11/06/2010 – 0h ngày 28/06/2010, quý đồng đạo có thể tham gia các hoạt động với nhiều phần thưởng hấp dẫn"},
 	tbCondition = 
 	{
 	},

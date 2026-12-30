@@ -21,7 +21,7 @@ function main()
 end;
 
 function L60_talk1()
-	Talk(2,"L60_talk2","Nằm đó Tiểu Tần-- cũng là Sư tổ của ngươi, là Tổ sư sáng lập Thúy Yên môn, bị người mình yêu bỏ rơi nên đau khổ mà tự vẫn. Còn cái kẻ phụ tình phụ nghĩa chính là đại ca của ta. Tiểu Chân không cam tâm bị bỏ rơi, nghe được tung tích của gia môn ta nên muốn đối diện chất vấn sự bội ước của đại ca ta, vô tình phát hiện được sự thật.","Hoá ra  đại ca ta vốn có một thê tử bị bệnh nằm liệt giường, do có hôn ước trước. Còn Tiểu Chân sau này mới quen biết, ban đầu huynh ấy muốn từ hôn nhưng vì một lần ngoài ý muốn mà toàn thân bị bại liệt. Đại ca không dám mở miệng từ hôn, đành phải phụ lòng Tiểu Chân. Tiểu Chân sau khi biết sự thật tuy không biết hận đại ca ta nữa nhưng từ đó con tim trở thành băng giá.")
+	Talk(2,"L60_talk2","Nằm đó Tiểu Tần-- cũng là Sư tổ của ngươi, là Tổ sư sáng lập Thúy Yên môn, bị người mình yêu bỏ rơi nên đau khổ mà tự vẫn. Còn cái kẻ phụ tình phụ nghĩa chính là đại ca của ta. Tiểu Chân không cam tâm bị bỏ rơi, nghe được tung tích của gia môn ta nên muốn đối diện chất vấn sự bội ước của đại ca ta, vô tình phát hiện được sự thật.","Hoá ra … đại ca ta vốn có một thê tử bị bệnh nằm liệt giường, do có hôn ước trước. Còn Tiểu Chân sau này mới quen biết, ban đầu huynh ấy muốn từ hôn nhưng vì một lần ngoài ý muốn mà toàn thân bị bại liệt. Đại ca không dám mở miệng từ hôn, đành phải phụ lòng Tiểu Chân. Tiểu Chân sau khi biết sự thật tuy không biết hận đại ca ta nữa nhưng từ đó con tim trở thành băng giá.")
 end;
 
 function L60_talk2()
@@ -37,7 +37,7 @@ function L60_talk4()
 end;
 
 function L60_talk5()
-	Talk(3,"L60_talk6","Không sai! Ta ở trong này ngày chờ đêm đợi chỉ hy vọng một ngày nàng chấp nhận ta, đến nay, đến nay ta vẫn còn mong đợi nàng! Tuy là Xuân Hương kêu ta đến, nàng là a hoàn thân thích của Tiểu Chân, như vậy có thể nói Tiểu Chân đã tha thứ cho ta! Ngươi.... ngươi hãy lập tức dắt ta đi gặp nàng! ","Lão bá! Ông đã nhiều năm rồi không ra khỏi cốc nên không biềt bên ngoài thật sự đã thay đổi, Tiểu Chân mà ông nói chính là sư tổ của sư môn, người đã không còn nữa! ","Ngươi nói cái gì? Làm sao có thể chứ? Tại sao nàng lại Ta khổ sở đợi nàng bao nhiêu năm, mà nàng không gặp ta một lần mà đã ra đi, ta không bao giờ được gặp nàng nữa rồi, hu hu.....")
+	Talk(3,"L60_talk6","Không sai! Ta ở trong này ngày chờ đêm đợi chỉ hy vọng một ngày nàng chấp nhận ta, đến nay, đến nay ta vẫn còn mong đợi nàng! Tuy là Xuân Hương kêu ta đến, nàng là a hoàn thân thích của Tiểu Chân, như vậy có thể nói Tiểu Chân đã tha thứ cho ta! Ngươi.... ngươi hãy lập tức dắt ta đi gặp nàng! ","Lão bá! Ông đã nhiều năm rồi không ra khỏi cốc nên không biềt bên ngoài thật sự đã thay đổi, Tiểu Chân mà ông nói chính là sư tổ của sư môn, người đã không còn nữa! ","Ngươi nói cái gì? Làm sao có thể chứ? Tại sao nàng lại …Ta khổ sở đợi nàng bao nhiêu năm, mà nàng không gặp ta một lần mà đã ra đi, ta không bao giờ được gặp nàng nữa rồi, hu hu.....")
 end;
 
 function L60_talk6()

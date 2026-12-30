@@ -1,5 +1,5 @@
 ﻿ParentTaskId	TaskId	MinLevel	MaxLevel	Value	Text	Title	Desc
-1001	1050	20	30	10	<color=red>Ngạo Vân Tông<color> ở Phượng Tường <color=red> (198,206)<color> cho bạn biết gần đây trên giang hồ xuất hiện một bộ Bảo giáp <color=red>Thiên Hoàng Long Khí<color>, người có bộ giáp này sẽ có sức mạnh vô thượng. Thiên Long Tự có <color=red>Si Tăng<color>, y biết được nhiều bí mật, có lẽ y biết tin tức liên quan đến Thiên Hoàng Long Khí.	Long Khí xuất hiện	Giang hồ xuất hiện một bộ Khải giáp tuyệt thế.... Thiên Hoàng Long Khí. Người đoạt được bộ giáp này sẽ có sức mạnh rất lớn. Ngạo Văn Tông bảo bạn dò thám tung tích. Ngạo Vân Tông bảo bạn điều tra tung tích Thiên Hoàng Long Khí. Thiên Hoàng Long Khí có liên quan mật thiết với cái chết của Nhạc Phi Tường quân 
+1001	1050	20	30	10	<color=red>Ngạo Vân Tông<color> ở Phượng Tường <color=red> (198,206)<color> cho bạn biết gần đây trên giang hồ xuất hiện một bộ Bảo giáp <color=red>Thiên Hoàng Long Khí<color>, người có bộ giáp này sẽ có sức mạnh vô thượng. Thiên Long Tự có <color=red>Si Tăng<color>, y biết được nhiều bí mật, có lẽ y biết tin tức liên quan đến Thiên Hoàng Long Khí.	Long Khí xuất hiện	Giang hồ xuất hiện một bộ Khải giáp tuyệt thế.... Thiên Hoàng Long Khí. Người đoạt được bộ giáp này sẽ có sức mạnh rất lớn. Ngạo Văn Tông bảo bạn dò thám tung tích. Ngạo Vân Tông bảo bạn điều tra tung tích Thiên Hoàng Long Khí. Thiên Hoàng Long Khí có liên quan mật thiết với cái chết của Nhạc Phi Tường quân… 
 1001	1050	20	30	20	Đến Thiên Long Tự <color=red> Đại Lý<color> tìm Si Tăng<color=red> (167,176)<color> hỏi thăm tin tức của Long Khí.		
 1001	1050	20	30	30	Đối thoại với Si Tăng. Si Tăng muốn có <color=red>Thiên Tàn Địa Khuyết Đồ phổ<color> mới nói ra lai lịch của Long Khí.		
 1001	1050	20	30	40	Ra ngoài <color=red> Thiên Long Tự<color> đánh bại Tàng Bảo khách, lấy được 5 cuốn <color=red> Thiên Tàn Địa Khuyết Đồ phổ<color>.		
@@ -54,7 +54,7 @@
 1001	1053	50	60	40	Sau khi trả lời chính xác toàn bộ vấn đề, tiếp tục đối thoại với Hỗn Hỗn.		
 1001	1053	50	60	50	Hỗn Hỗn rất thích bạn. Hắn bảo bạn thích sát<color=red>Nguyên Soái<color> của cả Tống và Kim. Thì ra hắn là kẻ đòn sóc 2 đầu.		
 1001	1053	50	60	60	Nhiệm vụ hoàn thành, Hỗn Hỗn cho bạn biết kẻ năm xưa đã chủ mưu giết Nhạc Nguyên Soái là<color=red>Tề Tức Phong?208,160)<color>.		
-1001	1053	50	60	70	Đến <color=red>Lâm An<color> tìm được sát thủ Tề Tức Phong<color=red> (208,160)<color> nhưng sao lại hạ thủ hắn quá dễ dàng. Chẳng lẽ		
+1001	1053	50	60	70	Đến <color=red>Lâm An<color> tìm được sát thủ Tề Tức Phong<color=red> (208,160)<color> nhưng sao lại hạ thủ hắn quá dễ dàng. Chẳng lẽ…		
 1001	1053	50	60	80	Quay lại<color=red>Phượng Tường<color> tìm Ngạo Vân Tông<color=red> (198,206)<color> xin chỉ thị.		
 1001	1053	50	60	1000	Nhiệm vụ hoàn thành! Ngạo Vân Tông nói muốn đích thân điều tra.Hoàn thành nhiệm vụ! 		
 1002	1054	20	30	10	<color=red>Lâm An<color>Liễu Nam Vân<color=red> (171,190)<color>nói: Nghe nói Ngư dân Dương Châu trong 1 đêm mưa gió bão bùng phát hiện dưới đáy biển xuất hiện cảnh tượng kỳ dị, cần phải điều tra.	Thần Binh Sạ Hiện	Dương Châu phồn hoa náo nhiệt, ban đêm bốn bề rực rỡ, thật là một nơi an bình. Nhưng... 

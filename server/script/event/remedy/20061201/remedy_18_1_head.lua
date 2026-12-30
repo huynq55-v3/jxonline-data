@@ -68,5 +68,5 @@ end;
 
 
 function onExit() 
-Say(" lễ quan # trên thế giới này thật là một dạng thước nuôi trăm dạng người a  tặng không đích kinh nghiệm cũng không muốn . ", 0); 
+Say(" lễ quan # trên thế giới này thật là một dạng thước nuôi trăm dạng người a …… tặng không đích kinh nghiệm cũng không muốn . ", 0); 
 end;

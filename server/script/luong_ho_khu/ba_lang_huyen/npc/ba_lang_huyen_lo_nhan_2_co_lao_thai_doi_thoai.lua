@@ -9,7 +9,7 @@ function main(sel)
 		Say("Con trai lão đi đánh cá 3 ngày không thấy về. Lão già rồi, không thể đi tìm được. Cháu có thể giúp lão ra hồ tìm nó được không?",2,"Giúp /yes","Không giúp /no")
 	elseif(UTask_world19 == 1) then
 		if(HaveItem(182) == 1) then
-			Talk(2, "", "Đây chẳng phải là ngọc bội của con lão? Lẽ nàolẽ nào huhuhu..., con của lão chết thảm quá, thử hỏi một bà già như lão sẽ sống sao đây", "Cảm ơn cháu đã giúp lão tìm được miếng ngọc bội này, nhìn nó ta có cảm giác con trai ta đang ở bên cạnh! Bức thư pháp này là của gia truyền, lão thì một chữ cũng không biết, thôi thì tặng cháu vậy. Huhuhu")
+			Talk(2, "", "Đây chẳng phải là ngọc bội của con lão? Lẽ nào…lẽ nào… huhuhu..., con của lão chết thảm quá, thử hỏi một bà già như lão sẽ sống sao đây……", "Cảm ơn cháu đã giúp lão tìm được miếng ngọc bội này, nhìn nó ta có cảm giác con trai ta đang ở bên cạnh! Bức thư pháp này là của gia truyền, lão thì một chữ cũng không biết, thôi thì tặng cháu vậy. Huhuhu……")
 			DelItem(182)
 			AddEventItem(183)
 			SetTask(47, 2)
@@ -18,7 +18,7 @@ function main(sel)
 			AddRepute(4)		-- 加声望6点
 			Msg2Player("Thanh thế giang hồ của bạn tăng 4 điểm ")
 		else
-			Talk(1,"","Bến đò ở phía Đông thị trấn, các ngư dân thường cập thuyền ở đó, nếu chấu thấy nó thì nói với nó ta ở nhà rất mong nó về! Khụ.khụ")
+			Talk(1,"","Bến đò ở phía Đông thị trấn, các ngư dân thường cập thuyền ở đó, nếu chấu thấy nó thì nói với nó ta ở nhà rất mong nó về! Khụ….khụ…")
 		end
 	else				-- 非任务对话
 		if (random(0,1) == 0) then
@@ -30,7 +30,7 @@ function main(sel)
 end;
 
 function yes()
-	Talk(1,"","Cháu thấy đấy! Ta đã già cả rồi, quên nói cho chấu biết con ta hình dáng thế nào,khụ khụtrên cổ nó có đeo một miếng ngọc bội, rất dễ nhận ra. ")
+	Talk(1,"","Cháu thấy đấy! Ta đã già cả rồi, quên nói cho chấu biết con ta hình dáng thế nào,khụ khụ……trên cổ nó có đeo một miếng ngọc bội, rất dễ nhận ra. ")
 	SetTask(47, 1)
 	AddNote("Tiếp nhận nhiệm vụ: Con trai của Cổ Lão Thái đi đánh cá 3 ngày không về, giúp bà lão ra bến tàu tìm cậu ta. ")
 	Msg2Player("Tiếp nhận nhiệm vụ: Con trai của Cổ Lão Thái đi đánh cá 3 ngày không về, giúp bà lão ra bến tàu tìm cậu ta. ")

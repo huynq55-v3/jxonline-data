@@ -42,7 +42,7 @@ function ComputePendantWorth(nCount)
 			wnum = wnum + 1
 
 			if (wnum > 1) then	--只能放一件装备
-				Talk(1,"GiveUIForThing","<#> Ngươi đưa cái quái gì thế?")
+				Talk(1,"GiveUIForThing","<#> Ngươi đưa cái quái gì thế?……")
 				return nil
 			end
 			det = d

@@ -22,7 +22,7 @@ function main()
 	elseif (UTask_em == 70*256) then   						--已出师
 		Talk(1,"","Rảnh rỗi hãy vể thăm tỷ muội ta!")
 	else
-		Talk(1,"",".Đình tiền tạc dạ nhất chi mai")
+		Talk(1,"","….Đình tiền tạc dạ nhất chi mai")
 	end
 end;
 

@@ -337,7 +337,7 @@ function enter_anbang()
 		tinsert(tab_ab_content, "Ta muốn mua "..ab_detail[i][1].." ("..ab_detail[i][3].." điểm cống hiến) /#tong_ab_get("..i..")");
 	end;
 	tinsert(tab_ab_content, "Rời khỏi/tong_cancel");
-	Say("Tế Đàn:  Ha ha hagần đây, bang hội đã phỏng chế được bộ trang bị an bang, tuy chỉ là mô phỏng, nhưng hiệu quả của nó cũng không thua gì bộ an bang thật, ngoài ra, khi dùng chung với bộ an bang thật vẫn có thể kích hoạt được như thường. Ngươi có muốn mua không?",
+	Say("Tế Đàn:  Ha ha ha…gần đây, bang hội đã phỏng chế được bộ trang bị an bang, tuy chỉ là mô phỏng, nhưng hiệu quả của nó cũng không thua gì bộ an bang thật, ngoài ra, khi dùng chung với bộ an bang thật vẫn có thể kích hoạt được như thường. Ngươi có muốn mua không?",
 	getn(tab_ab_content), tab_ab_content);
 end;
 

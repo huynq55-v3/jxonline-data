@@ -589,7 +589,7 @@ function divorce_yes()
 		His_world67 = SetByte(His_world67,2,His_DivorceTimes)						-- 离婚次数写入
 		His_world67 = SetBit(His_world67,24,0)											-- 婚姻状态
 --Msg2Player("His_world67="..His_world67)
-		OtherPlayer_talk(His_ID,"Nếu vậyHiện tại hôn nhân của hai ngươi đã được hủy bỏ! Ngươi đã khôi phục tự do rồi.")		-- 为双方发离婚消息
+		OtherPlayer_talk(His_ID,"Nếu vậy…Hiện tại hôn nhân của hai ngươi đã được hủy bỏ! Ngươi đã khôi phục tự do rồi.")		-- 为双方发离婚消息
 		Her_repute = OtherPlayer(Her_ID,GetRepute)				-- 女方相关处理
 		if (Her_repute > 10) then Her_repute = 10 end
 		OtherPlayer(Her_ID,AddRepute,-1 * Her_repute)								-- 减女方声望10点(不足10点则降为0)
@@ -601,7 +601,7 @@ function divorce_yes()
 
 		OtherPlayer(His_ID,SetTask,67,His_world67)
 		OtherPlayer(Her_ID,SetTask,67,Her_world67)
-		OtherPlayer_talk(Her_ID,"Nếu vậyHiện tại hôn nhân của hai ngươi đã được hủy bỏ! Ngươi đã khôi phục tự do rồi.")
+		OtherPlayer_talk(Her_ID,"Nếu vậy…Hiện tại hôn nhân của hai ngươi đã được hủy bỏ! Ngươi đã khôi phục tự do rồi.")
 	else
 		Talk(1,"","Ngươi chưa mang đủ phí thủ tục, cần phải có 5 vạn lượng làm thủ tục!")
 	end

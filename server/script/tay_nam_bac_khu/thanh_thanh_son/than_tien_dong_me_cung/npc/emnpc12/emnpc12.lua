@@ -21,7 +21,7 @@ function main()
 		AddNote("Đánh bại được linh thú, nhận nhiệm vụ đến tiêu cục mang bức tranh Phù dung cẩm kê về ")
 		Msg2Player("Cao nhân yêu cầu mang bức tranh Phù dung cẩm kê về đổi Khúc phổ Bách Điểu Triều Phụng ")
 	elseif ((UTask_em == 40*256+60) and (HaveItem(21) == 1)) then						--得到芙蓉锦鸡图
-		Talk(6, "select", "Đây là 'Phù Dung Cẩm Kê Đồ' mà ngươi cần.", "Đây quả là bản gốc của tiền nhân. Ha ha haTa ngày đêm tìm kiếm, cuối cùng mới có được!", "Hiện giờ tiên sinh có thể đưa khúc phổ 'Bách Điểu Triều Phụng' cho ta không?", "Cái này...", "Tiên sinh là cao nhân tiền bối, nói phải giữ lời, nếu không sẽ bị thiên hạ chê cười.", "Ta không nói là không đưa. Này là khúc phổ, ngươi cầm lấy đi!")
+		Talk(6, "select", "Đây là 'Phù Dung Cẩm Kê Đồ' mà ngươi cần.", "Đây quả là bản gốc của tiền nhân. Ha ha ha…Ta ngày đêm tìm kiếm, cuối cùng mới có được!", "Hiện giờ tiên sinh có thể đưa khúc phổ 'Bách Điểu Triều Phụng' cho ta không?", "Cái này...", "Tiên sinh là cao nhân tiền bối, nói phải giữ lời, nếu không sẽ bị thiên hạ chê cười.", "Ta không nói là không đưa. Này là khúc phổ, ngươi cầm lấy đi!")
 	elseif ((UTask_em == 40*256+80) and (HaveItem(22) == 0)) then
 		AddEventItem(22)
 		Talk(3,"","Không thấy Khúc phổ ư? Tại ngươi không tự lấy, không thể trách ta được ","Tiền bối cao nhân mà lại lường gạt đồ của hậu bối như vậy, nếu tin này mà lan truyền ra ngoài thì thanh danh người sẽ. ","Thôi được rồi, ta sợ ngươi rồi, mau cầm Khúc Phổ rồi đi mau ")

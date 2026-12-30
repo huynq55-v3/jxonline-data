@@ -43,7 +43,7 @@ local myCamp = nt_getCamp()
 			Talk(1,"","Cái tên bắt cóc con của ta vẫn còn sống sờ sờ. Nếu như ta bắt được hắn thì ta sẽ phế hết xương cốt của hắn, sau đó dùng thân thể của hắn để luyện 'Tri thù độc'. Ta sẽ làm cho hắn đau đớn, muốn chết không được, muốn sống không xong!")
 		end
 	else
-		Talk(1,"","Không biết con trai ta bây giờ sao rồi, có được bình an vô sự không.")
+		Talk(1,"","Không biết con trai ta bây giờ sao rồi, có được bình an vô sự không….")
 	end
 
 end;

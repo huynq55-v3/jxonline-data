@@ -20,7 +20,7 @@ function select()
 end
 
 function reason()
-	Talk(2, "prise", "Tu mười năm mới được ngồi chung thuyền, tu trăm năm mới nằm chung gối, đã là vợ chồng đó là duyên phận, lão hãy về làm hòa với vợ đi.","..ừm, thôi Được!cũng là vợ chồng già cả rồi, ta sẽ không cãi nhau với vợ nữa.")
+	Talk(2, "prise", "Tu mười năm mới được ngồi chung thuyền, tu trăm năm mới nằm chung gối, đã là vợ chồng đó là duyên phận, lão hãy về làm hòa với vợ đi.","…..ừm, thôi Được!cũng là vợ chồng già cả rồi, ta sẽ không cãi nhau với vợ nữa.")
 end;
 
 function prise()

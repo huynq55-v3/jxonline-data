@@ -157,7 +157,7 @@ end
 
 -- 回到朱仙镇与云儿的对话
 function task_level30_07()
-	Talk(9,"task_level30_08","Ngươi vội vã quay lại tìm ta có việc gì?","Ta đến hỏi thăm hành tung 1 người con gái.","Cô gái nào khiến ngươi điên đảo thế?","Hiểu lầm rồi! Người đó là Thái Nghê vợ trước của Tiêu sư Hạ Hầu Phục.","Ngươi muốn biết chuyện gì?","......","Ngươi hãy đến Long Tuyền thôn tìm <color=yellow>Phó Lôi Thư<color>, Y tự xưng là Giang Nam Vạn Sự Thông, cả vùng Giang Nam chuyện gì cũng biết.","Có người như thế ư? Để ta đi xem thử.","Lần sau đừng đi tay không đến!");
+	Talk(9,"task_level30_08","Ngươi vội vã quay lại tìm ta có việc gì?","Ta đến hỏi thăm hành tung 1 người con gái.","Cô gái nào khiến ngươi điên đảo thế?","Hiểu lầm rồi! Người đó là Thái Nghê vợ trước của Tiêu sư Hạ Hầu Phục.","Ngươi muốn biết chuyện gì?",".....….","Ngươi hãy đến Long Tuyền thôn tìm <color=yellow>Phó Lôi Thư<color>, Y tự xưng là Giang Nam Vạn Sự Thông, cả vùng Giang Nam chuyện gì cũng biết.","Có người như thế ư? Để ta đi xem thử.","Lần sau đừng đi tay không đến!");
 end
 
 -- 与云儿的对话结束后，改变任务变量并且弹出任务面版
@@ -340,7 +340,7 @@ end
 
 -- 告诉玩家下一步应怎样做
 function task_level40_08()
-	Talk(2,0,"......","Sợi dây chuyền có bí mật gì đó...... Hay là tìm <color=yellow>ông già giữ đồ<color> hỏi thăm lai lịch của 'Thiên Hoàng Long Khí'.");
+	Talk(2,0,".....….","Sợi dây chuyền có bí mật gì đó...... Hay là tìm <color=yellow>ông già giữ đồ<color> hỏi thăm lai lịch của 'Thiên Hoàng Long Khí'.");
 end
 
 
@@ -438,7 +438,7 @@ local curCamp = nt_getCamp()
 		Msg2Player("Bạn nhận được 350.000 điểm kinh nghiệm");
 	end
 	
-	Talk(8,"","Ngươi......Tại sao ngươi lại truy sát ta?","Rất đơn giản! Ta muốn lấy 'Bàn Long Côi' của ông","Hừ......Thì ra là vì thứ này.","Rất tiếc một tháng trước đã bị Hoàn Nhan Hùng Khang cướp đi......","Hoàn Nhan Hùng Khang?","Là Quốc sư Đại Kim Hoàn Nhan Hùng Khang! Có bản lĩnh thì hãy đến tìm hắn!","......","Sợ gì chứ! Ta sẽ đến <color=yellow>Thiên Nhẫn Giáo<color> xem thử!");
+	Talk(8,"","Ngươi......Tại sao ngươi lại truy sát ta?","Rất đơn giản! Ta muốn lấy 'Bàn Long Côi' của ông","Hừ......Thì ra là vì thứ này.","Rất tiếc một tháng trước đã bị Hoàn Nhan Hùng Khang cướp đi......","Hoàn Nhan Hùng Khang?","Là Quốc sư Đại Kim Hoàn Nhan Hùng Khang! Có bản lĩnh thì hãy đến tìm hắn!",".....….","Sợ gì chứ! Ta sẽ đến <color=yellow>Thiên Nhẫn Giáo<color> xem thử!");
 end
 
 
@@ -458,7 +458,7 @@ end
 
 -- 在龙门镇与端木清的对话
 function task_level60_03()
-	Talk(10,"task_level60_03_01","Cô là Tả Hộ sứ của Thiên Nhẫn Giáo muội muội của Đoan Mộc Duệ?","Hừ, chắc là anh ta bảo ngươi đến phải không? Ngươi về nói với huynh ấy, ta không bao giờ trở về!","......","Tuy anh cô bảo ta đến, nhưng y không có bảo cô quay về.","Vậy ngươi đến đây làm gì?","Ta muốn biết tung tích của Hoàn Nhan Hùng Khang.","Ngươi tìm Hùng Khang để làm gì?","Vì trong tay hắn có món đồ ta cần.","Hà? Việc đó còn phải xem ngươi có khả năng lấy món đồ trong tay hắn không.","Ta phải làm thế nào mới có thể gặp y?");
+	Talk(10,"task_level60_03_01","Cô là Tả Hộ sứ của Thiên Nhẫn Giáo muội muội của Đoan Mộc Duệ?","Hừ, chắc là anh ta bảo ngươi đến phải không? Ngươi về nói với huynh ấy, ta không bao giờ trở về!",".....….","Tuy anh cô bảo ta đến, nhưng y không có bảo cô quay về.","Vậy ngươi đến đây làm gì?","Ta muốn biết tung tích của Hoàn Nhan Hùng Khang.","Ngươi tìm Hùng Khang để làm gì?","Vì trong tay hắn có món đồ ta cần.","Hà? Việc đó còn phải xem ngươi có khả năng lấy món đồ trong tay hắn không.","Ta phải làm thế nào mới có thể gặp y?");
 end
 
 -- 对话扩展
@@ -470,7 +470,7 @@ end
 function task_level60_04()
 	if (GetLevel() >= 60) then
 		nt_setTask(1003,409)
-		Talk(2,"task_level60_05","Tên không biết trời cao đất rộng đang ở <color=yellow> Linh Cốc động<color>, ngươi đến lấy thủ cấp hắn về cho ta.","......");
+		Talk(2,"task_level60_05","Tên không biết trời cao đất rộng đang ở <color=yellow> Linh Cốc động<color>, ngươi đến lấy thủ cấp hắn về cho ta.",".....….");
 	else
 		nt_setTask(1003,408)
 		Talk(1,"","Hừ! Ngươi dựa vào cái gì mà muốn giết Liêu Định? Đừng vọng tưởng! Đến <color=yellow> cấp 60<color> hãy quay lại đây!");
@@ -493,12 +493,12 @@ function task_level60_06()
 	AddExp_Skill_Extend(800000)
 	Msg2Player("Bạn nhận được 800.000 điểm kinh nghiệm!");
 	
-	Talk(10,"",":......",".....Chẳng ngờ Liêu Định ta......cuối cùng chết dưới tay người Tống!","Liêu tướng quân, ta với ngươi vốn không thù không oán, nhưng vì thủ cấp ngươi có thể giúp ta có được món đồ đang cần.","Ha ha......Ta chẳng ngờ đầu của Liêu Định ta chỉ đáng đổi một vật gì thôi sao?","Bàn Long Côi trong Thiên Hoàng Long Khí.",":......","Bạn trẻ......Lời của bọn Kim không đáng tin......","Thiên Hoàng Long Khí mà ngươi muốn tìm...một khi tập hợp đủ có thể giúp Đại Tống đoạt lại giang sơn, cũng có thể giúp Đại Kim xâm chiếm đại giang nam bắc, bá tánh sinh linh đồ thán!"," Tà chính xưa nay vốn không đội trời chung! Thật uổng cho ngươi.....","......");
+	Talk(10,"",":......",".....Chẳng ngờ Liêu Định ta......cuối cùng chết dưới tay người Tống!","Liêu tướng quân, ta với ngươi vốn không thù không oán, nhưng vì thủ cấp ngươi có thể giúp ta có được món đồ đang cần.","Ha ha......Ta chẳng ngờ đầu của Liêu Định ta chỉ đáng đổi một vật gì thôi sao?","Bàn Long Côi trong Thiên Hoàng Long Khí.",":......","Bạn trẻ......Lời của bọn Kim không đáng tin......","Thiên Hoàng Long Khí mà ngươi muốn tìm...một khi tập hợp đủ có thể giúp Đại Tống đoạt lại giang sơn, cũng có thể giúp Đại Kim xâm chiếm đại giang nam bắc, bá tánh sinh linh đồ thán!"," Tà chính xưa nay vốn không đội trời chung! Thật uổng cho ngươi.....",".....….");
 end
 
 -- 玩家战胜了廖定之后回到龙门镇与端木清的对话
 function task_level60_07()
-	Talk(11,"task_level60_08","?ném đầu Liêu Định xuống đất?","Đây là đầu của Liêu Định.","Rất tốt! Quả nhiên không phụ lòng ta.","Đừng nhiều lời! Hoàn Nhan Hùng Khang hiện đang ở đâu?","Hùng Khang đang bận, tạm thời không thể gặp hắn được.","Ngươi giỡn với ta hả?","Ha ha...... Ngươi tưởng bổn cô nương là kẻ hai lời sao? Thật ra Hùng Khang đã sớm biết ngươi muốn gì.","Vậy là ý gì?","Y biết được ngươi là người dám bán mạng vì Đại Kim, cho nên dặn ta tặng ngươi món đồ này.","Nhớ lấy! Sau này làm việc cho Đại Kim sẽ không thiệt thòi đâu. Ha! Ha! Ha!","......");
+	Talk(11,"task_level60_08","?ném đầu Liêu Định xuống đất?","Đây là đầu của Liêu Định.","Rất tốt! Quả nhiên không phụ lòng ta.","Đừng nhiều lời! Hoàn Nhan Hùng Khang hiện đang ở đâu?","Hùng Khang đang bận, tạm thời không thể gặp hắn được.","Ngươi giỡn với ta hả?","Ha ha...... Ngươi tưởng bổn cô nương là kẻ hai lời sao? Thật ra Hùng Khang đã sớm biết ngươi muốn gì.","Vậy là ý gì?","Y biết được ngươi là người dám bán mạng vì Đại Kim, cho nên dặn ta tặng ngươi món đồ này.","Nhớ lấy! Sau này làm việc cho Đại Kim sẽ không thiệt thòi đâu. Ha! Ha! Ha!",".....….");
 end
 
 -- 玩家得到磐龙瑰，邪教主线正式结束

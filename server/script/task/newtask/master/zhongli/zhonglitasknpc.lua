@@ -98,7 +98,7 @@ function hanjiangdudiaosou()
 			..name.."<#>:Lão Tiền Bối! Bang chủ đã sớm điều tra biết ông đang giữ nó! Ta không muốn làm ông tổn thương. <enter> Ha! Ha! Tiếng đồn về ngươi quả không sai. Long Đoạn đang ở trong tay ta, xem ngươi bản lĩnh ra sao!<enter>"
 			..name.."<#>: Xin ông hãy giao ra. <enter> Nhớ năm xưa Chung Dương Nhị Vương tung hoành giang Động Đình hồ, binh hùng tướng mạnh, định thay đổi thế đạo tàn khốc này. Nhưng đến cuối cùng cũng thất bại? Có những chuyện là ý trời, ý trời không thể thay đổi! <enter>"
 			..name.."<#>:Lão Tiền Bối! Chuyện sau này để sau này hãy nói. Bây giờ ông giao Long Đoạn ra, ta có thể bảo đảm tính mạng của ông.<enter> Ha ha ha! Ta sống không bao lâu nữa, cái mạng già này thì có đáng gì? <enter>"
-			..name.."<#>: Ông.!<enter> Muốn Long Đoạn thì hãy đến đáy Mê cung Động Đình hồ, ta sẽ đợi ở đó!",
+			..name.."<#>: Ông….!<enter> Muốn Long Đoạn thì hãy đến đáy Mê cung Động Đình hồ, ta sẽ đợi ở đó!",
 			1, "Kết thúc đối thoại/middlefinish6")
 	elseif ( Uworld1002 >= 220 ) then
 		Describe(name.."<#>: Hàn lão tiền bối xin bảo trọng, ta về sẽ thay ông nói. <enter>"..DescLink_HanJiangDuDiaoSou.."<#>: Không cần đâu! Bạn trẻ hãy nhớ lấy: ngày nào Long Khí có đủ bộ, thiên hạ sẽ đại loạn. <enter>"

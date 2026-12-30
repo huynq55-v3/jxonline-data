@@ -20,7 +20,7 @@ function main()
    elseif(Uworld122 >=20) and (Uworld122 < 30)then
    	Talk(1,"","Đi tìm Huyền Nan đi... ")
    elseif(Uworld122 == 30)then
-   	Talk(5,"Uworld122_alow","Đại sư! Huyền Nan đaị sư không nghe ta khuyên giải. Ta đi qua Hoa Sơn thấy rất nhiều cao thủ của Kim quốc mai phục, e rằng có âm mưu gì đó.","Ngươi thấy thật chứ?","Tuyệt không nói dối! ","ÔiNgươi hãy đi nói các đệ tử Đạt ma Viện đừng đánh nhau nữa. Đây là lệnh bài của ta. Nếu thật sự là quân Kim, hy vọng có thể giúp tiểu tự diệt chúng.","Tại hạ xin tuân lệnh.")
+   	Talk(5,"Uworld122_alow","Đại sư! Huyền Nan đaị sư không nghe ta khuyên giải. Ta đi qua Hoa Sơn thấy rất nhiều cao thủ của Kim quốc mai phục, e rằng có âm mưu gì đó.","Ngươi thấy thật chứ?","Tuyệt không nói dối! ","Ôi……Ngươi hãy đi nói các đệ tử Đạt ma Viện đừng đánh nhau nữa. Đây là lệnh bài của ta. Nếu thật sự là quân Kim, hy vọng có thể giúp tiểu tự diệt chúng.","Tại hạ xin tuân lệnh.")
 	elseif (Uworld122 == 50) and (HaveItem(392) == 0) then
    	Talk(1,"","Thí chủ đã để quên mất lệnh bài nơi lão nạp đây, không có nó e đệ tử Thiếu Lâm không tin")
    	AddEventItem(392)

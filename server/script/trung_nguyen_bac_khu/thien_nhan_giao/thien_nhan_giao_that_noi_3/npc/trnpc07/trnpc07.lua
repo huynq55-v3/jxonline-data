@@ -20,7 +20,7 @@ function main()
 		elseif (UTask_tr > 40*256) and (UTask_tr < 50*256) then					--已经接到40级任务，尚未完成
 			Talk(1,"","Tin báo <color=Red>Liệu Kỳ<color> đã đến <color=Red>Tỏa Vân Động<color> ở Kiếm Các Thục Đạo, địa hình ở đó rất phức tạp, ngươi có thể đưa ít tiền để <color=Red>Ô Đàn Chủ<color> đưa ngươi đi, hãy đi nhanh đi!")
 		else							--已经完成40级任务，尚未出师
-			Talk(1,"","Những kẻ phản bội bổn giáo, ha haTa quyết cho bọn chúng sống không Được!chết cũng không xong!")
+			Talk(1,"","Những kẻ phản bội bổn giáo, ha ha…Ta quyết cho bọn chúng sống không Được!chết cũng không xong!")
 		end
 	elseif (UTask_tr >= 70) then							--已经出师
 		Talk(1,"","Nghĩ kỹ chưa? Muốn ở lại đây, hay Nam hạ Trung Nguyên?")

@@ -17,7 +17,7 @@ Tips = {
 	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  Tống Kim chiến dịch: mỗi tuần một chiến dịch. Kết quả của mỗi chiến dịch sẽ quyết định khu vực, quy tắc, độ khó...cho chiến dịch tiếp theo",
 	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  Tăng thêm <color=green>tích lũy<color>, điểm tích lũy dùng mua chiến cụ Tống Kim, bảo vật trong trò chơi, điểm số kinh nghiệm.",
 	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  Có <color=green>danh hiệu quan<color>, khi tích lũy người chơi đạt đến độ nhất định, sẽ có danh hiệu quan như hiệu úy, tướng quân, nguyên soái..., đồng thời người chơi phải hiểu rõ các quy tắc, bên phe địch không những phải giết chết NPC nguyên soái, còn phải giết nguyên soái người chơi nữa.",
-	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  <color=green>hệ thống đánh giá<color>, thể hiện trình độ của người chơi, <color=red>10 người cao nhất<color> sẽ được hệ thống tặng các phần thưởng như kháng tính, may mắn, kinh nghiệm ",
+	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  <color=green>hệ thống đánh giá<color>, thể hiện trình độ của người chơi, <color=red>10 người cao nhất<color> sẽ được hệ thống tặng các phần thưởng như kháng tính, may mắn, kinh nghiệm… ",
 	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  Hứng thú hơn còn có<color=green> khí thế chiến trường<color>. Chúng ta đã thiết lập nhiều đặc sắc trong chiến trường, ví dụ đạo cụ triệu gọi binh sĩ, gia tăng trạng thái năng lực, thậm chí còn xuất hiện trường hợp chủ tướng khiêu chiến nữa.",
 	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n  Giết chết NPC hoặc người chơi, thậm chí<color=green>nhặt được vật phẩm<color> sẽ nhận được tích lũy tương ứng.",
 	"<#> <color=yellow>Bản sửa đổi Tống Kim<color>:\n <color=green>liên trảm<color> ý nghĩa là trước khi bạn chết đã giết được bao nhiêu người chơi.",
@@ -43,7 +43,7 @@ Tips = {
 	"<#> <color=yellow>Hệ thống nhiệm vụ<color>:\n Hoàn thành liên tục <color=red>20<color> nhiệm vụ tính <color=red>1<color> chuỗi, hoàn thành <color=red>20<color> chuỗi tính <color=red>1<color> vòng, chuỗi và vòng đều có phần thưởng tương ứng.",
 	"<#> <color=yellow>Hệ thống nhiệm vụ<color>:\n Phần thưởng nhiệm vụ không còn hình thức cố định mà sẽ cung cấp <color=red>3<color> loại phần thưởng cho người chơi chọn lựa, người chơi có thể dựa theo tình huống mà chọn phần thưởng thích hợp nhất.",
 	"<#> <color=yellow>Hệ thống nhiệm vụ<color>:\n Dù bạn đang đánh quái, hay mua đồ, thậm chí đang đi trên đường, đều có thể bắt gặp một số <color=green> sự kiện đặc biệt<color>xảy ra, giải quyết những việc này sẽ nhận được phần thưởng nhất định.",
-	"<#> <color=yellow>Các mở rộng khác<color>:\n Rất nhiều<color=green> bản đồ mới<color>, bao gồm Mạc Cao Quật, Phong Lăng Độ, Mạc Bắc Thảo Nguyên, Tây Sơn Thôn, Kim Sơn Đảo, Hoa Sơn Phái, Thiên Long Tự",
+	"<#> <color=yellow>Các mở rộng khác<color>:\n Rất nhiều<color=green> bản đồ mới<color>, bao gồm Mạc Cao Quật, Phong Lăng Độ, Mạc Bắc Thảo Nguyên, Tây Sơn Thôn, Kim Sơn Đảo, Hoa Sơn Phái, Thiên Long Tự…",
 	"<#> <color=yellow>Các mở rộng khác<color>:\n Rất nhiều<color=green> Boss<color>, nhiều Boss khác nhau phù hợp đẳng cấp của người chơi.",
 	"<#> <color=yellow>Các mở rộng khác<color>:\n Rất nhiều<color=green> trang bị Hoàng Kim<color>, hợp thành có thể cho ra nhiều trang bị Hoàng Kim mới hơn.",
 	"<#> <color=yellow>Các mở rộng khác<color>:\n Đẳng cấp người chơi thấp đánh với đẳng cấp người chơi cao hơn<color=green> hiệu quả ngũ hành tương khắc giảm xuống nhiều<color>.",

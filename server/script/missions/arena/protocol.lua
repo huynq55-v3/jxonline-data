@@ -129,7 +129,7 @@ function signup_callback(nParam, ParamHandle)
 	
 	local nPlayerIndex = SearchPlayer(szName)
 	if nPlayerIndex > 0 and not bFind then
-		CallPlayerFunction(nPlayerIndex, Talk, 1, "", "Báo danh thành công. Đang tìm đối thủ, xin hãy đợi ")
+		CallPlayerFunction(nPlayerIndex, Talk, 1, "", "Báo danh thành công. Đang tìm đối thủ, xin hãy đợi …")
 	end
 end
 
@@ -146,7 +146,7 @@ function wait_map(ParamHandle, ResultHandle)
 	local szName = ObjBuffer:PopObject(ParamHandle)
 	local nPlayerIndex = SearchPlayer(szName)
 	if nPlayerIndex > 0 then
-		CallPlayerFunction(nPlayerIndex, Msg2Player, "Đang chuẩn bị đấu trường của Cảnh Kỹ Trường")
+		CallPlayerFunction(nPlayerIndex, Msg2Player, "Đang chuẩn bị đấu trường của Cảnh Kỹ Trường…")
 	end
 end
 
@@ -154,7 +154,7 @@ function notify_oppoent_cancel(ParamHandle, ResultHandle)
 	local szName = ObjBuffer:PopObject(ParamHandle)
 	local nPlayerIndex = SearchPlayer(szName)
 	if nPlayerIndex > 0 then
-		CallPlayerFunction(nPlayerIndex, Msg2Player, "Đối thủ của ngươi đã bỏ trận này, hệ thống đang tìm đối thủ mới")
+		CallPlayerFunction(nPlayerIndex, Msg2Player, "Đối thủ của ngươi đã bỏ trận này, hệ thống đang tìm đối thủ mới…")
 	end
 end
 -------------------------------------------------------

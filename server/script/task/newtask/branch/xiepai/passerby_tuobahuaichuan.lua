@@ -53,7 +53,7 @@ function task_tuobahuaichuan()
 			if ( GetLevel() >= 50 ) and ( GetLevel() <  60 ) then 
 				nt_setTask(1061,90)
 				Describe(
-				DescLink_TuoBaHuaiChuan.."<#>: Thật phiền toái<enter>"
+				DescLink_TuoBaHuaiChuan.."<#>: Thật phiền toái……<enter>"
 				..name.."<#>: Tướng quân! Chuyện gì mà ưu sầu thế?<enter>Tương Dương thành lũy vững vàng, binh hùng tướng mạnh. Thịnh Doãn lại trí dũng song toàn, chiến sự kéo dài càng lâu, quân ta chi viện càng khó. Nếu trời vào đông, càng có nhiều khả năng bất lợi.<enter>"
 				..name.."<#>: ý tướng quân là?<enter> Diệt được Sử Thịnh Doãn, Tương Dương không đánh mà thắng!<enter>",
 				1,"Kết thúc đối thoại/Uworld1061_xfz5")
@@ -131,7 +131,7 @@ function task_tuobahuaichuan()
 				Describe(
 				name.."<#>: Thác Bạt Tướng quân, quả không ngoài dự đoán! Thi Nghi Sinh đang có âm mưu làm nội gián!<enter>"
 				..DescLink_TuoBaHuaiChuan.."<#>: Đồ phản quốc!<enter>"
-				..name.."<#>: Tướng quân giận dữ.<enter>Cócách  rồi! Ngươi đi Lâm An một chuyến, bí mật bắt hắn về đây cho ta xử lý.<enter>"
+				..name.."<#>: Tướng quân giận dữ.<enter>…Cócách  rồi! Ngươi đi Lâm An một chuyến, bí mật bắt hắn về đây cho ta xử lý.<enter>"
 				..name.."<#>:Tuân lệnh.<enter>Lâm An thủ thành nghiêm ngặt, không phải như những nơi ngươi đã từng đi qua, lần hành động này e rằng sẽ gặp khó khăn không ít!<enter>"
 				..name.."<#>: Khó khăn thử lòng người, không thành công cũng thành nhân.<enter>Chuyện này thành bại không quan trọng. Ta đã cài sẵn mật thám ở Lâm An, hãy đi Tửu điếm tìm Túy Hán! Kẻ này ngày ngày đắm chìm men rượu, nhưng không ai ngờ rằng hắn là người của ta.<enter>",
 				1,"Kết thúc đối thoại/Uworld1059_xfz4")
@@ -186,7 +186,7 @@ function Uworld1000_xfz8()
 	elseif ( Uworld1000 ~= 0 ) and ( Uworld1000 ~= 1000 ) then
 		Talk(1,"","Ngươi vẫn còn làm nhiệm vụ sơ nhập, làm xong đi! Long Ngũ sẽ giao cho ngươi nhiệm vụ khác, đừng nóng vội!")
 	elseif ( Uworld1003 ~= 0 ) then
-		Talk(1,"","Này bằng hữu, chẳng phải ngươi đang làm nhiệm vụ Tà phái chính tuyến đó sao? Không phải trêu ghẹo ta chứ! Ta là người thật thà, đừng gạt ta! Thật là.")
+		Talk(1,"","Này bằng hữu, chẳng phải ngươi đang làm nhiệm vụ Tà phái chính tuyến đó sao? Không phải trêu ghẹo ta chứ! Ta là người thật thà, đừng gạt ta! Thật là….")
 	else
 		Talk(1,"","Nhiệm vụ Chính tuyến là sau khi bạn đạt đến cấp nhất định mới có thể tiếp nhận. Chỉ cần đẳng cấp nhân vật trên 20 là có thể tiếp nhận. Nếu hoàn thành......sẽ có giải thưởng hơn mong đợi.")
 	end

@@ -160,7 +160,7 @@ function wulin_OnHelp()
 end
 
 function wulin_OnHelp1()
-	Say("Mỗi ngày vào lúc 21:00 và 23:00, hệ thống sẽ tặng cho người chơi trúng thưởng một trong: Tiên Thảo lộ, Thiên Sơn Bảo Lộ, Bách Quả Lộ, Phúc Duyên Lộ, Pháo hoa, Mai Khôi Hoa Vũ, Tâm Tâm Tương ánh Phù",2,"Trang kế /wulin_OnHelp2","Đóng/OnCancel")
+	Say("Mỗi ngày vào lúc 21:00 và 23:00, hệ thống sẽ tặng cho người chơi trúng thưởng một trong: Tiên Thảo lộ, Thiên Sơn Bảo Lộ, Bách Quả Lộ, Phúc Duyên Lộ, Pháo hoa, Mai Khôi Hoa Vũ, Tâm Tâm Tương ánh Phù…",2,"Trang kế /wulin_OnHelp2","Đóng/OnCancel")
 end
 
 function wulin_OnHelp2()
