@@ -195,7 +195,7 @@ Tống Kim Băng Phòng hoàn	6	1	192	\spr\item\medecine\obj-potion15.spr	19	1	1
 Chuyên dùng cho Tống Kim Lôi phòng hoàn	6	1	193	\spr\item\medecine\obj-potion15.spr	19	1	1	Nội trong 3 phút, phòng Lôi tăng 50%.		100	1	0	\script\item\battles\sj_leifangwan.lua	0	1	1	0	1
 Chuyên dùng cho Tống Kim Hỏa phòng hoàn	6	1	194	\spr\item\medecine\obj-potion15.spr	19	1	1	Nội trong 3 phút, phòng Hỏa tăng 50%.		100	1	0	\script\item\battles\sj_huofangwan.lua	0	1	1	0	1
 Chuyên dùng cho Tống Kim Độc phòng hoàn	6	1	195	\spr\item\medecine\obj-potion15.spr	19	1	1	Nội trong 3 phút, phòng Độc tăng 50%.		100	1	0	\script\item\battles\sj_dufangwan.lua	0	1	1	0	1
-Mật đồ thần bí 	6	1	196	\spr\item\questkey\taskobj076.spr	368	2	1	Một loại vật phẩm, công năng thần bí.		1	1	0	\script\item\juanzhou.lua	0	1	1	0	0
+Mật đồ thần bí 	6	1	196	\spr\item\questkey\taskobj076.spr	368	2	1	Một loại vật phẩm, công năng thần bí.		1	1	1	\script\item\juanzhou.lua	0	1	1	0	0
 Thưởng Thiện lệnh	6	1	197	\spr\item\questkey\taskobj132.spr	41	1	1	Trong võ lâm mọi người thường dùng Thưởng Thiện lệnh, có tác dụng đặc thù. 		1	1	0	\script\item\shangshan_ling.lua	0	1	1	0	1
 Phạt ác lệnh 	6	1	198	\spr\item\questkey\taskobj126.spr	41	1	1	Trong võ lâm mọi người thường dùng Phạt ác lệnh, có tác dụng đặc thù. 		1	1	0	\script\item\fae_ling.lua	0	1	1	0	1
 Lễ vật Hoa Hồng	6	1	199	\spr\item\script\item_chrismasbox.spr	377	1	1	Nhấn chuột phải vào sẽ nhận được quà dành cho những đôi tình lữ 		2000	1	0	\script\item\rosebox.lua	0	1	1	0	0
