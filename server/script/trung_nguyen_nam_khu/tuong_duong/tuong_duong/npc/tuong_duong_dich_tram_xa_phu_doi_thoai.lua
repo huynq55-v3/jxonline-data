@@ -1,8 +1,0 @@
-﻿--中原南区 襄阳府 驿站车夫对话
-
-CurStation = 5;
-Include("\\script\\global\\station.lua")
-
-function main(sel)
-	CityStationCommon("Ngươi muốn đi đâu? Đi xe của ta, bảo đảm vừa nhanh vừa tiện. ");
-end;
